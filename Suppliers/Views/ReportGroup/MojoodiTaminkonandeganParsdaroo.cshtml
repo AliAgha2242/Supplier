@@ -1,0 +1,83 @@
+﻿@{
+
+    ViewBag.Title = "گزارش موجودی مواد اولیه پارس دارو";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    //Layout = null;
+    IEnumerable<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM> Taminkonandeh =
+        (IEnumerable<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM>)ViewBag.TaminKonandeh;
+
+}
+
+@(Html.Kendo().Grid<Suppliers.Models.tblMojoodiParsDaroo>()
+        .Name("grid")
+        .Columns(columns =>
+        {
+            columns.Bound(p => p.kalano).Title("کدکالا");
+            columns.Bound(p => p.KalaDs).Title("نام کالا");
+            columns.Bound(p => p.KalaLatinDs).Title("نام لاتین کالا");
+            columns.Bound(p => p.MahiatKalaDS).Title("ماهیت کالا");
+            columns.Bound(p => p.VahedeSanjeshDs).Title("واحد سنجش");
+            columns.Bound(p => p.Mojoodi).Title("موجودی");
+            columns.Bound(p => p.TimeMojoodi).Title("زمان موجودی");
+
+
+        })
+        .ToolBar(toolbar =>
+    {
+
+    toolbar.Template(@<text>
+    <div class="toolbar">
+        <div class="panel panel-info">
+              <div class="panel-heading">
+                <h3 class="panel-title text-center">@ViewBag.Title</h3>
+              </div>
+            </div>
+        <button class="k-button k-button-icontext k-grid-excel pull-left" type="button"><span class="k-icon k-i-excel" style="margin-top:6px;margin-left:5px"></span>خروجی اکسل</button>
+        @*<div class="col-md-6 pull-right">
+            <select multiple="" class="chosen-select form-control" id="form-field-select-4" data-placeholder="تامین کننده را انتخاب کنید ...">
+                @foreach (var tamin in Taminkonandeh)
+                {
+                    <option value="@tamin.TaminKonandehSN">@tamin.TaminKonandehDs</option>
+                }
+            </select>
+        </div>
+        <div class="col-md-6 pull-right"></div>*@
+    </div>
+
+    </text>);
+    })
+        .Pageable(pageable => pageable
+                         .Refresh(true)
+                         .PageSizes(new int[] { 5, 10, 20, 50, 100, 200, 500, -1 })
+                         .Messages(messages => messages.Display("نمایش آیتم {0} تا {1}. تعداد آیتم ها: {2}"))
+                        .Messages(messages => messages.ItemsPerPage("تعداد در صفحه"))
+             .ButtonCount(10))
+    .Sortable()
+    .Groupable(g => g.Messages(messages => messages.Empty("برای گروه بندی آیتم را کشیده و در اینجا رها کنید")))
+    .Excel(excel => excel
+        .FileName("Mojoodi-Taminkonandegan-Parsdaroo.xlsx")
+        .Filterable(true)
+        .AllPages(true)
+        .ProxyURL(Url.Action("ExportToExcel", "ReportGroup"))
+    )
+    .Reorderable(r => r.Columns(true))
+    .Resizable(r => r.Columns(true))
+    .ColumnMenu()
+    .DataSource(dataSource => dataSource
+        .Ajax()
+        .PageSize(100)
+        .Read(read => read.Action("MojoodiTaminkonandeganParsdaroo_Read", "ReportGroup"))
+
+    )
+)
+
+@section scripts {
+
+
+
+}
+
+
+
+
+

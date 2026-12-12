@@ -1,0 +1,219 @@
+﻿
+@{
+    ViewBag.Title = "فروش و موجودی کالایی شعب";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    IEnumerable<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM> Taminkonandeh = (IEnumerable<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM>)ViewBag.TaminKonandeh;
+    IEnumerable<Suppliers.ModelViews.VahedTejari_Dropdown_VM> VahedeTejari = (IEnumerable<Suppliers.ModelViews.VahedTejari_Dropdown_VM>)ViewBag.VahedeTejari;
+    Suppliers.ModelViews.TaminKonandeh_Dropdown_VM defaultTaminkonande = (Suppliers.ModelViews.TaminKonandeh_Dropdown_VM)ViewBag.defaultTamin;
+}
+
+
+@(Html.Kendo().Grid<Suppliers.ModelViews.ForooshMojoodiKalaShoab_VM>()
+            .Name("grid")
+            .Columns(columns =>
+            {
+                columns.Bound(a => a.isSumRow).Hidden();
+                columns.Bound(p => p.VahedeTejariDs).Title("شعبه");
+                columns.Bound(p => p.KalaNo).Title("کد کالا");
+                columns.Bound(p => p.KalaDs).Title("نام کالا");
+                columns.Group(group => group
+                   .Title("فروش از ابتدای سال")
+                   .Columns(info =>
+                   {
+                       info.Bound(x => x.TedadeSal).Format("{0:#,##}").Title("تعداد");
+                       info.Bound(x => x.TedadKartonSal).Format("{0:#,##}").Title("کارتن");
+                       info.Bound(x => x.MablagheSal).Format("{0:#,##}").Title("مبلغ");
+                   })
+               );
+                columns.Group(group => group
+                   .Title("فروش از ابتدای ماه")
+                   .Columns(info =>
+                   {
+                       info.Bound(x => x.TedadeMah).Format("{0:#,##}").Title("تعداد");
+                       info.Bound(x => x.TedadKartonMah).Format("{0:#,##}").Title("کارتن");
+                       info.Bound(x => x.MablagheMah).Format("{0:#,##}").Title("مبلغ");
+                   })
+               );
+                columns.Group(group => group
+                   .Title("موجودی")
+                   .Columns(info =>
+                   {
+                       info.Bound(x => x.Mojodi).Format("{0:#,##}").Title("تعدادی");
+                       info.Bound(x => x.MojodiKarton).Format("{0:#,##}").Title("کارتن");
+                       info.Bound(x => x.MojudiRiali).Format("{0:#,##}").Title("ریالی");
+                   })
+               );
+
+            })
+
+            .ToolBar(toolbar =>
+            {
+
+            toolbar.Template(@<text>
+            <div class="toolbar">
+                <div class="panel panel-info">
+              <div class="panel-heading">
+                <h3 class="panel-title text-center">@ViewBag.Title</h3>
+              </div>
+            </div>
+            @*<div class="text-center"><h4>@ViewBag.Title</h4></div>*@
+            
+            <button onclick="isForExcel=true" class="k-button k-button-icontext k-grid-excel pull-left" type="button"><span class="k-icon k-i-excel" style="margin-top:6px;margin-left:5px"></span>خروجی اکسل</button>
+            <div class="col-md-10 pull-right">
+                <div class="col-md-5">
+                     <label class="col-md-2">تامین کننده</label>
+                <select multiple="" class="form-control" id="MultiSelect-Taminkonandeh" data-placeholder="تامین کننده را انتخاب کنید ...">
+                    @foreach (var tamin in Taminkonandeh)
+                    {
+                        if(tamin.TaminKonandehSN == defaultTaminkonande.TaminKonandehSN)
+                    {
+                            <option selected="selected" value="@tamin.TaminKonandehSN">@tamin.TaminKonandehDs</option>
+                    }
+                    else
+                    {
+                        <option value="@tamin.TaminKonandehSN">@tamin.TaminKonandehDs</option>
+                    }
+
+                    }
+                </select>
+                </div>
+                <div class="col-md-5">
+                    <label class="col-md-2">کالا</label>
+                <select multiple="" class="form-control" id="MultiSelect-Kala" data-placeholder="کالا را انتخاب کنید ...">
+                </select>
+                </div>
+
+            </div>
+            <div class="col-md-10">
+                <div class="col-md-5 ">
+                <label class="col-md-2">شعبه </label>
+                <select multiple="" class="form-control" id="MultiSelect-VahedeTejari" data-placeholder="شعبه را انتخاب کنید ...">
+                    @foreach (var VT in VahedeTejari)
+                    {
+                        <option value="@VT.VahedeTejariSN">@VT.VahedeTejariDs</option>
+                    }
+                </select>
+
+            </div>
+            </div>
+
+        </div>
+
+            </text>);
+            })
+    .Events(events =>
+    {
+        events.DataBound("setColorToSumRow");
+    })
+            .Pageable(pageable => pageable
+                     .Refresh(true)
+                     .PageSizes(new int[] { 5, 10, 20, 50, 100, 200, 500, -1 })
+                     .Messages(messages => messages.Display("نمایش آیتم {0} تا {1}. تعداد آیتم ها: {2}")
+                        )
+                        .Messages(messages => messages.ItemsPerPage("تعداد در صفحه")
+                        )
+             .ButtonCount(10))
+    .Sortable()
+    .Groupable(g => g.Messages(messages => messages.Empty("برای گروه بندی آیتم را کشیده و در اینجا رها کنید")))
+    .Excel(excel => excel
+        .FileName("ForooshMojoodiKalaShoab.xlsx")
+        .Filterable(true)
+        .AllPages(true)
+        .ProxyURL(Url.Action("ExportToExcel", "ReportGroup"))
+    )
+    .Reorderable(r => r.Columns(true))
+    .Resizable(r => r.Columns(true))
+    .ColumnMenu()
+    .DataSource(dataSource => dataSource
+        .Ajax()
+        .PageSize(10)
+        .ServerOperation(false)
+        .Read(read => read.Action("ForooshMojoodiKalaShoab_Read", "ReportGroup").Data("GetParameters"))
+    )
+)
+
+@section scripts {
+
+    <script>
+
+        function GetParameters() {
+            return {
+                TaminKonandehSNs: String($("#MultiSelect-Taminkonandeh").val())
+                , KalaSNs: String($("#MultiSelect-Kala").val())
+                , VahedeTejariSNs: String($("#MultiSelect-VahedeTejari").val())
+                , isForExel: isForExcel, RefreshSession: 1
+            };
+        }
+
+    </script>
+
+    <script>
+
+
+        jQuery(function ($) {
+
+            $("#MultiSelect-Taminkonandeh").select2({
+                'dir': 'rtl', 'width': '350px'
+            });
+            $("#MultiSelect-VahedeTejari").select2({
+                'dir': 'rtl', 'width': '350px'
+            });
+            $("#MultiSelect-Kala").select2({
+                'dir': 'rtl', 'width': '350px'
+            });
+
+            if (!ace.vars['touch']) {
+                $("#MultiSelect-Taminkonandeh").change(function () {
+                    var TaminKonandehSNs_string = String($(this).val());
+                    if (TaminKonandehSNs_string == 'null') {
+                        $('#MultiSelect-Kala').html("");
+                        $('#MultiSelect-Kala').val(null).trigger('change');
+                        return;
+                    }
+                    grid = $("#grid").data("kendoGrid");
+                    var VahedeTejariSNs_string = $("#MultiSelect-VahedeTejari").val();
+                    GetKala(String(TaminKonandehSNs_string), '#MultiSelect-Kala', false);
+                    var KalaSNs_string = "";
+                    grid.dataSource.read({
+                        TaminKonandehSNs: String(TaminKonandehSNs_string), KalaSNs: String(KalaSNs_string)
+                        , VahedeTejariSNs: String(VahedeTejariSNs_string), RefreshSession: 1, isForExcel: false
+                    });
+
+                });
+
+                $("#MultiSelect-Kala").change(function () {
+                    grid = $("#grid").data("kendoGrid");
+                    var TaminKonandehSNs_string = $("#MultiSelect-Taminkonandeh").val();
+                    var KalaSNs_string = $(this).val();
+                    var VahedeTejariSNs_string = $("#MultiSelect-VahedeTejari").val();
+                    grid.dataSource.read({
+                        TaminKonandehSNs: String(TaminKonandehSNs_string), KalaSNs: String(KalaSNs_string)
+                        , VahedeTejariSNs: String(VahedeTejariSNs_string), RefreshSession: 1, isForExcel: false
+                    });
+
+                });
+
+                $("#MultiSelect-VahedeTejari").change(function () {
+
+
+                    grid = $("#grid").data("kendoGrid");
+                    var TaminKonandehSNs_string = $("#MultiSelect-Taminkonandeh").val();
+                    var KalaSNs_string = $("#MultiSelect-Kala").val();
+                    var VahedeTejariSNs_string = $(this).val();
+                    grid.dataSource.read({
+                        TaminKonandehSNs: String(TaminKonandehSNs_string), KalaSNs: String(KalaSNs_string)
+                        , VahedeTejariSNs: String(VahedeTejariSNs_string), RefreshSession: 1, isForExcel: false
+                    });
+
+                });
+                $('#MultiSelect-Taminkonandeh').trigger('change');
+            }
+        }).ajaxComplete(function () {
+            isForExcel = false;
+        });
+    </script>
+}
+
+
+
+

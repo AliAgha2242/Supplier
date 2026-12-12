@@ -1,0 +1,94 @@
+﻿
+@{
+    ViewBag.Title = "GroupAccess";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@(Html.Kendo().Grid<Suppliers.Models.GroupAccessTaminKonandehViewModel>()
+    .Name("grid")
+    .Columns(columns =>
+    {
+        columns.Bound(p => p.GroupAccessTaminKonandehSN).Title("سریال گروه دسترسی");
+        columns.Bound(p => p.GroupAccessTaminKonandehNO).Title("شماره گروه دسترسی");
+        columns.Bound(p => p.GroupAccessTaminKonandehDS).Title("گروه دسترسی");
+        columns.Command(command => { command.Edit(); command.Destroy(); }).Width(172);
+    })
+    .ToolBar(toolbar => toolbar.Create())
+    .Editable(editable => editable.Mode(GridEditMode.InLine))
+    .Pageable()
+    .Sortable()
+    .Events(p => p.Change("onChange"))
+    .Selectable(selectable => selectable
+            .Mode(GridSelectionMode.Single)
+            )
+    .Scrollable()
+    .HtmlAttributes(new { style = "height:430px;" })
+    .DataSource(dataSource => dataSource
+        .Ajax()
+        .PageSize(20)
+        .Events(events => events.Error("error_handler"))
+        .Model(model => model.Id(p => p.GroupAccessTaminKonandehSN))
+        .Create(update => update.Action("GroupAccess_Create", "Account"))
+        .Read(read => read.Action("GroupAccess_Read", "Account"))
+        .Update(update => update.Action("GroupAccess_Update", "Account"))
+        .Destroy(update => update.Action("GroupAccess_Destroy", "Account"))
+    )
+)
+@using (Html.BeginForm("GroupAccess", "Account", FormMethod.Post, new { enctype = "multipart/form-data" }))
+{
+    @Html.AntiForgeryToken()
+<input type="hidden" value="" id="GroupAccessTaminKonandehSN" name="GroupAccessTaminKonandehSN" />
+<div class="row">
+    <div class="form-group">
+        <label class="control-label col-md-11 col-sm-11 col-xs-12" for="MetaDescription"> گزارشات:</label>
+        <div id="ReportContent" class="col-md-11 col-sm-11 col-xs-12" style="border-style: solid; border-width: 1px; border-radius: 15px; border-color: #367FA9;min-height:80px;padding:10px;">
+
+
+
+        </div>
+    </div>
+</div>
+<div class="row">
+    <div class="col-md-12">
+        <input type="submit" value="ثبت" class="btn btn-primary" />
+    </div>
+</div>
+}
+<script type="text/javascript">
+
+    function onChange(arg) {
+        //alert("ok");
+        var grid = $("#grid").data("kendoGrid");
+        var selectedItem = grid.dataItem(grid.select());
+        var GroupAccessTaminKonandehSN = selectedItem["GroupAccessTaminKonandehSN"];
+        $("#GroupAccessTaminKonandehSN").val(GroupAccessTaminKonandehSN);
+        $.ajax({
+            type: "GET",
+            url: '/Account/GetReportsOfGroup',
+            data: { GroupAccessTaminKonandehSN: GroupAccessTaminKonandehSN },
+            beforeSend: function (data) {
+                $("#ReportContent").html("");
+            },
+            success: function (result) {
+                $("#ReportContent").html(result);
+            },
+            context: document.body,
+            dataType: "html"
+        });
+        //alert(selectedItem["GroupAccessTaminKonandehSN"]);
+    }
+    function error_handler(e) {
+        if (e.errors) {
+            var message = "Errors:\n";
+            $.each(e.errors, function (key, value) {
+                if ('errors' in value) {
+                    $.each(value.errors, function() {
+                        message += this + "\n";
+                    });
+                }
+            });
+            alert(message);
+        }
+    }
+</script>
+

@@ -1,0 +1,32 @@
+﻿@model Suppliers.Models.Vw_wrpTaminKonandehLogin
+@{
+    Layout = null;
+    Suppliers.Models.SaleHistoryEntities db = new Suppliers.Models.SaleHistoryEntities();
+}
+<style>
+    .radio input[type="radio"], .radio-inline input[type="radio"], .checkbox input[type="checkbox"], .checkbox-inline input[type="checkbox"] {
+        float: right;
+        margin-right: -20px;
+        margin-top: 5px;
+    }
+</style>
+@foreach (var item in db.TblGroupAccessTaminKonandeh)
+{
+    if (db.TblDetailAccessTaminKonandeh.Where(p => p.TaminKonandehSN == Model.TaminKonandehSN && p.GroupAccessTaminKonandehSN == item.GroupAccessTaminKonandehSN).Count() != 0)
+    {
+        <div class="checkbox col-md-12 col-sm-12 col-xs-12" style="min-height:45px;">
+            <label>
+                <input type="checkbox" value="@item.GroupAccessTaminKonandehSN" name="GroupAccessTaminKonandehSN" checked> @item.GroupAccessTaminKonandehDS 
+            </label>
+        </div>
+    }
+    else
+    {
+        <div class="checkbox col-md-12 col-sm-12 col-xs-12" style="min-height:45px;">
+            <label>
+                <input type="checkbox" value="@item.GroupAccessTaminKonandehSN" name="GroupAccessTaminKonandehSN"> @item.GroupAccessTaminKonandehDS 
+            </label>
+        </div>
+    }
+
+}

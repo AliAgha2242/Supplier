@@ -1,0 +1,134 @@
+﻿@{
+    ViewBag.Title = "About";
+    Layout = null;
+}
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <!-- The jQuery library is a prerequisite for all jqSuite products -->
+    @*<script type="text/ecmascript" src="../../../js/jquery.min.js"></script>*@
+    <script src="~/jqgrid/jquery.min.js"></script>
+    <!-- We support more than 40 localizations -->
+    @*<script type="text/ecmascript" src="../../../js/trirand/i18n/grid.locale-en.js"></script>*@
+    <script src="~/jqgrid/grid.locale-en.js"></script>>
+    <!-- This is the Javascript file of jqGrid -->
+    @*<script type="text/ecmascript" src="../../../js/trirand/jquery.jqGrid.min.js"></script>*@
+    <script src="~/jqgrid/jquery.jqGrid.js"></script>
+    <!-- A link to a Boostrap  and jqGrid Bootstrap CSS siles-->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/css/bootstrap.min.css">
+    @*<link rel="stylesheet" type="text/css" media="screen" href="../../../css/trirand/ui.jqgrid-bootstrap.css" />*@
+    <link href="~/jqgrid/ui.jqgrid-bootstrap.css" rel="stylesheet" />
+    <script>
+		//$.jgrid.defaults.width = 100%;
+		$.jgrid.defaults.responsive = true;
+		$.jgrid.defaults.styleUI = 'Bootstrap';
+    </script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/js/bootstrap.min.js"></script>
+    <meta charset="utf-8" />
+    <title>Expand all subgrids on load</title>
+</head>
+<body>
+    <div id="gridcontent" style="margin-left:20px;margin-right :20px;width:auto">
+        <table id="jqGrid"></table>
+        <div id="jqGridPager"></div>
+    </div>
+
+    <script type="text/javascript">
+
+
+        $(document).ready(function () {
+            $("#jqGrid").jqGrid({
+                url: '/jqgrid/data.json',
+                mtype: "GET",
+                datatype: "json",
+                colModel: [
+                    { label: 'ID', name: 'CustomerID', key: true, width: 75 },
+                    { label: 'Company Name', name: 'CompanyName', width: 150 },
+                    { label: 'Contact Name', name: 'ContactName', width: 150 },
+                    { label: 'Phone', name: 'Phone', width: 150 },
+                    { label: 'City', name: 'City', width: 150 }
+                ],
+				loadonce : true,
+                width: '100%',
+                height: '100%',
+                autowidth: true,
+                shrinkToFit: true,
+                rowNum: 10,
+                subGrid: true, // set the subGrid property to true to show expand buttons for each row
+                subGridRowExpanded: showChildGrid, // javascript function that will take care of showing the child grid
+			    subGridOptions : {
+					// load the subgrid data only once
+					// and the just show/hide
+					reloadOnExpand :false,
+					// select the row when the expand column is clicked
+					selectOnExpand : true
+				},
+                pager: "#jqGridPager"
+            });
+            $(document).width('100%');
+            
+        });
+        
+        // the event handler on expanding parent row receives two parameters
+        // the ID of the grid tow  and the primary key of the row
+        function showChildGrid(parentRowID, parentRowKey) {
+            var childGridID = parentRowID + "_table";
+            var childGridPagerID = parentRowID + "_pager";
+
+            // send the parent row primary key to the server so that we know which grid to show
+            var childGridURL = "/jqgrid/"+ parentRowKey+".json";
+            //childGridURL = childGridURL + "&parentRowID=" + encodeURIComponent(parentRowKey)
+            alert(childGridURL);
+            // add a table and pager HTML elements to the parent grid row - we will render the child grid here
+            $('#' + parentRowID).append('<table id=' + childGridID + '></table><div id=' + childGridPagerID + ' class=scroll></div>');
+
+            $("#" + childGridID).jqGrid({
+                url: childGridURL,
+                editurl: '/Home/Editcell',
+                mtype: "GET",
+                datatype: "json",
+                page: 1,
+                colModel: [
+                    { label: 'Order ID', name: 'OrderID', key: true, width: 75 },
+                    { label: 'Required Date', name: 'RequiredDate', width: 100, editable: true  },
+                    { label: 'Ship Name', name: 'ShipName', width: 100, editable: true  },
+                    { label: 'Ship City', name: 'ShipCity', width: 100, editable: true  },
+                    { label: 'Freight', name: 'Freight', width: 75, editable: true  }
+                ],
+                loadonce: true,
+                viewrecords: true,
+                //onSelectRow: editRow,
+                width: '100%',
+                height: '100%',
+                autowidth: true,
+                shrinkToFit: true,
+                pager: "#" + childGridPagerID
+            });
+
+            var lastSelection;
+
+            $("#" + childGridID).navGrid("#" + childGridPagerID, { edit: false, add: false, del: false, refresh: false, view: false });
+            $("#" + childGridID).inlineNav("#" + childGridPagerID,
+                // the buttons to appear on the toolbar of the grid
+                {
+                    edit: true,
+                    add: true,
+                    del: true,
+                    cancel: true,
+                    editParams: {
+                        keys: true,
+                    },
+                    addParams: {
+                        keys: true
+                    }
+                });
+           
+
+        }
+
+    </script>
+
+
+</body>
+</html>

@@ -1,0 +1,817 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="SaleHistoryModelStoreContainer" CdmEntityContainer="SaleHistoryEntities">
+    <EntitySetMapping Name="Vw_wrpTaminKonandehLogin">
+      <EntityTypeMapping TypeName="SaleHistoryModel.Vw_wrpTaminKonandehLogin">
+        <MappingFragment StoreEntitySet="Vw_wrpTaminKonandehLogin">
+          <ScalarProperty Name="TaminKonandehLoginSN" ColumnName="TaminKonandehLoginSN" />
+          <ScalarProperty Name="TaminKonandehSN" ColumnName="TaminKonandehSN" />
+          <ScalarProperty Name="TaminKonandehDs" ColumnName="TaminKonandehDs" />
+          <ScalarProperty Name="UserName" ColumnName="UserName" />
+          <ScalarProperty Name="Password" ColumnName="Password" />
+          <ScalarProperty Name="LPasswordTag" ColumnName="LPasswordTag" />
+          <ScalarProperty Name="FlagAdmin" ColumnName="FlagAdmin" />
+          <ScalarProperty Name="TaminKonandehNo" ColumnName="TaminKonandehNo" />
+          <ScalarProperty Name="PasswordEn" ColumnName="PasswordEn" />
+          <ScalarProperty Name="UserType" ColumnName="UserType" />
+          <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+          <ScalarProperty Name="SpecialUser" ColumnName="SpecialUser" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <FunctionImportMapping FunctionImportName="GetTaminKonandeh" FunctionName="SaleHistoryModel.Store.GetTaminKonandeh">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="SaleHistoryModel.GetTaminKonandeh_Result">
+          <ScalarProperty Name="TaminKonandehSN" ColumnName="TaminKonandehSN" />
+          <ScalarProperty Name="TaminKonandehDs" ColumnName="TaminKonandehDs" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW" FunctionName="SaleHistoryModel.Store.wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="SaleHistoryModel.wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW_Result">
+          <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+          <ScalarProperty Name="Forush" ColumnName="Forush" />
+          <ScalarProperty Name="TedadeForush" ColumnName="TedadeForush" />
+          <ScalarProperty Name="Takhfif" ColumnName="Takhfif" />
+          <ScalarProperty Name="Mojudi" ColumnName="Mojudi" />
+          <ScalarProperty Name="MojudiRiali" ColumnName="MojudiRiali" />
+          <ScalarProperty Name="MablagheMah" ColumnName="MablagheMah" />
+          <ScalarProperty Name="TedadeMah" ColumnName="TedadeMah" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW2" FunctionName="SaleHistoryModel.Store.wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW2">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="SaleHistoryModel.wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW2_Result">
+          <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+          <ScalarProperty Name="Forush" ColumnName="Forush" />
+          <ScalarProperty Name="TedadeForush" ColumnName="TedadeForush" />
+          <ScalarProperty Name="Takhfif" ColumnName="Takhfif" />
+          <ScalarProperty Name="Mojudi" ColumnName="Mojudi" />
+          <ScalarProperty Name="MojudiRiali" ColumnName="MojudiRiali" />
+          <ScalarProperty Name="MablagheMah" ColumnName="MablagheMah" />
+          <ScalarProperty Name="TedadeMah" ColumnName="TedadeMah" />
+          <ScalarProperty Name="TedadeForushKarton" ColumnName="TedadeForushKarton" />
+          <ScalarProperty Name="MojudiKarton" ColumnName="MojudiKarton" />
+          <ScalarProperty Name="TedadeKartonMah" ColumnName="TedadeKartonMah" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="wrpSPR_AmalkardeShoabTaminKonandehKhasKala2" FunctionName="SaleHistoryModel.Store.wrpSPR_AmalkardeShoabTaminKonandehKhasKala2">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="SaleHistoryModel.wrpSPR_AmalkardeShoabTaminKonandehKhasKala2_Result">
+          <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+          <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+          <ScalarProperty Name="Forush" ColumnName="Forush" />
+          <ScalarProperty Name="TedadeForush" ColumnName="TedadeForush" />
+          <ScalarProperty Name="Takhfif" ColumnName="Takhfif" />
+          <ScalarProperty Name="Mojudi" ColumnName="Mojudi" />
+          <ScalarProperty Name="MojudiRiali" ColumnName="MojudiRiali" />
+          <ScalarProperty Name="MablagheMah" ColumnName="MablagheMah" />
+          <ScalarProperty Name="TedadeMah" ColumnName="TedadeMah" />
+          <ScalarProperty Name="TedadKartonForoosh" ColumnName="TedadKartonForoosh" />
+          <ScalarProperty Name="MojudiKarton" ColumnName="MojudiKarton" />
+          <ScalarProperty Name="TedadKartonMah" ColumnName="TedadKartonMah" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <EntitySetMapping Name="wrpKalaTaminKonandehForoosh">
+      <EntityTypeMapping TypeName="SaleHistoryModel.wrpKalaTaminKonandehForoosh">
+        <MappingFragment StoreEntitySet="wrpKalaTaminKonandehForoosh">
+          <ScalarProperty Name="KalaStatus" ColumnName="KalaStatus" />
+          <ScalarProperty Name="ZaribeTabdileVazni" ColumnName="ZaribeTabdileVazni" />
+          <ScalarProperty Name="LastTedadAjza" ColumnName="LastTedadAjza" />
+          <ScalarProperty Name="LastNerkhStandard" ColumnName="LastNerkhStandard" />
+          <ScalarProperty Name="LastNerkhMasraf" ColumnName="LastNerkhMasraf" />
+          <ScalarProperty Name="LastVahedeSanjeshDs" ColumnName="LastVahedeSanjeshDs" />
+          <ScalarProperty Name="LastNerkhForoosh" ColumnName="LastNerkhForoosh" />
+          <ScalarProperty Name="LastNerkhKharid" ColumnName="LastNerkhKharid" />
+          <ScalarProperty Name="NoeMahsoolDs" ColumnName="NoeMahsoolDs" />
+          <ScalarProperty Name="NoeMahsoolSN" ColumnName="NoeMahsoolSN" />
+          <ScalarProperty Name="VahedeTejariStatus" ColumnName="VahedeTejariStatus" />
+          <ScalarProperty Name="TaminKonandeSN" ColumnName="TaminKonandeSN" />
+          <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+          <ScalarProperty Name="TaminKonandeNo" ColumnName="TaminKonandeNo" />
+          <ScalarProperty Name="ForooshCode" ColumnName="ForooshCode" />
+          <ScalarProperty Name="KalaLatinDs" ColumnName="KalaLatinDs" />
+          <ScalarProperty Name="GenericCode" ColumnName="GenericCode" />
+          <ScalarProperty Name="DrugsOfficialCode" ColumnName="DrugsOfficialCode" />
+          <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+          <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+          <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <FunctionImportMapping FunctionImportName="GetVahedeTejari" FunctionName="SaleHistoryModel.Store.GetVahedeTejari">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="SaleHistoryModel.GetVahedeTejari_Result">
+          <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+          <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <EntitySetMapping Name="Vw_wrpShoabeGhasem">
+      <EntityTypeMapping TypeName="SaleHistoryModel.Vw_wrpShoabeGhasem">
+        <MappingFragment StoreEntitySet="Vw_wrpShoabeGhasem">
+          <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+          <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <FunctionImportMapping FunctionImportName="wrpSPR_AmalkardeTaminKonandehKhas_NEW2" FunctionName="SaleHistoryModel.Store.wrpSPR_AmalkardeTaminKonandehKhas_NEW2">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="SaleHistoryModel.wrpSPR_AmalkardeTaminKonandehKhas_NEW2_Result">
+          <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+          <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+          <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+          <ScalarProperty Name="MablagheSal" ColumnName="MablagheSal" />
+          <ScalarProperty Name="TedadeSal" ColumnName="TedadeSal" />
+          <ScalarProperty Name="MablagheMah" ColumnName="MablagheMah" />
+          <ScalarProperty Name="TedadeMah" ColumnName="TedadeMah" />
+          <ScalarProperty Name="Mojodi" ColumnName="Mojodi" />
+          <ScalarProperty Name="MojudiRiali" ColumnName="MojudiRiali" />
+          <ScalarProperty Name="TedadKartonSal" ColumnName="TedadKartonSal" />
+          <ScalarProperty Name="TedadKartonMah" ColumnName="TedadKartonMah" />
+          <ScalarProperty Name="MojodiKarton" ColumnName="MojodiKarton" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <EntitySetMapping Name="rpMah">
+      <EntityTypeMapping TypeName="SaleHistoryModel.rpMah">
+        <MappingFragment StoreEntitySet="rpMah">
+          <ScalarProperty Name="TimeStamp" ColumnName="TimeStamp" />
+          <ScalarProperty Name="MahDs" ColumnName="MahDs" />
+          <ScalarProperty Name="MahCode" ColumnName="MahCode" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="rpSal">
+      <EntityTypeMapping TypeName="SaleHistoryModel.rpSal">
+        <MappingFragment StoreEntitySet="rpSal">
+          <ScalarProperty Name="TimeStamp" ColumnName="TimeStamp" />
+          <ScalarProperty Name="SalDs" ColumnName="SalDs" />
+          <ScalarProperty Name="SalCode" ColumnName="SalCode" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <FunctionImportMapping FunctionImportName="GetAmareChardahMahaneh2" FunctionName="SaleHistoryModel.Store.GetAmareChardahMahaneh2">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="SaleHistoryModel.GetAmareChardahMahaneh2_Result">
+          <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+          <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+          <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+          <ScalarProperty Name="ForushNakhaleseSal" ColumnName="ForushNakhaleseSal" />
+          <ScalarProperty Name="TedadeNakhaleseSal" ColumnName="TedadeNakhaleseSal" />
+          <ScalarProperty Name="TedadekhaleseSal" ColumnName="TedadekhaleseSal" />
+          <ScalarProperty Name="ForushKhaleseSal" ColumnName="ForushKhaleseSal" />
+          <ScalarProperty Name="ForushNakhaleseMah" ColumnName="ForushNakhaleseMah" />
+          <ScalarProperty Name="TedadeNakhaleseMah" ColumnName="TedadeNakhaleseMah" />
+          <ScalarProperty Name="TedadekhaleseMah" ColumnName="TedadekhaleseMah" />
+          <ScalarProperty Name="ForushKhaleseMah" ColumnName="ForushKhaleseMah" />
+          <ScalarProperty Name="Mojudi" ColumnName="Mojudi" />
+          <ScalarProperty Name="MojudiRiali" ColumnName="MojudiRiali" />
+          <ScalarProperty Name="TedadBudget" ColumnName="TedadBudget" />
+          <ScalarProperty Name="RialBudget" ColumnName="RialBudget" />
+          <ScalarProperty Name="MahDs" ColumnName="MahDs" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <EntitySetMapping Name="Vw_AmareChardahMahaneh">
+      <EntityTypeMapping TypeName="SaleHistoryModel.Vw_AmareChardahMahaneh">
+        <MappingFragment StoreEntitySet="Vw_AmareChardahMahaneh">
+          <ScalarProperty Name="TaminKonandeSN" ColumnName="TaminKonandeSN" />
+          <ScalarProperty Name="NoeMahsoolDs" ColumnName="NoeMahsoolDs" />
+          <ScalarProperty Name="Sal" ColumnName="Sal" />
+          <ScalarProperty Name="Mah" ColumnName="Mah" />
+          <ScalarProperty Name="MahDs" ColumnName="MahDs" />
+          <ScalarProperty Name="MojudiRiyaliBeNerkheKharid" ColumnName="MojudiRiyaliBeNerkheKharid" />
+          <ScalarProperty Name="MojudiRiyali" ColumnName="MojudiRiyali" />
+          <ScalarProperty Name="Mojudi" ColumnName="Mojudi" />
+          <ScalarProperty Name="TedadeKhaleseRuz" ColumnName="TedadeKhaleseRuz" />
+          <ScalarProperty Name="ForushKhaleseRuz" ColumnName="ForushKhaleseRuz" />
+          <ScalarProperty Name="TedadeNakhaleseRuz" ColumnName="TedadeNakhaleseRuz" />
+          <ScalarProperty Name="ForushNakhaleseRuz" ColumnName="ForushNakhaleseRuz" />
+          <ScalarProperty Name="TedadeKhaleseMah" ColumnName="TedadeKhaleseMah" />
+          <ScalarProperty Name="ForushKhaleseMah" ColumnName="ForushKhaleseMah" />
+          <ScalarProperty Name="TedadeNakhaleseMah" ColumnName="TedadeNakhaleseMah" />
+          <ScalarProperty Name="ForushNakhaleseMah" ColumnName="ForushNakhaleseMah" />
+          <ScalarProperty Name="TedadeKhaleseSal" ColumnName="TedadeKhaleseSal" />
+          <ScalarProperty Name="ForushKhaleseSal" ColumnName="ForushKhaleseSal" />
+          <ScalarProperty Name="TedadeNakhaleseSal" ColumnName="TedadeNakhaleseSal" />
+          <ScalarProperty Name="ForushNakhaleseSal" ColumnName="ForushNakhaleseSal" />
+          <ScalarProperty Name="TedadAjza" ColumnName="TedadAjza" />
+          <ScalarProperty Name="VahedeSanjeshDs" ColumnName="VahedeSanjeshDs" />
+          <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+          <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+          <ScalarProperty Name="VahedeTejarisn" ColumnName="VahedeTejarisn" />
+          <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+          <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="paKala">
+      <EntityTypeMapping TypeName="SaleHistoryModel.paKala">
+        <MappingFragment StoreEntitySet="paKala">
+          <ScalarProperty Name="Sazandeh" ColumnName="Sazandeh" />
+          <ScalarProperty Name="ModateEngheza" ColumnName="ModateEngheza" />
+          <ScalarProperty Name="Negahdari" ColumnName="Negahdari" />
+          <ScalarProperty Name="NoeForooshSN" ColumnName="NoeForooshSN" />
+          <ScalarProperty Name="VazneNaKhales" ColumnName="VazneNaKhales" />
+          <ScalarProperty Name="MahiatKalaSN" ColumnName="MahiatKalaSN" />
+          <ScalarProperty Name="TimeStamp" ColumnName="TimeStamp" />
+          <ScalarProperty Name="RecChksum" ColumnName="RecChksum" />
+          <ScalarProperty Name="Host_Name" ColumnName="Host_Name" />
+          <ScalarProperty Name="UserID_Name" ColumnName="UserID_Name" />
+          <ScalarProperty Name="UnqStr" ColumnName="UnqStr" />
+          <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+          <ScalarProperty Name="TafsiliSN1" ColumnName="TafsiliSN1" />
+          <ScalarProperty Name="TafsiliSN" ColumnName="TafsiliSN" />
+          <ScalarProperty Name="AmvalStatus" ColumnName="AmvalStatus" />
+          <ScalarProperty Name="GhabelSaderat" ColumnName="GhabelSaderat" />
+          <ScalarProperty Name="GhabelTakhfif" ColumnName="GhabelTakhfif" />
+          <ScalarProperty Name="ForooshCode" ColumnName="ForooshCode" />
+          <ScalarProperty Name="BarCode" ColumnName="BarCode" />
+          <ScalarProperty Name="Ertefa" ColumnName="Ertefa" />
+          <ScalarProperty Name="Arz" ColumnName="Arz" />
+          <ScalarProperty Name="Tool" ColumnName="Tool" />
+          <ScalarProperty Name="Hajm" ColumnName="Hajm" />
+          <ScalarProperty Name="Vazn" ColumnName="Vazn" />
+          <ScalarProperty Name="DateEjad" ColumnName="DateEjad" />
+          <ScalarProperty Name="Gheymat" ColumnName="Gheymat" />
+          <ScalarProperty Name="Azmayesh" ColumnName="Azmayesh" />
+          <ScalarProperty Name="AmaliatStatus" ColumnName="AmaliatStatus" />
+          <ScalarProperty Name="PayeSN" ColumnName="PayeSN" />
+          <ScalarProperty Name="NameTejarilSN" ColumnName="NameTejarilSN" />
+          <ScalarProperty Name="NoeBasteBandiSN" ColumnName="NoeBasteBandiSN" />
+          <ScalarProperty Name="NoeMahsoolSN" ColumnName="NoeMahsoolSN" />
+          <ScalarProperty Name="NoeKalaSN" ColumnName="NoeKalaSN" />
+          <ScalarProperty Name="GorooheKalaSN" ColumnName="GorooheKalaSN" />
+          <ScalarProperty Name="KalaStatus" ColumnName="KalaStatus" />
+          <ScalarProperty Name="KalaLatinDs" ColumnName="KalaLatinDs" />
+          <ScalarProperty Name="DasteKalaNo" ColumnName="DasteKalaNo" />
+          <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+          <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+          <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="AmalkardeKalaeeyMoshtariyan">
+      <EntityTypeMapping TypeName="SaleHistoryModel.AmalkardeKalaeeyMoshtariyan">
+        <MappingFragment StoreEntitySet="AmalkardeKalaeeyMoshtariyan">
+          <ScalarProperty Name="GLN" ColumnName="GLN" />
+          <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+          <ScalarProperty Name="Mah" ColumnName="Mah" />
+          <ScalarProperty Name="Sal" ColumnName="Sal" />
+          <ScalarProperty Name="NoeAsnafSN" ColumnName="NoeAsnafSN" />
+          <ScalarProperty Name="Mantagheh" ColumnName="Mantagheh" />
+          <ScalarProperty Name="city" ColumnName="city" />
+          <ScalarProperty Name="Ostan" ColumnName="Ostan" />
+          <ScalarProperty Name="BargashtiyeMarjueieSlahi" ColumnName="BargashtiyeMarjueieSlahi" />
+          <ScalarProperty Name="TedadeMarjueieSlahi" ColumnName="TedadeMarjueieSlahi" />
+          <ScalarProperty Name="MarjueieSlahi" ColumnName="MarjueieSlahi" />
+          <ScalarProperty Name="BargashtiyeTakhfifToziei" ColumnName="BargashtiyeTakhfifToziei" />
+          <ScalarProperty Name="TedadeMarjueieToziei" ColumnName="TedadeMarjueieToziei" />
+          <ScalarProperty Name="MarjueieToziei" ColumnName="MarjueieToziei" />
+          <ScalarProperty Name="BargashtiyeTakhfifForush" ColumnName="BargashtiyeTakhfifForush" />
+          <ScalarProperty Name="TedadeMarjueieForush" ColumnName="TedadeMarjueieForush" />
+          <ScalarProperty Name="MarjueieForush" ColumnName="MarjueieForush" />
+          <ScalarProperty Name="Takhfif" ColumnName="Takhfif" />
+          <ScalarProperty Name="TedadeForusheNakhales" ColumnName="TedadeForusheNakhales" />
+          <ScalarProperty Name="ForusheNakhales" ColumnName="ForusheNakhales" />
+          <ScalarProperty Name="TedadeForusheKhales_Kilo" ColumnName="TedadeForusheKhales_Kilo" />
+          <ScalarProperty Name="TedadeForusheKhales" ColumnName="TedadeForusheKhales" />
+          <ScalarProperty Name="ForusheKhales" ColumnName="ForusheKhales" />
+          <ScalarProperty Name="VahedeSanjeshDs" ColumnName="VahedeSanjeshDs" />
+          <ScalarProperty Name="LastTedadAjza" ColumnName="LastTedadAjza" />
+          <ScalarProperty Name="NoeMahsoolDs" ColumnName="NoeMahsoolDs" />
+          <ScalarProperty Name="KalaLatinDs" ColumnName="KalaLatinDs" />
+          <ScalarProperty Name="GenericCode" ColumnName="GenericCode" />
+          <ScalarProperty Name="Kalads" ColumnName="Kalads" />
+          <ScalarProperty Name="Kalano" ColumnName="Kalano" />
+          <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+          <ScalarProperty Name="TaminkonandeDs" ColumnName="TaminkonandeDs" />
+          <ScalarProperty Name="Taminkonandeno" ColumnName="Taminkonandeno" />
+          <ScalarProperty Name="TaminKonandeSN" ColumnName="TaminKonandeSN" />
+          <ScalarProperty Name="AsnafDs" ColumnName="AsnafDs" />
+          <ScalarProperty Name="NoeAsnafDs" ColumnName="NoeAsnafDs" />
+          <ScalarProperty Name="ShopName" ColumnName="ShopName" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="Tel" ColumnName="Tel" />
+          <ScalarProperty Name="MoshtariDs" ColumnName="MoshtariDs" />
+          <ScalarProperty Name="Moshtarino" ColumnName="Moshtarino" />
+          <ScalarProperty Name="MoshtariSN" ColumnName="MoshtariSN" />
+          <ScalarProperty Name="Tarikh" ColumnName="Tarikh" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Vw_wrpNoeAsnaf">
+      <EntityTypeMapping TypeName="SaleHistoryModel.Vw_wrpNoeAsnaf">
+        <MappingFragment StoreEntitySet="Vw_wrpNoeAsnaf">
+          <ScalarProperty Name="NoeAsnafDs" ColumnName="NoeAsnafDs" />
+          <ScalarProperty Name="NoeAsnafSN" ColumnName="NoeAsnafSN" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Vw_wrpTaminKonandehLogin_Role">
+      <EntityTypeMapping TypeName="SaleHistoryModel.Vw_wrpTaminKonandehLogin_Role">
+        <MappingFragment StoreEntitySet="Vw_wrpTaminKonandehLogin_Role">
+          <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+          <ScalarProperty Name="TaminKonandeNo" ColumnName="TaminKonandeNo" />
+          <ScalarProperty Name="ApiHash" ColumnName="ApiHash" />
+          <ScalarProperty Name="ShowVazn" ColumnName="ShowVazn" />
+          <ScalarProperty Name="SpecialUser" ColumnName="SpecialUser" />
+          <ScalarProperty Name="LastEdit" ColumnName="LastEdit" />
+          <ScalarProperty Name="Tel" ColumnName="Tel" />
+          <ScalarProperty Name="OperatorName" ColumnName="OperatorName" />
+          <ScalarProperty Name="UserType" ColumnName="UserType" />
+          <ScalarProperty Name="PasswordEn" ColumnName="PasswordEn" />
+          <ScalarProperty Name="FlagAdmin" ColumnName="FlagAdmin" />
+          <ScalarProperty Name="LPasswordTag" ColumnName="LPasswordTag" />
+          <ScalarProperty Name="Password" ColumnName="Password" />
+          <ScalarProperty Name="UserName" ColumnName="UserName" />
+          <ScalarProperty Name="TaminKonandehSN" ColumnName="TaminKonandehSN" />
+          <ScalarProperty Name="TaminKonandehLoginSN" ColumnName="TaminKonandehLoginSN" />
+          <ScalarProperty Name="RoleID" ColumnName="RoleID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <FunctionImportMapping FunctionImportName="IsUserInRole" FunctionName="SaleHistoryModel.Store.IsUserInRole" />
+    <EntitySetMapping Name="paVahedeTejari">
+      <EntityTypeMapping TypeName="SaleHistoryModel.paVahedeTejari">
+        <MappingFragment StoreEntitySet="paVahedeTejari">
+          <ScalarProperty Name="CompanyID" ColumnName="CompanyID" />
+          <ScalarProperty Name="TimeStamp" ColumnName="TimeStamp" />
+          <ScalarProperty Name="RecChksum" ColumnName="RecChksum" />
+          <ScalarProperty Name="Host_Name" ColumnName="Host_Name" />
+          <ScalarProperty Name="UserID_Name" ColumnName="UserID_Name" />
+          <ScalarProperty Name="UnqStr" ColumnName="UnqStr" />
+          <ScalarProperty Name="PayeSN" ColumnName="PayeSN" />
+          <ScalarProperty Name="Tozih" ColumnName="Tozih" />
+          <ScalarProperty Name="Fax" ColumnName="Fax" />
+          <ScalarProperty Name="Tel" ColumnName="Tel" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+          <ScalarProperty Name="Url" ColumnName="Url" />
+          <ScalarProperty Name="POBOX" ColumnName="POBOX" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="RabetName" ColumnName="RabetName" />
+          <ScalarProperty Name="CountrySN" ColumnName="CountrySN" />
+          <ScalarProperty Name="SabtNo" ColumnName="SabtNo" />
+          <ScalarProperty Name="TasisDate" ColumnName="TasisDate" />
+          <ScalarProperty Name="ModirName" ColumnName="ModirName" />
+          <ScalarProperty Name="NahieSN" ColumnName="NahieSN" />
+          <ScalarProperty Name="NoeVahedeTejariSN" ColumnName="NoeVahedeTejariSN" />
+          <ScalarProperty Name="Identifier" ColumnName="Identifier" />
+          <ScalarProperty Name="Saham" ColumnName="Saham" />
+          <ScalarProperty Name="OzveGorooh" ColumnName="OzveGorooh" />
+          <ScalarProperty Name="PedarVahedeTejariSN" ColumnName="PedarVahedeTejariSN" />
+          <ScalarProperty Name="VahedeTejariStatus" ColumnName="VahedeTejariStatus" />
+          <ScalarProperty Name="VahedeTejariNo" ColumnName="VahedeTejariNo" />
+          <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+          <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="RavandeForoosh">
+      <EntityTypeMapping TypeName="SaleHistoryModel.RavandeForoosh">
+        <MappingFragment StoreEntitySet="RavandeForoosh">
+          <ScalarProperty Name="MojoodiRoozRial_Kol" ColumnName="MojoodiRoozRial_Kol" />
+          <ScalarProperty Name="MojoodiRoozKarton_Kol" ColumnName="MojoodiRoozKarton_Kol" />
+          <ScalarProperty Name="MojoodiRooz_Kol" ColumnName="MojoodiRooz_Kol" />
+          <ScalarProperty Name="JayezeFactorKarton" ColumnName="JayezeFactorKarton" />
+          <ScalarProperty Name="JayezeFactorRial" ColumnName="JayezeFactorRial" />
+          <ScalarProperty Name="JayezeFactorTedad" ColumnName="JayezeFactorTedad" />
+          <ScalarProperty Name="MojudiEmrooz_KolKarton" ColumnName="MojudiEmrooz_KolKarton" />
+          <ScalarProperty Name="MojudiEmroozKarton" ColumnName="MojudiEmroozKarton" />
+          <ScalarProperty Name="KartoneKhaleseRuz" ColumnName="KartoneKhaleseRuz" />
+          <ScalarProperty Name="MojodiVazni_Shoab" ColumnName="MojodiVazni_Shoab" />
+          <ScalarProperty Name="MojodiVazni_Kol" ColumnName="MojodiVazni_Kol" />
+          <ScalarProperty Name="MojudiEmrooz_Kol" ColumnName="MojudiEmrooz_Kol" />
+          <ScalarProperty Name="MojudiEmrooz_Shoab" ColumnName="MojudiEmrooz_Shoab" />
+          <ScalarProperty Name="TaminKonandeSN" ColumnName="TaminKonandeSN" />
+          <ScalarProperty Name="MojoodiRooz" ColumnName="MojoodiRooz" />
+          <ScalarProperty Name="Meghdaresadereh" ColumnName="Meghdaresadereh" />
+          <ScalarProperty Name="MeghdareVaredeh" ColumnName="MeghdareVaredeh" />
+          <ScalarProperty Name="MojodiVazni" ColumnName="MojodiVazni" />
+          <ScalarProperty Name="ForoshVazni" ColumnName="ForoshVazni" />
+          <ScalarProperty Name="MojudiEmrooz" ColumnName="MojudiEmrooz" />
+          <ScalarProperty Name="TedadeKhaleseRuz" ColumnName="TedadeKhaleseRuz" />
+          <ScalarProperty Name="ForushKhaleseRuz" ColumnName="ForushKhaleseRuz" />
+          <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+          <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+          <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+          <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+          <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+          <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+          <ScalarProperty Name="SodoorDate" ColumnName="SodoorDate" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <FunctionImportMapping FunctionImportName="wrpSPR_ForooshMojodi_Codegeneric" FunctionName="SaleHistoryModel.Store.wrpSPR_ForooshMojodi_Codegeneric">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="SaleHistoryModel.wrpSPR_ForooshMojodi_Codegeneric_Result">
+          <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+          <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+          <ScalarProperty Name="GenericCode" ColumnName="GenericCode" />
+          <ScalarProperty Name="KalaLatinDs" ColumnName="KalaLatinDs" />
+          <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+          <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+          <ScalarProperty Name="TedadeSal" ColumnName="TedadeSal" />
+          <ScalarProperty Name="Mojodi" ColumnName="Mojodi" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="GetTaminKonandeh_Daroo" FunctionName="SaleHistoryModel.Store.GetTaminKonandeh_Daroo">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="SaleHistoryModel.GetTaminKonandeh_Daroo_Result">
+          <ScalarProperty Name="TaminKonandehSN" ColumnName="TaminKonandehSN" />
+          <ScalarProperty Name="TaminKonandehDs" ColumnName="TaminKonandehDs" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <EntitySetMapping Name="Vw_TimeRecord">
+      <EntityTypeMapping TypeName="SaleHistoryModel.Vw_TimeRecord">
+        <MappingFragment StoreEntitySet="Vw_TimeRecord">
+          <ScalarProperty Name="IsShow" ColumnName="IsShow" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+          <ScalarProperty Name="LastTime" ColumnName="LastTime" />
+          <ScalarProperty Name="LastDate" ColumnName="LastDate" />
+          <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+          <ScalarProperty Name="VahedeTejariNo" ColumnName="VahedeTejariNo" />
+          <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+          <ScalarProperty Name="DataBaseName" ColumnName="DataBaseName" />
+          <ScalarProperty Name="DataBaseSN" ColumnName="DataBaseSN" />
+          <ScalarProperty Name="ServerName" ColumnName="ServerName" />
+          <ScalarProperty Name="ServerKeyID" ColumnName="ServerKeyID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <FunctionImportMapping FunctionImportName="GetForooshShoabMahanehDaroee" FunctionName="SaleHistoryModel.Store.GetForooshShoabMahanehDaroee">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="SaleHistoryModel.GetForooshShoabMahanehDaroee_Result">
+          <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+          <ScalarProperty Name="ForushKhaleseMah" ColumnName="ForushKhaleseMah" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <EntitySetMapping Name="tblMojoodiParsDaroo">
+      <EntityTypeMapping TypeName="SaleHistoryModel.tblMojoodiParsDaroo">
+        <MappingFragment StoreEntitySet="tblMojoodiParsDaroo">
+          <ScalarProperty Name="TimeMojoodi" ColumnName="TimeMojoodi" />
+          <ScalarProperty Name="Mojoodi" ColumnName="Mojoodi" />
+          <ScalarProperty Name="VahedeSanjeshDs" ColumnName="VahedeSanjeshDs" />
+          <ScalarProperty Name="MahiatKalaDS" ColumnName="MahiatKalaDS" />
+          <ScalarProperty Name="KalaLatinDs" ColumnName="KalaLatinDs" />
+          <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+          <ScalarProperty Name="kalano" ColumnName="kalano" />
+          <ScalarProperty Name="TaminKonandehSn" ColumnName="TaminKonandehSn" />
+          <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TblDetailAccessReport">
+      <EntityTypeMapping TypeName="SaleHistoryModel.TblDetailAccessReport">
+        <MappingFragment StoreEntitySet="TblDetailAccessReport">
+          <ScalarProperty Name="ReportName" ColumnName="ReportName" />
+          <ScalarProperty Name="GroupAccessTaminKonandehSN" ColumnName="GroupAccessTaminKonandehSN" />
+          <ScalarProperty Name="DetailAccessReportSN" ColumnName="DetailAccessReportSN" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TblDetailAccessTaminKonandeh">
+      <EntityTypeMapping TypeName="SaleHistoryModel.TblDetailAccessTaminKonandeh">
+        <MappingFragment StoreEntitySet="TblDetailAccessTaminKonandeh">
+          <ScalarProperty Name="TaminKonandehSN" ColumnName="TaminKonandehSN" />
+          <ScalarProperty Name="GroupAccessTaminKonandehSN" ColumnName="GroupAccessTaminKonandehSN" />
+          <ScalarProperty Name="DetailAccessTaminKonandehSN" ColumnName="DetailAccessTaminKonandehSN" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TblGroupAccessTaminKonandeh">
+      <EntityTypeMapping TypeName="SaleHistoryModel.TblGroupAccessTaminKonandeh">
+        <MappingFragment StoreEntitySet="TblGroupAccessTaminKonandeh">
+          <ScalarProperty Name="GroupAccessTaminKonandehDS" ColumnName="GroupAccessTaminKonandehDS" />
+          <ScalarProperty Name="GroupAccessTaminKonandehNO" ColumnName="GroupAccessTaminKonandehNO" />
+          <ScalarProperty Name="GroupAccessTaminKonandehSN" ColumnName="GroupAccessTaminKonandehSN" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="KalaMojoodiEnghezaDate">
+      <EntityTypeMapping TypeName="SaleHistoryModel.KalaMojoodiEnghezaDate">
+        <MappingFragment StoreEntitySet="KalaMojoodiEnghezaDate">
+          <ScalarProperty Name="MojoodiNerkhKharid" ColumnName="MojoodiNerkhKharid" />
+          <ScalarProperty Name="MojoodiNerkhForoosh" ColumnName="MojoodiNerkhForoosh" />
+          <ScalarProperty Name="NerkhKharid" ColumnName="NerkhKharid" />
+          <ScalarProperty Name="NerkhForoosh" ColumnName="NerkhForoosh" />
+          <ScalarProperty Name="TedadAjza" ColumnName="TedadAjza" />
+          <ScalarProperty Name="OCR" ColumnName="OCR" />
+          <ScalarProperty Name="TarikhVaredeh" ColumnName="TarikhVaredeh" />
+          <ScalarProperty Name="Mojoodi" ColumnName="Mojoodi" />
+          <ScalarProperty Name="RoozTaEngheza" ColumnName="RoozTaEngheza" />
+          <ScalarProperty Name="NoeVahedeTejariDs" ColumnName="NoeVahedeTejariDs" />
+          <ScalarProperty Name="NoeVahedeTejariSN" ColumnName="NoeVahedeTejariSN" />
+          <ScalarProperty Name="TaminKonandehDS" ColumnName="TaminKonandehDS" />
+          <ScalarProperty Name="TaminKonandehSN" ColumnName="TaminKonandehSN" />
+          <ScalarProperty Name="NoeMahsoolDS" ColumnName="NoeMahsoolDS" />
+          <ScalarProperty Name="NoeMahsoolSN" ColumnName="NoeMahsoolSN" />
+          <ScalarProperty Name="GorooheKalaDs" ColumnName="GorooheKalaDs" />
+          <ScalarProperty Name="GorooheKalaSN" ColumnName="GorooheKalaSN" />
+          <ScalarProperty Name="EnghezaDate" ColumnName="EnghezaDate" />
+          <ScalarProperty Name="ShomarehRahgiri" ColumnName="ShomarehRahgiri" />
+          <ScalarProperty Name="KalaPhizikiSN" ColumnName="KalaPhizikiSN" />
+          <ScalarProperty Name="KalaDS" ColumnName="KalaDS" />
+          <ScalarProperty Name="KalaNO" ColumnName="KalaNO" />
+          <ScalarProperty Name="KalaSn" ColumnName="KalaSn" />
+          <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+          <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+          <ScalarProperty Name="KalaMojoodiEnghezaDateSN" ColumnName="KalaMojoodiEnghezaDateSN" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="wrpTaminKonandehLogin">
+      <EntityTypeMapping TypeName="SaleHistoryModel.wrpTaminKonandehLogin">
+        <MappingFragment StoreEntitySet="wrpTaminKonandehLogin">
+          <ScalarProperty Name="ApiHash" ColumnName="ApiHash" />
+          <ScalarProperty Name="ShowVazn" ColumnName="ShowVazn" />
+          <ScalarProperty Name="SpecialUser" ColumnName="SpecialUser" />
+          <ScalarProperty Name="LastEdit" ColumnName="LastEdit" />
+          <ScalarProperty Name="Tel" ColumnName="Tel" />
+          <ScalarProperty Name="OperatorName" ColumnName="OperatorName" />
+          <ScalarProperty Name="UserType" ColumnName="UserType" />
+          <ScalarProperty Name="PasswordEn" ColumnName="PasswordEn" />
+          <ScalarProperty Name="FlagAdmin" ColumnName="FlagAdmin" />
+          <ScalarProperty Name="LPasswordTag" ColumnName="LPasswordTag" />
+          <ScalarProperty Name="Password" ColumnName="Password" />
+          <ScalarProperty Name="UserName" ColumnName="UserName" />
+          <ScalarProperty Name="TaminKonandehSN" ColumnName="TaminKonandehSN" />
+          <ScalarProperty Name="TaminKonandehLoginSN" ColumnName="TaminKonandehLoginSN" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="abBarnamehamlTamin">
+      <EntityTypeMapping TypeName="SaleHistoryModel.abBarnamehamlTamin">
+        <MappingFragment StoreEntitySet="abBarnamehamlTamin">
+          <ScalarProperty Name="IsReceive" ColumnName="IsReceive" />
+          <ScalarProperty Name="IsSend" ColumnName="IsSend" />
+          <ScalarProperty Name="SabtDate" ColumnName="SabtDate" />
+          <ScalarProperty Name="ErsalDate" ColumnName="ErsalDate" />
+          <ScalarProperty Name="MeghdareAdad" ColumnName="MeghdareAdad" />
+          <ScalarProperty Name="MeghdareKarton" ColumnName="MeghdareKarton" />
+          <ScalarProperty Name="KalaNO" ColumnName="KalaNO" />
+          <ScalarProperty Name="OrderNO" ColumnName="OrderNO" />
+          <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+          <ScalarProperty Name="BarnameHamlSN" ColumnName="BarnameHamlSN" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="AmareChardahMahaneh">
+      <EntityTypeMapping TypeName="SaleHistoryModel.AmareChardahMahaneh">
+        <MappingFragment StoreEntitySet="AmareChardahMahaneh">
+          <ScalarProperty Name="RialBudget" ColumnName="RialBudget" />
+          <ScalarProperty Name="TedadBudget" ColumnName="TedadBudget" />
+          <ScalarProperty Name="MojudiRiyaliNerkheForoosh" ColumnName="MojudiRiyaliNerkheForoosh" />
+          <ScalarProperty Name="Sal" ColumnName="Sal" />
+          <ScalarProperty Name="Mah" ColumnName="Mah" />
+          <ScalarProperty Name="MojudiRiyaliBeNerkheKharid" ColumnName="MojudiRiyaliBeNerkheKharid" />
+          <ScalarProperty Name="Mojudi" ColumnName="Mojudi" />
+          <ScalarProperty Name="MojudiRiyali" ColumnName="MojudiRiyali" />
+          <ScalarProperty Name="MojudiFiziki" ColumnName="MojudiFiziki" />
+          <ScalarProperty Name="TedadeKhaleseRuz" ColumnName="TedadeKhaleseRuz" />
+          <ScalarProperty Name="ForushKhaleseRuz" ColumnName="ForushKhaleseRuz" />
+          <ScalarProperty Name="TedadeNakhaleseRuz" ColumnName="TedadeNakhaleseRuz" />
+          <ScalarProperty Name="ForushNakhaleseRuz" ColumnName="ForushNakhaleseRuz" />
+          <ScalarProperty Name="TedadeKhaleseMah" ColumnName="TedadeKhaleseMah" />
+          <ScalarProperty Name="ForushKhaleseMah" ColumnName="ForushKhaleseMah" />
+          <ScalarProperty Name="TedadeNakhaleseMah" ColumnName="TedadeNakhaleseMah" />
+          <ScalarProperty Name="ForushNakhaleseMah" ColumnName="ForushNakhaleseMah" />
+          <ScalarProperty Name="TedadeKhaleseSal" ColumnName="TedadeKhaleseSal" />
+          <ScalarProperty Name="ForushKhaleseSal" ColumnName="ForushKhaleseSal" />
+          <ScalarProperty Name="TedadeNakhaleseSal" ColumnName="TedadeNakhaleseSal" />
+          <ScalarProperty Name="ForushNakhaleseSal" ColumnName="ForushNakhaleseSal" />
+          <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+          <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+          <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+          <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+          <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+          <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+          <ScalarProperty Name="TaminKonandeSN" ColumnName="TaminKonandeSN" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <FunctionImportMapping FunctionImportName="GetTaminKonandeganWithNoLoginUser" FunctionName="SaleHistoryModel.Store.GetTaminKonandeganWithNoLoginUser">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="SaleHistoryModel.GetTaminKonandeganWithNoLoginUser_Result">
+          <ScalarProperty Name="TaminKonandehSN" ColumnName="TaminKonandehSN" />
+          <ScalarProperty Name="TaminKonandehDs" ColumnName="TaminKonandehDs" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <EntitySetMapping Name="rpForooshPakhshKala">
+      <EntityTypeMapping TypeName="SaleHistoryModel.rpForooshPakhshKala">
+        <MappingFragment StoreEntitySet="rpForooshPakhshKala">
+          <ScalarProperty Name="UpDateTime" ColumnName="UpDateTime" />
+          <ScalarProperty Name="RialForoosh" ColumnName="RialForoosh" />
+          <ScalarProperty Name="kartonForoosh" ColumnName="kartonForoosh" />
+          <ScalarProperty Name="TedadForoosh" ColumnName="TedadForoosh" />
+          <ScalarProperty Name="TaminKonandeSN" ColumnName="TaminKonandeSN" />
+          <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+          <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+          <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+          <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+          <ScalarProperty Name="PakhshDate" ColumnName="PakhshDate" />
+          <ScalarProperty Name="factorDate" ColumnName="factorDate" />
+          <ScalarProperty Name="VahedetejariDs" ColumnName="VahedetejariDs" />
+          <ScalarProperty Name="VahedetejariSN" ColumnName="VahedetejariSN" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="rpForooshForTaminKonandeh_WS">
+      <EntityTypeMapping TypeName="SaleHistoryModel.rpForooshForTaminKonandeh_WS">
+        <MappingFragment StoreEntitySet="rpForooshForTaminKonandeh_WS">
+          <ScalarProperty Name="TimeStamp" ColumnName="TimeStamp" />
+          <ScalarProperty Name="DeliveryDate" ColumnName="DeliveryDate" />
+          <ScalarProperty Name="UpdateTime" ColumnName="UpdateTime" />
+          <ScalarProperty Name="GLN" ColumnName="GLN" />
+          <ScalarProperty Name="HIX" ColumnName="HIX" />
+          <ScalarProperty Name="VisitorName" ColumnName="VisitorName" />
+          <ScalarProperty Name="VisitorID" ColumnName="VisitorID" />
+          <ScalarProperty Name="ProductName" ColumnName="ProductName" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="long" ColumnName="long" />
+          <ScalarProperty Name="lat" ColumnName="lat" />
+          <ScalarProperty Name="RegionalMunicipality" ColumnName="RegionalMunicipality" />
+          <ScalarProperty Name="Address" ColumnName="Address" />
+          <ScalarProperty Name="CustomerTel" ColumnName="CustomerTel" />
+          <ScalarProperty Name="CustomerType" ColumnName="CustomerType" />
+          <ScalarProperty Name="CustomerName" ColumnName="CustomerName" />
+          <ScalarProperty Name="CustomerID" ColumnName="CustomerID" />
+          <ScalarProperty Name="CityName" ColumnName="CityName" />
+          <ScalarProperty Name="CityID" ColumnName="CityID" />
+          <ScalarProperty Name="CenterName" ColumnName="CenterName" />
+          <ScalarProperty Name="CenterID" ColumnName="CenterID" />
+          <ScalarProperty Name="ExpireDate" ColumnName="ExpireDate" />
+          <ScalarProperty Name="BatchNumber" ColumnName="BatchNumber" />
+          <ScalarProperty Name="IsPrize" ColumnName="IsPrize" />
+          <ScalarProperty Name="RecordType" ColumnName="RecordType" />
+          <ScalarProperty Name="RecordTypeID" ColumnName="RecordTypeID" />
+          <ScalarProperty Name="Price" ColumnName="Price" />
+          <ScalarProperty Name="Quantity" ColumnName="Quantity" />
+          <ScalarProperty Name="LastModifyDate" ColumnName="LastModifyDate" />
+          <ScalarProperty Name="CreationDate" ColumnName="CreationDate" />
+          <ScalarProperty Name="FactorDate" ColumnName="FactorDate" />
+          <ScalarProperty Name="FactorID" ColumnName="FactorID" />
+          <ScalarProperty Name="ProviderName" ColumnName="ProviderName" />
+          <ScalarProperty Name="ProviderID" ColumnName="ProviderID" />
+          <ScalarProperty Name="UniqueID" ColumnName="UniqueID" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="rpMojoodiForTaminKonandeh_WS">
+      <EntityTypeMapping TypeName="SaleHistoryModel.rpMojoodiForTaminKonandeh_WS">
+        <MappingFragment StoreEntitySet="rpMojoodiForTaminKonandeh_WS">
+          <ScalarProperty Name="TimeStamp" ColumnName="TimeStamp" />
+          <ScalarProperty Name="UniqueID" ColumnName="UniqueID" />
+          <ScalarProperty Name="UpdateTime" ColumnName="UpdateTime" />
+          <ScalarProperty Name="MojoodiRiali" ColumnName="MojoodiRiali" />
+          <ScalarProperty Name="MojoodiLock" ColumnName="MojoodiLock" />
+          <ScalarProperty Name="MojoodiDarRah" ColumnName="MojoodiDarRah" />
+          <ScalarProperty Name="MojoodiZayeat" ColumnName="MojoodiZayeat" />
+          <ScalarProperty Name="Mojoodi" ColumnName="Mojoodi" />
+          <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+          <ScalarProperty Name="EnghezaDate" ColumnName="EnghezaDate" />
+          <ScalarProperty Name="ShomarehRahgiri" ColumnName="ShomarehRahgiri" />
+          <ScalarProperty Name="KalaDS" ColumnName="KalaDS" />
+          <ScalarProperty Name="KalaNO" ColumnName="KalaNO" />
+          <ScalarProperty Name="TaminKonandehSN" ColumnName="TaminKonandehSN" />
+          <ScalarProperty Name="TaminKonandehDS" ColumnName="TaminKonandehDS" />
+          <ScalarProperty Name="VahedetejariDS" ColumnName="VahedetejariDS" />
+          <ScalarProperty Name="VahedetejariSN" ColumnName="VahedetejariSN" />
+          <ScalarProperty Name="Tarikh" ColumnName="Tarikh" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="rpTaghirNerkh_Web">
+      <EntityTypeMapping TypeName="SaleHistoryModel.rpTaghirNerkh_Web">
+        <MappingFragment StoreEntitySet="rpTaghirNerkh_Web">
+          <ScalarProperty Name="GTIN" ColumnName="GTIN" />
+          <ScalarProperty Name="IRC" ColumnName="IRC" />
+          <ScalarProperty Name="NerkhMasrafKonandeh" ColumnName="NerkhMasrafKonandeh" />
+          <ScalarProperty Name="NerkhForoosh" ColumnName="NerkhForoosh" />
+          <ScalarProperty Name="NerkhKharid" ColumnName="NerkhKharid" />
+          <ScalarProperty Name="TarikhNerkhForoosh" ColumnName="TarikhNerkhForoosh" />
+          <ScalarProperty Name="TarikhNerkhKharid" ColumnName="TarikhNerkhKharid" />
+          <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+          <ScalarProperty Name="kalano" ColumnName="kalano" />
+          <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+          <ScalarProperty Name="TaminVahedeTejariDs" ColumnName="TaminVahedeTejariDs" />
+          <ScalarProperty Name="TaminVahedeTejariSN" ColumnName="TaminVahedeTejariSN" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <FunctionImportMapping FunctionImportName="f_rpSpG_GetForooshMojoodi_ForWS" FunctionName="SaleHistoryModel.Store.f_rpSpG_GetForooshMojoodi_ForWS">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="SaleHistoryModel.f_rpSpG_GetForooshMojoodi_ForWS_Result">
+          <ScalarProperty Name="ProviderName" ColumnName="ProviderName" />
+          <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+          <ScalarProperty Name="ProductName" ColumnName="ProductName" />
+          <ScalarProperty Name="TedadForooshkhales" ColumnName="TedadForooshkhales" />
+          <ScalarProperty Name="RialForooshkhales" ColumnName="RialForooshkhales" />
+          <ScalarProperty Name="TedadMojoodi" ColumnName="TedadMojoodi" />
+          <ScalarProperty Name="RialMojoodi" ColumnName="RialMojoodi" />
+          <ScalarProperty Name="Tedadprize" ColumnName="Tedadprize" />
+          <ScalarProperty Name="TedadMarjoo" ColumnName="TedadMarjoo" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="FillLogEvents" FunctionName="SaleHistoryModel.Store.FillLogEvents" />
+    <EntitySetMapping Name="RavandeForooshByDarkhast">
+      <EntityTypeMapping TypeName="SaleHistoryModel.RavandeForooshByDarkhast">
+        <MappingFragment StoreEntitySet="RavandeForooshByDarkhast">
+          <ScalarProperty Name="MojoodiRoozRial_Kol" ColumnName="MojoodiRoozRial_Kol" />
+          <ScalarProperty Name="MojoodiRoozKarton_Kol" ColumnName="MojoodiRoozKarton_Kol" />
+          <ScalarProperty Name="MojoodiRooz_Kol" ColumnName="MojoodiRooz_Kol" />
+          <ScalarProperty Name="JayezeFactorKarton" ColumnName="JayezeFactorKarton" />
+          <ScalarProperty Name="JayezeFactorRial" ColumnName="JayezeFactorRial" />
+          <ScalarProperty Name="JayezeFactorTedad" ColumnName="JayezeFactorTedad" />
+          <ScalarProperty Name="MojudiEmrooz_KolKarton" ColumnName="MojudiEmrooz_KolKarton" />
+          <ScalarProperty Name="MojudiEmroozKarton" ColumnName="MojudiEmroozKarton" />
+          <ScalarProperty Name="KartoneKhaleseRuz" ColumnName="KartoneKhaleseRuz" />
+          <ScalarProperty Name="MojodiVazni_Shoab" ColumnName="MojodiVazni_Shoab" />
+          <ScalarProperty Name="MojodiVazni_Kol" ColumnName="MojodiVazni_Kol" />
+          <ScalarProperty Name="MojudiEmrooz_Kol" ColumnName="MojudiEmrooz_Kol" />
+          <ScalarProperty Name="MojudiEmrooz_Shoab" ColumnName="MojudiEmrooz_Shoab" />
+          <ScalarProperty Name="TaminKonandeSN" ColumnName="TaminKonandeSN" />
+          <ScalarProperty Name="MojoodiRooz" ColumnName="MojoodiRooz" />
+          <ScalarProperty Name="Meghdaresadereh" ColumnName="Meghdaresadereh" />
+          <ScalarProperty Name="MeghdareVaredeh" ColumnName="MeghdareVaredeh" />
+          <ScalarProperty Name="MojodiVazni" ColumnName="MojodiVazni" />
+          <ScalarProperty Name="ForoshVazni" ColumnName="ForoshVazni" />
+          <ScalarProperty Name="MojudiEmrooz" ColumnName="MojudiEmrooz" />
+          <ScalarProperty Name="TedadeKhaleseRuz" ColumnName="TedadeKhaleseRuz" />
+          <ScalarProperty Name="ForushKhaleseRuz" ColumnName="ForushKhaleseRuz" />
+          <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+          <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+          <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+          <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+          <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+          <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+          <ScalarProperty Name="DarkhastDate" ColumnName="DarkhastDate" />
+          <ScalarProperty Name="ID" ColumnName="ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <FunctionImportMapping FunctionImportName="f_rpSPG_RavandeForoosh" FunctionName="SaleHistoryModel.Store.f_rpSPG_RavandeForoosh">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="SaleHistoryModel.f_rpSPG_RavandeForoosh">
+          <ScalarProperty Name="KalaDs" ColumnName="KalaDS" />
+          <ScalarProperty Name="TaminKonandeSN" ColumnName="TaminKonandeSN" />
+          <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+          <ScalarProperty Name="MojudiEmrooz" ColumnName="MojudiEmrooz" />
+          <ScalarProperty Name="MojudiEmrooz_Kol" ColumnName="MojudiEmrooz_Kol" />
+          <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+          <ScalarProperty Name="SodoorDate" ColumnName="SodoorDate" />
+          <ScalarProperty Name="ForushKhaleseRuz" ColumnName="ForushKhaleseRuz" />
+          <ScalarProperty Name="TedadeKhaleseRuz" ColumnName="TedadeKhaleseRuz" />
+          <ScalarProperty Name="ForoshVazni" ColumnName="ForoshVazni" />
+          <ScalarProperty Name="KartoneKhaleseRuz" ColumnName="KartoneKhaleseRuz" />
+          <ScalarProperty Name="JayezeFactorRial" ColumnName="JayezeFactorRial" />
+          <ScalarProperty Name="JayezeFactorTedad" ColumnName="JayezeFactorTedad" />
+          <ScalarProperty Name="MojudiEmroozKarton" ColumnName="MojudiEmroozKarton" />
+          <ScalarProperty Name="MojodiVazni" ColumnName="MojodiVazni" />
+          <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+          <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+    <FunctionImportMapping FunctionImportName="f_rpSPG_RavandeForooshByDateDarkhast" FunctionName="SaleHistoryModel.Store.f_rpSPG_RavandeForooshByDateDarkhast">
+      <ResultMapping>
+        <ComplexTypeMapping TypeName="SaleHistoryModel.f_rpSPG_RavandeForoosh">
+          <ScalarProperty Name="KalaDs" ColumnName="KalaDS" />
+          <ScalarProperty Name="TaminKonandeSN" ColumnName="TaminKonandeSN" />
+          <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+          <ScalarProperty Name="MojudiEmrooz" ColumnName="MojudiEmrooz" />
+          <ScalarProperty Name="MojudiEmrooz_Kol" ColumnName="MojudiEmrooz_Kol" />
+          <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+          <ScalarProperty Name="SodoorDate" ColumnName="SodoorDate" />
+          <ScalarProperty Name="ForushKhaleseRuz" ColumnName="ForushKhaleseRuz" />
+          <ScalarProperty Name="TedadeKhaleseRuz" ColumnName="TedadeKhaleseRuz" />
+          <ScalarProperty Name="ForoshVazni" ColumnName="ForoshVazni" />
+          <ScalarProperty Name="KartoneKhaleseRuz" ColumnName="KartoneKhaleseRuz" />
+          <ScalarProperty Name="JayezeFactorRial" ColumnName="JayezeFactorRial" />
+          <ScalarProperty Name="JayezeFactorTedad" ColumnName="JayezeFactorTedad" />
+          <ScalarProperty Name="MojudiEmroozKarton" ColumnName="MojudiEmroozKarton" />
+          <ScalarProperty Name="MojodiVazni" ColumnName="MojodiVazni" />
+          <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+          <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+        </ComplexTypeMapping>
+      </ResultMapping>
+    </FunctionImportMapping>
+  </EntityContainerMapping>
+</Mapping>

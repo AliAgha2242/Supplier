@@ -1,0 +1,684 @@
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\obj\Debug\Suppliers.csproj.AssemblyReference.cache
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\obj\Debug\Suppliers.csproj.CoreCompileInputs.cache
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Suppliers.dll.config
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Suppliers.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Suppliers.pdb
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Antlr3.Runtime.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\EntityFramework.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\EntityFramework.SqlServer.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Kendo.Mvc.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.AspNet.Identity.Core.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.AspNet.Identity.Owin.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Azure.AppService.ApiApps.Service.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.IO.RecyclableMemoryStream.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.Cookies.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.Facebook.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.Google.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.OAuth.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.Twitter.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Web.Infrastructure.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Newtonsoft.Json.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Owin.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Suppliers.Common.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Suppliers.ModelViews.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Suppliers.Repository.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Net.Http.Formatting.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Helpers.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Http.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Http.WebHost.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Mvc.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Optimization.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Razor.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.WebPages.Deployment.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.WebPages.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.WebPages.Razor.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\WebGrease.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Dapper.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Suppliers.Common.pdb
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Suppliers.ModelViews.pdb
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Suppliers.Repository.pdb
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\EntityFramework.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\EntityFramework.SqlServer.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Kendo.Mvc.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.AspNet.Identity.Core.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.IO.RecyclableMemoryStream.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Newtonsoft.Json.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Net.Http.Formatting.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Helpers.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Mvc.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Razor.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.WebPages.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.WebPages.Deployment.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.WebPages.Razor.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Optimization.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Antlr3.Runtime.pdb
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Http.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Http.WebHost.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.AspNet.Identity.Owin.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.Facebook.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.Cookies.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.OAuth.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.Google.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.Twitter.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Dapper.pdb
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Dapper.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\bg-BG\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\cs-CZ\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\da-DK\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\de-DE\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\es-ES\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\fr-CA\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\fr-FR\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\it-IT\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\nl-NL\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\pl-PL\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\pt-BR\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\pt-PT\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\ro-RO\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\ru-RU\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\sk-SK\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\sv-SE\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\tr-TR\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\uk-UA\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\zh-CN\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\obj\Debug\Suppliers.csproj.CopyComplete
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\obj\Debug\Suppliers.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\obj\Debug\Suppliers.pdb
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Suppliers.dll.config
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Suppliers.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Suppliers.pdb
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Antlr3.Runtime.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\EntityFramework.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\EntityFramework.SqlServer.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Kendo.Mvc.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.Core.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.Owin.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Azure.AppService.ApiApps.Service.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.IO.RecyclableMemoryStream.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Cookies.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Facebook.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Google.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.OAuth.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Twitter.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Web.Infrastructure.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Newtonsoft.Json.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Owin.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Suppliers.Common.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Suppliers.ModelViews.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Suppliers.Repository.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Net.Http.Formatting.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Helpers.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Http.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Http.WebHost.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Mvc.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Optimization.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Razor.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.WebPages.Deployment.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.WebPages.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.WebPages.Razor.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\WebGrease.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Dapper.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Suppliers.Common.pdb
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Suppliers.ModelViews.pdb
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Suppliers.Repository.pdb
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\EntityFramework.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\EntityFramework.SqlServer.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Kendo.Mvc.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.Core.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.IO.RecyclableMemoryStream.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Newtonsoft.Json.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Net.Http.Formatting.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Helpers.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Mvc.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Razor.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.WebPages.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.WebPages.Deployment.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.WebPages.Razor.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Optimization.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Antlr3.Runtime.pdb
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Http.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Http.WebHost.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.Owin.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Facebook.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Cookies.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.OAuth.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Google.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Twitter.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Dapper.pdb
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Dapper.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\bg-BG\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\cs-CZ\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\da-DK\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\de-DE\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\es-ES\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\fr-CA\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\fr-FR\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\it-IT\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\nl-NL\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\pl-PL\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\pt-BR\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\pt-PT\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\ro-RO\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\ru-RU\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\sk-SK\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\sv-SE\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\tr-TR\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\uk-UA\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\zh-CN\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\obj\Debug\Suppliers.csproj.AssemblyReference.cache
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\obj\Debug\Suppliers.csproj.CoreCompileInputs.cache
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\obj\Debug\Suppliers.csproj.CopyComplete
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\obj\Debug\Suppliers.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\obj\Debug\Suppliers.pdb
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Suppliers.dll.config
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Suppliers.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Suppliers.pdb
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Antlr3.Runtime.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\EntityFramework.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\EntityFramework.SqlServer.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Kendo.Mvc.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.Core.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.Owin.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Azure.AppService.ApiApps.Service.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.IO.RecyclableMemoryStream.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Owin.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Host.SystemWeb.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Cookies.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Facebook.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Google.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.OAuth.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Twitter.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Web.Infrastructure.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Newtonsoft.Json.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Owin.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Suppliers.Common.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Suppliers.ModelViews.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Suppliers.Repository.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.IdentityModel.Tokens.Jwt.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Net.Http.Formatting.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Web.Helpers.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Web.Http.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Web.Http.WebHost.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Web.Mvc.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Web.Optimization.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Web.Razor.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Web.WebPages.Deployment.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Web.WebPages.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Web.WebPages.Razor.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\WebGrease.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Dapper.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Suppliers.Common.pdb
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Suppliers.ModelViews.pdb
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Suppliers.Repository.pdb
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\EntityFramework.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\EntityFramework.SqlServer.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Kendo.Mvc.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.Core.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.IO.RecyclableMemoryStream.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Newtonsoft.Json.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.IdentityModel.Tokens.Jwt.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Net.Http.Formatting.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Web.Helpers.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Web.Mvc.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Web.Razor.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Web.WebPages.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Web.WebPages.Deployment.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Web.WebPages.Razor.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Web.Optimization.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Antlr3.Runtime.pdb
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Web.Http.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\System.Web.Http.WebHost.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.Owin.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Owin.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Host.SystemWeb.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Facebook.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Cookies.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.OAuth.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Google.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Twitter.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Dapper.pdb
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\Dapper.xml
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\bg-BG\Kendo.Mvc.resources.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\cs-CZ\Kendo.Mvc.resources.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\da-DK\Kendo.Mvc.resources.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\de-DE\Kendo.Mvc.resources.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\es-ES\Kendo.Mvc.resources.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\fr-CA\Kendo.Mvc.resources.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\fr-FR\Kendo.Mvc.resources.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\it-IT\Kendo.Mvc.resources.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\nl-NL\Kendo.Mvc.resources.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\pl-PL\Kendo.Mvc.resources.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\pt-BR\Kendo.Mvc.resources.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\pt-PT\Kendo.Mvc.resources.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\ro-RO\Kendo.Mvc.resources.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\ru-RU\Kendo.Mvc.resources.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\sk-SK\Kendo.Mvc.resources.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\sv-SE\Kendo.Mvc.resources.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\tr-TR\Kendo.Mvc.resources.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\uk-UA\Kendo.Mvc.resources.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\bin\zh-CN\Kendo.Mvc.resources.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\obj\Debug\Suppliers.csproj.AssemblyReference.cache
+\\10.0.0.49\Suppliers14030520\Suppliers\obj\Debug\Suppliers.csproj.CoreCompileInputs.cache
+\\10.0.0.49\Suppliers14030520\Suppliers\obj\Debug\Suppliers.csproj.CopyComplete
+\\10.0.0.49\Suppliers14030520\Suppliers\obj\Debug\Suppliers.dll
+\\10.0.0.49\Suppliers14030520\Suppliers\obj\Debug\Suppliers.pdb
+D:\Suppliers14030520\Suppliers\bin\Suppliers.dll.config
+D:\Suppliers14030520\Suppliers\bin\Suppliers.dll
+D:\Suppliers14030520\Suppliers\bin\Suppliers.pdb
+D:\Suppliers14030520\Suppliers\bin\Antlr3.Runtime.dll
+D:\Suppliers14030520\Suppliers\bin\EntityFramework.dll
+D:\Suppliers14030520\Suppliers\bin\EntityFramework.SqlServer.dll
+D:\Suppliers14030520\Suppliers\bin\Kendo.Mvc.dll
+D:\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.Core.dll
+D:\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+D:\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.Owin.dll
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Azure.AppService.ApiApps.Service.dll
+D:\Suppliers14030520\Suppliers\bin\Microsoft.IO.RecyclableMemoryStream.dll
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Owin.dll
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Cookies.dll
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.dll
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Facebook.dll
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Google.dll
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.OAuth.dll
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Twitter.dll
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Web.Infrastructure.dll
+D:\Suppliers14030520\Suppliers\bin\Newtonsoft.Json.dll
+D:\Suppliers14030520\Suppliers\bin\Owin.dll
+D:\Suppliers14030520\Suppliers\bin\Suppliers.Common.dll
+D:\Suppliers14030520\Suppliers\bin\Suppliers.ModelViews.dll
+D:\Suppliers14030520\Suppliers\bin\Suppliers.Repository.dll
+D:\Suppliers14030520\Suppliers\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\Suppliers14030520\Suppliers\bin\System.Net.Http.Formatting.dll
+D:\Suppliers14030520\Suppliers\bin\System.Web.Helpers.dll
+D:\Suppliers14030520\Suppliers\bin\System.Web.Http.dll
+D:\Suppliers14030520\Suppliers\bin\System.Web.Http.WebHost.dll
+D:\Suppliers14030520\Suppliers\bin\System.Web.Mvc.dll
+D:\Suppliers14030520\Suppliers\bin\System.Web.Optimization.dll
+D:\Suppliers14030520\Suppliers\bin\System.Web.Razor.dll
+D:\Suppliers14030520\Suppliers\bin\System.Web.WebPages.Deployment.dll
+D:\Suppliers14030520\Suppliers\bin\System.Web.WebPages.dll
+D:\Suppliers14030520\Suppliers\bin\System.Web.WebPages.Razor.dll
+D:\Suppliers14030520\Suppliers\bin\WebGrease.dll
+D:\Suppliers14030520\Suppliers\bin\Dapper.dll
+D:\Suppliers14030520\Suppliers\bin\Suppliers.Common.pdb
+D:\Suppliers14030520\Suppliers\bin\Suppliers.ModelViews.pdb
+D:\Suppliers14030520\Suppliers\bin\Suppliers.Repository.pdb
+D:\Suppliers14030520\Suppliers\bin\EntityFramework.xml
+D:\Suppliers14030520\Suppliers\bin\EntityFramework.SqlServer.xml
+D:\Suppliers14030520\Suppliers\bin\Kendo.Mvc.xml
+D:\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.Core.xml
+D:\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+D:\Suppliers14030520\Suppliers\bin\Microsoft.IO.RecyclableMemoryStream.xml
+D:\Suppliers14030520\Suppliers\bin\Newtonsoft.Json.xml
+D:\Suppliers14030520\Suppliers\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\Suppliers14030520\Suppliers\bin\System.Net.Http.Formatting.xml
+D:\Suppliers14030520\Suppliers\bin\System.Web.Helpers.xml
+D:\Suppliers14030520\Suppliers\bin\System.Web.Mvc.xml
+D:\Suppliers14030520\Suppliers\bin\System.Web.Razor.xml
+D:\Suppliers14030520\Suppliers\bin\System.Web.WebPages.xml
+D:\Suppliers14030520\Suppliers\bin\System.Web.WebPages.Deployment.xml
+D:\Suppliers14030520\Suppliers\bin\System.Web.WebPages.Razor.xml
+D:\Suppliers14030520\Suppliers\bin\System.Web.Optimization.xml
+D:\Suppliers14030520\Suppliers\bin\Antlr3.Runtime.pdb
+D:\Suppliers14030520\Suppliers\bin\System.Web.Http.xml
+D:\Suppliers14030520\Suppliers\bin\System.Web.Http.WebHost.xml
+D:\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.Owin.xml
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Owin.xml
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.xml
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Facebook.xml
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Cookies.xml
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.OAuth.xml
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Google.xml
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Twitter.xml
+D:\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+D:\Suppliers14030520\Suppliers\bin\Dapper.pdb
+D:\Suppliers14030520\Suppliers\bin\Dapper.xml
+D:\Suppliers14030520\Suppliers\bin\bg-BG\Kendo.Mvc.resources.dll
+D:\Suppliers14030520\Suppliers\bin\cs-CZ\Kendo.Mvc.resources.dll
+D:\Suppliers14030520\Suppliers\bin\da-DK\Kendo.Mvc.resources.dll
+D:\Suppliers14030520\Suppliers\bin\de-DE\Kendo.Mvc.resources.dll
+D:\Suppliers14030520\Suppliers\bin\es-ES\Kendo.Mvc.resources.dll
+D:\Suppliers14030520\Suppliers\bin\fr-CA\Kendo.Mvc.resources.dll
+D:\Suppliers14030520\Suppliers\bin\fr-FR\Kendo.Mvc.resources.dll
+D:\Suppliers14030520\Suppliers\bin\it-IT\Kendo.Mvc.resources.dll
+D:\Suppliers14030520\Suppliers\bin\nl-NL\Kendo.Mvc.resources.dll
+D:\Suppliers14030520\Suppliers\bin\pl-PL\Kendo.Mvc.resources.dll
+D:\Suppliers14030520\Suppliers\bin\pt-BR\Kendo.Mvc.resources.dll
+D:\Suppliers14030520\Suppliers\bin\pt-PT\Kendo.Mvc.resources.dll
+D:\Suppliers14030520\Suppliers\bin\ro-RO\Kendo.Mvc.resources.dll
+D:\Suppliers14030520\Suppliers\bin\ru-RU\Kendo.Mvc.resources.dll
+D:\Suppliers14030520\Suppliers\bin\sk-SK\Kendo.Mvc.resources.dll
+D:\Suppliers14030520\Suppliers\bin\sv-SE\Kendo.Mvc.resources.dll
+D:\Suppliers14030520\Suppliers\bin\tr-TR\Kendo.Mvc.resources.dll
+D:\Suppliers14030520\Suppliers\bin\uk-UA\Kendo.Mvc.resources.dll
+D:\Suppliers14030520\Suppliers\bin\zh-CN\Kendo.Mvc.resources.dll
+D:\Suppliers14030520\Suppliers\obj\Debug\Suppliers.csproj.AssemblyReference.cache
+D:\Suppliers14030520\Suppliers\obj\Debug\Suppliers.csproj.CoreCompileInputs.cache
+D:\Suppliers14030520\Suppliers\obj\Debug\Suppliers.csproj.CopyComplete
+D:\Suppliers14030520\Suppliers\obj\Debug\Suppliers.dll
+D:\Suppliers14030520\Suppliers\obj\Debug\Suppliers.pdb
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Suppliers.dll.config
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Suppliers.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Suppliers.pdb
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Antlr3.Runtime.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\EntityFramework.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\EntityFramework.SqlServer.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Kendo.Mvc.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.AspNet.Identity.Core.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.AspNet.Identity.Owin.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Azure.AppService.ApiApps.Service.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.IO.RecyclableMemoryStream.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Owin.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Owin.Security.Cookies.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Owin.Security.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Owin.Security.Facebook.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Owin.Security.Google.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Owin.Security.OAuth.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Owin.Security.Twitter.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Web.Infrastructure.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Newtonsoft.Json.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Owin.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Suppliers.Common.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Suppliers.ModelViews.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Suppliers.Repository.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Net.Http.Formatting.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Web.Helpers.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Web.Http.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Web.Http.WebHost.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Web.Mvc.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Web.Optimization.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Web.Razor.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Web.WebPages.Deployment.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Web.WebPages.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Web.WebPages.Razor.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\WebGrease.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Dapper.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Suppliers.Common.pdb
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Suppliers.ModelViews.pdb
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Suppliers.Repository.pdb
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\EntityFramework.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\EntityFramework.SqlServer.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Kendo.Mvc.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.AspNet.Identity.Core.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.IO.RecyclableMemoryStream.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Newtonsoft.Json.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Net.Http.Formatting.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Web.Helpers.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Web.Mvc.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Web.Razor.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Web.WebPages.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Web.WebPages.Deployment.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Web.WebPages.Razor.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Web.Optimization.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Antlr3.Runtime.pdb
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Web.Http.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\System.Web.Http.WebHost.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.AspNet.Identity.Owin.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Owin.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Owin.Security.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Owin.Security.Facebook.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Owin.Security.Cookies.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Owin.Security.OAuth.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Owin.Security.Google.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Owin.Security.Twitter.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Dapper.pdb
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\Dapper.xml
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\bg-BG\Kendo.Mvc.resources.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\cs-CZ\Kendo.Mvc.resources.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\da-DK\Kendo.Mvc.resources.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\de-DE\Kendo.Mvc.resources.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\es-ES\Kendo.Mvc.resources.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\fr-CA\Kendo.Mvc.resources.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\fr-FR\Kendo.Mvc.resources.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\it-IT\Kendo.Mvc.resources.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\nl-NL\Kendo.Mvc.resources.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\pl-PL\Kendo.Mvc.resources.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\pt-BR\Kendo.Mvc.resources.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\pt-PT\Kendo.Mvc.resources.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\ro-RO\Kendo.Mvc.resources.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\ru-RU\Kendo.Mvc.resources.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\sk-SK\Kendo.Mvc.resources.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\sv-SE\Kendo.Mvc.resources.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\tr-TR\Kendo.Mvc.resources.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\uk-UA\Kendo.Mvc.resources.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\bin\zh-CN\Kendo.Mvc.resources.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\obj\Debug\Suppliers.csproj.AssemblyReference.cache
+D:\Suppliers_Source\Suppliers14040201\Suppliers\obj\Debug\Suppliers.csproj.CoreCompileInputs.cache
+D:\Suppliers_Source\Suppliers14040201\Suppliers\obj\Debug\Suppliers.csproj.CopyComplete
+D:\Suppliers_Source\Suppliers14040201\Suppliers\obj\Debug\Suppliers.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers\obj\Debug\Suppliers.pdb
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Suppliers.dll.config
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Suppliers.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Suppliers.pdb
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Antlr3.Runtime.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\EntityFramework.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\EntityFramework.SqlServer.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Kendo.Mvc.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.AspNet.Identity.Core.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.AspNet.Identity.Owin.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Azure.AppService.ApiApps.Service.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.IO.RecyclableMemoryStream.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Host.SystemWeb.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.Cookies.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.Facebook.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.Google.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.OAuth.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.Twitter.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Web.Infrastructure.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Newtonsoft.Json.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Owin.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Suppliers.Common.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Suppliers.ModelViews.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Suppliers.Repository.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.IdentityModel.Tokens.Jwt.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Net.Http.Formatting.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Helpers.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Http.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Http.WebHost.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Mvc.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Optimization.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Razor.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.WebPages.Deployment.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.WebPages.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.WebPages.Razor.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\WebGrease.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Dapper.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Suppliers.Common.pdb
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Suppliers.ModelViews.pdb
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Suppliers.Repository.pdb
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\EntityFramework.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\EntityFramework.SqlServer.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Kendo.Mvc.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.AspNet.Identity.Core.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.IO.RecyclableMemoryStream.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.IdentityModel.Tokens.Jwt.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Net.Http.Formatting.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Helpers.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Mvc.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Razor.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.WebPages.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.WebPages.Deployment.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.WebPages.Razor.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Optimization.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Antlr3.Runtime.pdb
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Http.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Http.WebHost.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.AspNet.Identity.Owin.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Host.SystemWeb.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.Facebook.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.Cookies.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.OAuth.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.Google.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.Twitter.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Dapper.pdb
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\Dapper.xml
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\bg-BG\Kendo.Mvc.resources.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\cs-CZ\Kendo.Mvc.resources.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\da-DK\Kendo.Mvc.resources.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\de-DE\Kendo.Mvc.resources.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\es-ES\Kendo.Mvc.resources.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\fr-CA\Kendo.Mvc.resources.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\fr-FR\Kendo.Mvc.resources.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\it-IT\Kendo.Mvc.resources.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\nl-NL\Kendo.Mvc.resources.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\pl-PL\Kendo.Mvc.resources.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\pt-BR\Kendo.Mvc.resources.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\pt-PT\Kendo.Mvc.resources.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\ro-RO\Kendo.Mvc.resources.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\ru-RU\Kendo.Mvc.resources.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\sk-SK\Kendo.Mvc.resources.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\sv-SE\Kendo.Mvc.resources.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\tr-TR\Kendo.Mvc.resources.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\uk-UA\Kendo.Mvc.resources.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\bin\zh-CN\Kendo.Mvc.resources.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\obj\Debug\Suppliers.csproj.AssemblyReference.cache
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\obj\Debug\Suppliers.csproj.CoreCompileInputs.cache
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\obj\Debug\Suppliers.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\obj\Debug\Suppliers.pdb
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers\obj\Debug\Suppliers.csproj.Up2Date
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Suppliers.dll.config
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Suppliers.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Suppliers.pdb
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Antlr3.Runtime.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\EntityFramework.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\EntityFramework.SqlServer.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Kendo.Mvc.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.AspNet.Identity.Core.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.AspNet.Identity.Owin.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Azure.AppService.ApiApps.Service.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.IO.RecyclableMemoryStream.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Host.SystemWeb.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.Cookies.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.Facebook.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.Google.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.OAuth.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.Twitter.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Web.Infrastructure.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Newtonsoft.Json.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Owin.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Suppliers.Common.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Suppliers.ModelViews.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Suppliers.Repository.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.IdentityModel.Tokens.Jwt.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Net.Http.Formatting.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Helpers.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Http.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Http.WebHost.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Mvc.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Optimization.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Razor.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.WebPages.Deployment.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.WebPages.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.WebPages.Razor.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\WebGrease.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Dapper.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Suppliers.Common.pdb
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Suppliers.ModelViews.pdb
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Suppliers.Repository.pdb
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\EntityFramework.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\EntityFramework.SqlServer.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Kendo.Mvc.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.AspNet.Identity.Core.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.IO.RecyclableMemoryStream.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.IdentityModel.Tokens.Jwt.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Net.Http.Formatting.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Helpers.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Mvc.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Razor.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.WebPages.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.WebPages.Deployment.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.WebPages.Razor.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Optimization.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Antlr3.Runtime.pdb
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Http.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\System.Web.Http.WebHost.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.AspNet.Identity.Owin.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Host.SystemWeb.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.Facebook.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.Cookies.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.OAuth.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.Google.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.Twitter.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Dapper.pdb
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\Dapper.xml
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\bg-BG\Kendo.Mvc.resources.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\cs-CZ\Kendo.Mvc.resources.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\da-DK\Kendo.Mvc.resources.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\de-DE\Kendo.Mvc.resources.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\es-ES\Kendo.Mvc.resources.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\fr-CA\Kendo.Mvc.resources.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\fr-FR\Kendo.Mvc.resources.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\it-IT\Kendo.Mvc.resources.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\nl-NL\Kendo.Mvc.resources.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\pl-PL\Kendo.Mvc.resources.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\pt-BR\Kendo.Mvc.resources.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\pt-PT\Kendo.Mvc.resources.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\ro-RO\Kendo.Mvc.resources.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\ru-RU\Kendo.Mvc.resources.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\sk-SK\Kendo.Mvc.resources.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\sv-SE\Kendo.Mvc.resources.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\tr-TR\Kendo.Mvc.resources.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\uk-UA\Kendo.Mvc.resources.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\bin\zh-CN\Kendo.Mvc.resources.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\obj\Debug\Suppliers.csproj.AssemblyReference.cache
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\obj\Debug\Suppliers.csproj.CoreCompileInputs.cache
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\obj\Debug\Suppliers.csproj.Up2Date
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\obj\Debug\Suppliers.dll
+\\DEHQANI-GH-IT\Anbar Team\Suppliers14040218\Suppliers\obj\Debug\Suppliers.pdb

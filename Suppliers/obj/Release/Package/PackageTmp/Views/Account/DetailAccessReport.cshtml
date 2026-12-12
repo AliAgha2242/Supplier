@@ -1,0 +1,47 @@
+﻿
+@{
+    ViewBag.Title = "DetailAccessReport";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@(Html.Kendo().Grid<Suppliers.Models.DetailAccessReportViewModel>()
+    .Name("grid")
+    .Columns(columns =>
+    {
+        columns.Bound(p => p.ReportName).Title("شماره گروه دسترسی");
+        columns.Bound(p => p.GroupAccessTaminKonandehSN).Title("گروه دسترسی");
+        columns.Command(command => { command.Edit(); command.Destroy(); }).Width(172);
+    })
+    .ToolBar(toolbar => toolbar.Create())
+    .Editable(editable => editable.Mode(GridEditMode.InLine))
+    .Pageable()
+    .Sortable()
+    .Scrollable()
+    .HtmlAttributes(new { style = "height:430px;" })
+    .DataSource(dataSource => dataSource
+        .Ajax()
+        .PageSize(20)
+        .Events(events => events.Error("error_handler"))
+        .Model(model => model.Id(p => p.DetailAccessReportSN))
+        .Create(update => update.Action("DetailAccessReport_Create", "Account"))
+        .Read(read => read.Action("DetailAccessReport_Read", "Account"))
+        .Update(update => update.Action("DetailAccessReport_Update", "Account"))
+        .Destroy(update => update.Action("DetailAccessReport_Destroy", "Account"))
+    )
+)
+<script type="text/javascript">
+    function error_handler(e) {
+        if (e.errors) {
+            var message = "Errors:\n";
+            $.each(e.errors, function (key, value) {
+                if ('errors' in value) {
+                    $.each(value.errors, function() {
+                        message += this + "\n";
+                    });
+                }
+            });
+            alert(message);
+        }
+    }
+</script>
+

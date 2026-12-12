@@ -1,0 +1,79 @@
+﻿
+@{
+    ViewBag.Title = "SetTaminKonandehLoginUser";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    IEnumerable<Suppliers.Models.GetTaminKonandeh_Result> Taminkonandeh = (IEnumerable<Suppliers.Models.GetTaminKonandeh_Result>)ViewBag.TaminKonandeh;
+
+}
+
+
+@(Html.Kendo().Grid<Suppliers.Models.TaminKonandehLoginViewModel>()
+    .Name("grid")
+    .Columns(columns =>
+    {
+        columns.Bound(p => p.TaminKonandehLoginSN).Title("سریال لاگین تامین کننده").Visible(false);
+        columns.ForeignKey(p => p.TaminKonandehSN, (System.Collections.IEnumerable)Taminkonandeh, "TaminKonandehSN", "TaminKonandehDs").Sortable(true)
+            .Title("تامین کننده").Width(350).Filterable(ftb => ftb.Multi(true).Search(true));
+        columns.Bound(p => p.UserName).Title("نام کاربری").Width(200);
+        columns.Bound(p => p.Password).Title("کلمه عبور").Width(200);
+        columns.Bound(p => p.FlagAdmin).Title("ادمین؟").Width(150).Filterable(ftb => ftb.Multi(true).CheckAll(false));
+        columns.Command(command => { command.Edit(); command.Destroy(); }).Width(300);
+    })
+    .ToolBar(toolbar => toolbar.Create())
+    .Editable(editable => editable.Mode(GridEditMode.InLine))
+    .Pageable()
+    .Sortable()
+    .Scrollable()
+    .Filterable(ftb=> ftb.Messages
+        (
+        msg=> msg.And("و")
+        .Clear("حذف فیلتر")
+        .Filter("فیلتر")
+        .Or("یا")
+        .Search("جستجو")
+        .SelectValue("انتخاب کنید")
+        .Value("مقدار")
+        .CheckAll("انتخاب همه")
+        )
+        .Operators(op=> op.ForString(
+            str=> str
+            .IsNotEqualTo("برابر نیست با")
+            .StartsWith("شروع می شود با")
+            .Contains("شامل می شود")
+            .DoesNotContain("شامل نمی شود")
+            .EndsWith("ختم می شود با")
+            .IsEqualTo("برابر است با")
+            )
+        )
+    )
+    .HtmlAttributes(new { style = "height:580px;" })
+    .DataSource(dataSource => dataSource
+        .Ajax()
+        .PageSize(10)
+        .Events(events => events.Error("error_handler"))
+        .Model(model => model.Id(p => p.TaminKonandehLoginSN))
+        .Create(update => update.Action("SetTaminKonandehLoginUser_Create", "Account"))
+        .Read(read => read.Action("SetTaminKonandehLoginUser_Read", "Account"))
+        .Update(update => update.Action("SetTaminKonandehLoginUser_Update", "Account"))
+        .Destroy(update => update.Action("SetTaminKonandehLoginUser_Destroy", "Account"))
+    )
+)
+
+<script type="text/javascript">
+    function error_handler(e) {
+        if (e.errors) {
+            var message = "Errors:\n";
+            $.each(e.errors, function (key, value) {
+                if ('errors' in value) {
+                    $.each(value.errors, function () {
+                        message += this + "\n";
+                    });
+                }
+            });
+            alert(message);
+        }
+    }
+</script>
+
+
+

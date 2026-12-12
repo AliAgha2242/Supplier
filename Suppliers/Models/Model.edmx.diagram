@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="331927c693bd45a293c814fea1702477" Name="Diagram1" ZoomLevel="105" ShowGrid="true" DisplayType="true">
+        <EntityTypeShape EntityType="SaleHistoryModel.Vw_wrpTaminKonandehLogin" Width="2.375" PointX="6.875" PointY="1.625" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.wrpKalaTaminKonandehForoosh" Width="2.375" PointX="6.875" PointY="2.625" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.Vw_wrpShoabeGhasem" Width="2.625" PointX="0.5" PointY="1.125" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.rpMah" Width="2" PointX="4.5" PointY="2.625" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.rpSal" Width="2" PointX="4.5" PointY="0.875" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.Vw_AmareChardahMahaneh" Width="2.875" PointX="4.5" PointY="6" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.paKala" Width="2" PointX="4.5" PointY="1.625" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.AmalkardeKalaeeyMoshtariyan" Width="2.375" PointX="9.625" PointY="3.625" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.Vw_wrpNoeAsnaf" Width="2.375" PointX="6.875" PointY="0.875" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.Vw_wrpTaminKonandehLogin_Role" Width="2.625" PointX="0.5" PointY="2.625" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.paVahedeTejari" Width="2" PointX="4.5" PointY="3.625" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.RavandeForoosh" Width="2.625" PointX="0.5" PointY="3.875" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.Vw_TimeRecord" Width="2.375" PointX="6.875" PointY="3.625" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.tblMojoodiParsDaroo" Width="2.375" PointX="9.625" PointY="1.625" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.TblDetailAccessReport" Width="2" PointX="4.5" PointY="4.5" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.TblDetailAccessTaminKonandeh" Width="2.875" PointX="4.5" PointY="5.25" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.TblGroupAccessTaminKonandeh" Width="2.375" PointX="6.875" PointY="4.5" IsExpanded="false" />
+        <AssociationConnector Association="SaleHistoryModel.FK_TblDetailAccessReport_TblGroupAccessTaminKonandeh" />
+        <AssociationConnector Association="SaleHistoryModel.FK_TblDetailAccessTaminKonandeh_TblGroupAccessTaminKonandeh" />
+        <AssociationConnector Association="SaleHistoryModel.FK_TblGroupAccessTaminKonandeh_TblGroupAccessTaminKonandeh" />
+        <EntityTypeShape EntityType="SaleHistoryModel.KalaMojoodiEnghezaDate" Width="2.625" PointX="0.5" PointY="3.25" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.wrpTaminKonandehLogin" Width="2.625" PointX="0.5" PointY="1.875" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.abBarnamehamlTamin" Width="2" PointX="9.625" PointY="0.875" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.AmareChardahMahaneh" Width="2.375" PointX="9.625" PointY="2.625" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.rpForooshPakhshKala" Width="2.625" PointX="0.5" PointY="4.5" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.rpForooshForTaminKonandeh_WS" Width="2.625" PointX="9.625" PointY="5.25" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.rpMojoodiForTaminKonandeh_WS" Width="2.625" PointX="9.625" PointY="4.5" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.rpTaghirNerkh_Web" Width="2.625" PointX="7" PointY="6.625" IsExpanded="false" />
+        <EntityTypeShape EntityType="SaleHistoryModel.RavandeForooshByDarkhast" Width="2.875" PointX="4" PointY="6.625" IsExpanded="false" />
+        </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

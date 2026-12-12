@@ -1,0 +1,332 @@
+﻿
+
+@{
+    ViewBag.Title = "گزارش فروش و موجودی دارو با کد ژنریک";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    List<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM> IENUMfirstitem =
+        new List<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM>();
+    Suppliers.ModelViews.TaminKonandeh_Dropdown_VM firstitem = (Suppliers.ModelViews.TaminKonandeh_Dropdown_VM)ViewBag.FirstTaminkonandeh;
+    IENUMfirstitem.Add(firstitem);
+    IEnumerable<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM> Taminkonandeh =
+        (IEnumerable<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM>)ViewBag.TaminKonandeh;
+
+    IEnumerable<Suppliers.ModelViews.VahedTejari_Dropdown_VM> vahedTejari =
+        (IEnumerable<Suppliers.ModelViews.VahedTejari_Dropdown_VM>)ViewBag.vahedtejari;
+
+}
+<link href="/css/persian-datepicker-0.4.5.css" rel="stylesheet" type="text/css" />
+<script type="text/javascript" src="/js/persian-date.js"></script>
+<script type="text/javascript" src="/js/persian-datepicker-0.4.5.min.js"></script>
+<style>
+    .radio input[type="radio"], .radio-inline input[type="radio"], .checkbox input[type="checkbox"], .checkbox-inline input[type="checkbox"] {
+        float: right;
+        margin-right: -20px;
+        padding-right: 20px;
+    }
+</style>
+@(Html.Kendo().Grid<Suppliers.ModelViews.ForooshMojodi_Codegeneric_Result_VM>()
+                    .Name("grid")
+                    .Columns(columns =>
+                    {
+                        columns.Bound(c => c.IsSumRow).Hidden();
+                        columns.Bound(p => p.KalaNo).Title("کد دارو");
+                        columns.Bound(p => p.KalaDs).Title("نام دارو");
+                        columns.Bound(p => p.GenericCode).Title("کد ژنریک");
+                        columns.Bound(p => p.KalaLatinDs).Title("نام ژنریک");
+                        columns.Bound(p => p.VahedeTejariDs).Title("مرکز توزیع");
+                        columns.Bound(p => p.Mojodi).Format("{0:#,##}").Title("موجودی فعلی");
+                        columns.Bound(p => p.TaminKonandeDS).Title("تامین کننده");
+                        columns.Bound(p => p.TedadeSal).Format("{0:#,##}").Title("تعداد توزیع شده در سال جاری");
+                    })
+                    //.ToolBar(tools => tools.Excel())
+                    .ToolBar(toolbar =>
+                    {
+
+                    toolbar.Template(@<text>
+        <div class="toolbar container">
+             <div class="panel panel-info">
+              <div class="panel-heading">
+                <h3 class="panel-title text-center">@ViewBag.Title</h3>
+              </div>
+            </div>
+            <hr />
+    <div class="row">
+        <div class="col-md-5">
+            <div class="col-md-2">تامین کننده</div>
+            <select multiple="" class="form-control" id="MultiSelect-Taminkonandeh" data-placeholder="تامین کننده را انتخاب کنید ...">
+                @foreach (var tamin in Taminkonandeh)
+                {
+                    if (tamin.TaminKonandehSN == firstitem.TaminKonandehSN)
+                    {
+                        <option selected="selected" value="@tamin.TaminKonandehSN">@tamin.TaminKonandehDs</option>
+                    }
+                    else
+                    {
+                        <option value="@tamin.TaminKonandehSN">@tamin.TaminKonandehDs</option>
+                    }
+
+                }
+            </select>
+            <div class="col-md-2">شعبه</div>
+            <select multiple="" class="form-control" id="MultiSelect-VahedeTejari" data-placeholder="شعبه را انتخاب کنید ...">
+                @foreach (var row in vahedTejari)
+                {
+                    <option value="@row.VahedeTejariSN">@row.VahedeTejariDs </option>
+                }
+            </select>
+
+
+           <div class="form-group">
+             <label for="KalaSNs"> نام ژنریک      </label>
+             <input type="text" name="KalaSNs" id="KalaSNs" class="form-control" placeholder="" aria-describedby="helpId">
+             <small id="helpId" class="text-muted">یک یا چند حرف از نام ژنریک را در قسمت بالا وارد نمایید</small>
+           </div>
+
+        </div>
+        <div class="col-md-4">
+            <fieldset>
+                <legend></legend>
+                            <div class="col-md-12">
+                <div class="radio" style="display:inline-block;margin:0 0 0 10px"> <label> <input name="optionsRadios" id="optionsRadios1" value="0" checked="" type="radio"> در سطح شرکت </label> </div>
+                <div class="radio" style="display:inline-block;margin:0 0 0 10px"> <label> <input name="optionsRadios" id="optionsRadios2" value="1" checked="" type="radio"> در سطح مراکز توزیع </label> </div>
+            </div>
+            <hr style="margin-top: 5px;margin-bottom: 0px;border: 0;border-top: 1px solid #428bca;" />
+            <div class="col-md-12">
+                <div class="radio" style="display:inline-block;margin:0 0 0 10px"> <label> <input name="optionsRadios1" id="optionsRadios3" value="0" checked="" type="radio"> همه </label> </div>
+                <div class="radio" style="display:inline-block;margin:0 0 0 10px"> <label> <input name="optionsRadios1" id="optionsRadios4" value="1" checked="" type="radio"> فقط دارای موجودی یا فروش </label> </div>
+            </div>
+
+            </fieldset>
+
+        </div>
+        <div class="col-md-2" style="margin:0px;padding:0px">
+            <button class="k-button k-button-icontext k-grid-excel pull-left" type="button"><span class="k-icon k-i-excel" style="margin-top:6px;margin-left:5px"></span>خروجی اکسل</button>
+            <br>
+            <br>
+            <button onclick="GetReport()" class="btn btn-primary pull-left" type="button">مشاهده گزارش</button>
+        </div>
+    </div>
+
+</div>
+
+            </text>);
+                    })
+                    .Pageable(pageable => pageable
+                             .Refresh(false)
+                             .PageSizes(new int[] { 5, 10, 20, 50, 100, 200, 500, -1 })
+
+                             .Messages(messages => messages.Display("نمایش آیتم {0} تا {1}. تعداد آیتم ها: {2}")
+                                )
+                                .Messages(messages => messages.ItemsPerPage("تعداد در صفحه")
+                                )
+                     .ButtonCount(10))
+            .Sortable()
+            .Groupable()
+            .Excel(excel => excel
+                .FileName("ForooshMojodi_Codegeneric.xlsx")
+                .Filterable(true)
+                .AllPages(true)
+                .ProxyURL(Url.Action("ForooshMojodi_Codegeneric_Excel", "ReportGroup"))
+            )
+            .Events(x => { x.DataBound("setColorToSumRow"); })
+    .Reorderable(r => r.Columns(true))
+    .Resizable(r => r.Columns(true))
+    .ColumnMenu()
+
+    .DataSource(dataSource => dataSource
+        .Ajax()
+        .PageSize(10)
+        .ServerOperation(false)
+        .Read(read => read.Action("ForooshMojodi_Codegeneric_Read", "ReportGroup"))
+    )
+)
+
+<script>
+
+    //GetReport();
+
+    function TaminKonandehSNsChange() {
+        var multiselect = $("#TaminKonandehSNs").data("kendoMultiSelect"),
+            setValue = function (e) {
+                if (e.type != "keypress" || kendo.keys.ENTER == e.keyCode) {
+                    multiselect.dataSource.filter({}); //clear applied filter before setting value
+
+                    multiselect.value($("#value").val().split(","));
+                }
+            },
+            setSearch = function (e) {
+                if (e.type != "keypress" || kendo.keys.ENTER == e.keyCode) {
+                    multiselect.search($("#word").val());
+                }
+            };
+        //multiselect.dataSource.read();
+
+        var multiselect2 = $("#VahedeTejariSNs").data("kendoMultiSelect"),
+            setValue = function (e) {
+                if (e.type != "keypress" || kendo.keys.ENTER == e.keyCode) {
+                    multiselect.dataSource.filter({}); //clear applied filter before setting value
+
+                    multiselect.value($("#value").val().split(","));
+                }
+            },
+            setSearch = function (e) {
+                if (e.type != "keypress" || kendo.keys.ENTER == e.keyCode) {
+                    multiselect.search($("#word").val());
+                }
+            };
+
+
+        var TaminKonandehSNs_string = multiselect.value();
+        var multiselect3 = $("#KalaSNs").data("kendoMultiSelect"),
+            setValue = function (e) {
+                if (e.type != "keypress" || kendo.keys.ENTER == e.keyCode) {
+                    multiselect.dataSource.filter({}); //clear applied filter before setting value
+
+                    multiselect.value($("#value").val().split(","));
+                }
+            },
+            setSearch = function (e) {
+                if (e.type != "keypress" || kendo.keys.ENTER == e.keyCode) {
+                    multiselect.search($("#word").val());
+                }
+            };
+        multiselect3.dataSource.read({ TaminkonandehList: String(TaminKonandehSNs_string) });
+
+        grid = $("#grid").data("kendoGrid");
+
+        var VahedeTejariSNs_string = multiselect2.value();
+        var KalaSNs_string = multiselect3.value();
+    }
+
+    function VahedeTejariSNsChange() {
+        var multiselect = $("#TaminKonandehSNs").data("kendoMultiSelect"),
+            setValue = function (e) {
+                if (e.type != "keypress" || kendo.keys.ENTER == e.keyCode) {
+                    multiselect.dataSource.filter({}); //clear applied filter before setting value
+
+                    multiselect.value($("#value").val().split(","));
+                }
+            },
+            setSearch = function (e) {
+                if (e.type != "keypress" || kendo.keys.ENTER == e.keyCode) {
+                    multiselect.search($("#word").val());
+                }
+            };
+        //multiselect.dataSource.read();
+
+        var multiselect2 = $("#VahedeTejariSNs").data("kendoMultiSelect"),
+            setValue = function (e) {
+                if (e.type != "keypress" || kendo.keys.ENTER == e.keyCode) {
+                    multiselect.dataSource.filter({}); //clear applied filter before setting value
+
+                    multiselect.value($("#value").val().split(","));
+                }
+            },
+            setSearch = function (e) {
+                if (e.type != "keypress" || kendo.keys.ENTER == e.keyCode) {
+                    multiselect.search($("#word").val());
+                }
+            };
+
+        grid = $("#grid").data("kendoGrid");
+        var TaminKonandehSNs_string = multiselect.value();
+        var VahedeTejariSNs_string = multiselect2.value();
+        var KalaSNs_string = $("#KalaSNs").val();
+        var TypeShobe = $("input:radio[name='optionsRadios']:checked").val();
+        var TypeMojoodi = $("input:radio[name='optionsRadios1']:checked").val();
+        grid.dataSource.read({ TaminKonandehSNs: String(TaminKonandehSNs_string), VahedeTejariSNs: String(VahedeTejariSNs_string), KalaSNs: String(KalaSNs_string), TypeShobe: TypeShobe, TypeMojoodi: TypeMojoodi, RefreshSession: 1 });
+
+    }
+
+    function KalaSNsChange() {
+        var multiselect = $("#TaminKonandehSNs").data("kendoMultiSelect"),
+            setValue = function (e) {
+                if (e.type != "keypress" || kendo.keys.ENTER == e.keyCode) {
+                    multiselect.dataSource.filter({}); //clear applied filter before setting value
+
+                    multiselect.value($("#value").val().split(","));
+                }
+            },
+            setSearch = function (e) {
+                if (e.type != "keypress" || kendo.keys.ENTER == e.keyCode) {
+                    multiselect.search($("#word").val());
+                }
+            };
+        //multiselect.dataSource.read();
+
+        var multiselect2 = $("#VahedeTejariSNs").data("kendoMultiSelect"),
+            setValue = function (e) {
+                if (e.type != "keypress" || kendo.keys.ENTER == e.keyCode) {
+                    multiselect.dataSource.filter({}); //clear applied filter before setting value
+
+                    multiselect.value($("#value").val().split(","));
+                }
+            },
+            setSearch = function (e) {
+                if (e.type != "keypress" || kendo.keys.ENTER == e.keyCode) {
+                    multiselect.search($("#word").val());
+                }
+            };
+
+        grid = $("#grid").data("kendoGrid");
+        var TaminKonandehSNs_string = multiselect.value();
+        var VahedeTejariSNs_string = multiselect2.value();
+        var KalaSNs_string = $("#KalaSNs").val();
+        var TypeShobe = $("input:radio[name='optionsRadios']:checked").val();
+        var TypeMojoodi = $("input:radio[name='optionsRadios1']:checked").val();
+        grid.dataSource.read({ TaminKonandehSNs: String(TaminKonandehSNs_string), VahedeTejariSNs: String(VahedeTejariSNs_string), KalaSNs: String(KalaSNs_string), TypeShobe: TypeShobe, TypeMojoodi: TypeMojoodi, RefreshSession: 1 });
+    }
+
+    function GetReport() {
+
+
+        grid = $("#grid").data("kendoGrid");
+        var TaminKonandehSNs_string = $("#MultiSelect-Taminkonandeh").val();
+        var VahedeTejariSNs_string = $("#MultiSelect-VahedeTejari").val();
+        var KalaSNs_string = $("#KalaSNs").val();
+        var TypeShobe = $("input:radio[name='optionsRadios']:checked").val();
+        var TypeMojoodi = $("input:radio[name='optionsRadios1']:checked").val();
+        if (String(TaminKonandehSNs_string) == 'null') {
+            swal.fire(
+                'هشدار',
+                'لطفا تامین کننده را مشخص نمائید ',
+                'warning'
+            );
+            return;
+        }
+        grid.dataSource.read({ TaminKonandehSNs: String(TaminKonandehSNs_string), VahedeTejariSNs: String(VahedeTejariSNs_string), KalaSNs: String(KalaSNs_string), TypeShobe: TypeShobe, TypeMojoodi: TypeMojoodi, RefreshSession: 1 });
+
+    }
+
+</script>
+
+@section scripts {
+    <script>
+        $(window).load(function () {
+            function show_popup() {
+                $(".k-grouping-header").text("برای گروه بندی آیتم را کشیده و در اینجا رها کنید");
+            };
+            window.setTimeout(show_popup, 1500); // 1.5 seconds
+        })
+    </script>
+
+    <script>
+        jQuery(function ($) {
+
+
+
+            if (!ace.vars['touch']) {
+
+                $("#MultiSelect-Taminkonandeh").select2({ 'dir': 'rtl', 'width': '450px' });
+                $("#MultiSelect-VahedeTejari").select2({ 'dir': 'rtl', 'width': '450px' });
+            }
+        });
+    </script>
+
+}
+
+
+
+
+
+

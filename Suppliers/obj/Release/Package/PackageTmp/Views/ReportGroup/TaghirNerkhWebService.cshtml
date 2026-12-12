@@ -1,0 +1,248 @@
+﻿
+
+@{
+    ViewBag.Title = "گزارش تغییر نرخ";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    List<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM> IENUMfirstitem =
+        new List<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM>();
+    Suppliers.ModelViews.TaminKonandeh_Dropdown_VM firstitem =
+        (Suppliers.ModelViews.TaminKonandeh_Dropdown_VM)ViewBag.FirstTaminkonandeh;
+    IENUMfirstitem.Add(firstitem);
+    IEnumerable<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM> Taminkonandeh =
+        (IEnumerable<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM>)ViewBag.TaminKonandeh;
+}
+
+<link href="/css/persian-datepicker-0.4.5.css" rel="stylesheet" type="text/css" />
+<script type="text/javascript" src="/js/persian-date.js"></script>
+<script type="text/javascript" src="/js/persian-datepicker-0.4.5.min.js"></script>
+
+<style>
+    .container {
+        max-width: 1360px;
+    }
+</style>
+
+@(Html.Kendo().Grid<Suppliers.ModelViews.TaghirNerkh_Web_VM>()
+            .Name("grid")
+            .Columns(columns =>
+            {
+
+                columns.Bound(p => p.TaminVahedeTejariDs).Title("نام تامین کننده").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+                columns.Bound(p => p.kalano).Title("کد کالا").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+                columns.Bound(p => p.KalaDs).Title("نام کالا").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+                columns.Bound(p => p.TarikhNerkhKharid).Title("تاریخ تغییر نرخ خرید").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+                columns.Bound(p => p.NerkhKharid).Format("{0:#,##}").Title("نرخ خرید").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+
+                //columns.Bound(p => p.TarikhNerkhForoosh).Title("تاریخ تغییر نرخ فروش").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+                columns.Bound(p => p.NerkhForoosh).Format("{0:#,##}").Title("نرخ فروش").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+                columns.Bound(p => p.NerkhMasrafKonandeh).Format("{0:#,##}").Title("نرخ مصرف کننده").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+
+                columns.Bound(p => p.IRC).Title("IRC").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+
+                columns.Bound(p => p.GTIN).Title("GTIN").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+
+
+
+            })
+            //.ToolBar(tools => tools.Excel())
+            .ToolBar(toolbar =>
+            {
+
+            toolbar.Template(@<text>
+        <div class="toolbar container">
+                    <div class="panel panel-info">
+              <div class="panel-heading">
+                <h3 class="panel-title text-center">@ViewBag.Title</h3>
+              </div>
+            </div>
+            <hr />
+    <div class="row">
+        <div class="col-md-5">
+            <div class="col-md-2">تامین کننده</div>
+            <select multiple="" class="form-control" id="MultiSelect-Taminkonandeh" data-placeholder="تامین کننده را انتخاب کنید ...">
+                @foreach (var tamin in Taminkonandeh)
+                {
+                    if(tamin.TaminKonandehSN == firstitem.TaminKonandehSN)
+                    {
+                        <option selected="selected" value="@tamin.TaminKonandehSN">@tamin.TaminKonandehDs</option>
+                    }
+                    else
+                    {
+                        <option value="@tamin.TaminKonandehSN">@tamin.TaminKonandehDs</option>
+                    }
+
+                }
+            </select>
+
+
+        </div>
+        <div class="col-md-4">
+            <fieldset>
+                <legend></legend>
+                <input id="AzTarikh" type="text" class="form-control" placeholder="از تاریخ" style="display: inline-block;width:40%;height:10%" />
+                <input id="TaTarikh" type="text" class="form-control" placeholder="تا تاریخ" style="display: inline-block;width:40%;height:10%"/>
+            </fieldset>
+
+            <script>
+                $("#AzTarikh").persianDatepicker({
+
+                        format: 'YYYY/MM/DD'
+                });
+
+                $("#TaTarikh").persianDatepicker({
+
+                    format: 'YYYY/MM/DD'
+                });
+
+                $today = new Date();
+                $yesterday = new Date($today);
+                $yesterday.setDate($today.getDate() - 1);
+                $yesterday.setDate($today.getDate());
+
+                $("#AzTarikh").pDatepicker("setDate", $yesterday);
+                $("#TaTarikh").pDatepicker("setDate", $today);
+            </script>
+
+
+        </div>
+        <div class="col-md-2" style="margin:0px;padding:0px">
+            <button class="k-button k-button-icontext k-grid-excel pull-left" type="button"><span class="k-icon k-i-excel" style="margin-top:6px;margin-left:5px"></span>خروجی اکسل</button>
+            <br>
+            <br>
+            <button onclick="GetReport()" class="btn btn-primary pull-left" type="button">مشاهده گزارش</button>
+        </div>
+    </div>
+
+
+
+</div>
+
+
+
+            </text>);
+            })
+            .Pageable(pageable => pageable
+                     .Refresh(false)
+                     .PageSizes(new int[] { 5, 10, 20, 50, 100, 200, 500, -1 })
+                     .Messages(messages => messages.Display("نمایش آیتم {0} تا {1}. تعداد آیتم ها: {2}")
+                        )
+                        .Messages(messages => messages.ItemsPerPage("تعداد در صفحه")
+                        )
+             .ButtonCount(10))
+    .Sortable()
+    .Groupable(g => g.Messages(messages => messages.Empty("برای گروه بندی آیتم را کشیده و در اینجا رها کنید")))
+    .Excel(excel => excel
+        .FileName("TaghirNerkhWebService.xlsx")
+        .Filterable(true)
+        .AllPages(true)
+        .ProxyURL(Url.Action("ExportToExcel", "ReportGroup"))
+    )
+    .Reorderable(r => r.Columns(true))
+    .Resizable(r => r.Columns(true))
+    .ColumnMenu()
+    .DataSource(dataSource => dataSource
+        .Ajax()
+        .PageSize(10)
+        .ServerOperation(false)
+        .Read(read => read.Action("TaghirNerkhWebService_Read", "ReportGroup").Data("GetParameters"))
+    )
+)
+
+
+
+<script>
+
+    function GetReport() {
+        grid = $("#grid").data("kendoGrid");
+        var TaminKonandehSNs_string = $("#MultiSelect-Taminkonandeh").val();
+        var VahedeTejariSNs_string = $("#MultiSelect-VahedeTejari").val();
+        var AzTarikh = $("#AzTarikh").val();
+        var TaTarikh = $("#TaTarikh").val();
+        if (String(TaminKonandehSNs_string) == 'null') {
+            swal.fire(
+                'هشدار',
+                'لطفا تامین کننده را مشخص نمائید ',
+                'warning'
+            );
+            return;
+        }
+
+        grid.dataSource.read({ TaminKonandehSNs: String(TaminKonandehSNs_string), VahedeTejariSNs: String(VahedeTejariSNs_string), AzTarikh: AzTarikh, TaTarikh: TaTarikh, RefreshSession: 1 });
+
+    }
+
+
+</script>
+
+@section scripts {
+
+
+    <script>
+        function GetParameters() {
+            return {
+                TaminKonandehSNs: String($("#MultiSelect-Taminkonandeh").val())
+                //, KalaSNs: String($("#MultiSelect-Kala").val())
+                , VahedeTejariSNs: String($("#MultiSelect-VahedeTejari").val())
+                , AzTarikh: String($("#AzTarikh").val())
+                , TaTarikh: String($("#TaTarikh").val())
+                //, TypeShobe: parseInt($("input:radio[name='optionsRadios']:checked").val())
+                //, TypeRooz: parseInt($("input:radio[name='optionsRadios1']:checked").val())
+            };
+        }
+        function GetKala(TaminkonandehList) {
+            $.ajax({
+                url: '/ReportGroup/GetKala',
+                type: 'GET',
+                dataType: "json",
+
+                data: {
+                    TaminkonandehList: TaminkonandehList,
+                },
+                beforeSend: function () {
+
+                },
+                success: function (data) {
+                    //alert(data[0]["KalaSN"]);
+                    $("#MultiSelect-Kala").empty();
+                    for (var r = 0; r < data.length; r++) {
+                        $('#MultiSelect-Kala').append($('<option>', {
+                            value: data[r]["KalaSN"],
+                            text: data[r]["KalaDS"]
+                        }));
+
+                    }
+                    $("#MultiSelect-Kala").trigger("change");
+
+                },
+                error: function (data) { }
+            });
+        }
+    </script>
+
+    <script>
+        jQuery(function ($) {
+
+
+
+            if (!ace.vars['touch']) {
+
+                $("#MultiSelect-Taminkonandeh").change(function () {
+
+
+                });
+
+                $("#MultiSelect-Taminkonandeh").select2({
+                    'dir': 'rtl', 'width': '450px'
+                });
+
+
+            }
+        });
+    </script>
+}
+
+
+
+
+
+

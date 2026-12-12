@@ -1,0 +1,207 @@
+﻿
+@{
+    ViewBag.Title = "گزارش موجودی معادل وب سرویس";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    List<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM> IENUMfirstitem = new List<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM>();
+    Suppliers.ModelViews.TaminKonandeh_Dropdown_VM firstitem = (Suppliers.ModelViews.TaminKonandeh_Dropdown_VM)ViewBag.FirstTaminkonandeh;
+    IENUMfirstitem.Add(firstitem);
+    IEnumerable<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM> Taminkonandeh = (IEnumerable<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM>)ViewBag.TaminKonandeh;
+    IEnumerable<Suppliers.ModelViews.VahedTejari_Dropdown_VM> VahedeTejari = (IEnumerable<Suppliers.ModelViews.VahedTejari_Dropdown_VM>)ViewBag.VahedeTejari;
+}
+
+<link href="/css/persian-datepicker-0.4.5.css" rel="stylesheet" type="text/css" />
+<script type="text/javascript" src="/js/persian-date.js"></script>
+<script type="text/javascript" src="/js/persian-datepicker-0.4.5.min.js"></script>
+
+<style>
+    .container {
+        max-width: 1550px;
+    }
+</style>
+
+@(Html.Kendo().Grid<Suppliers.ModelViews.MojoodiForTaminKonandeh_WS_VM>
+    ()
+    .Name("grid")
+    .Columns(columns =>
+    {
+        columns.Bound(b => b.IsSumRow).Hidden();
+        columns.Bound(p => p.VahedetejariDS).Title("شعبه");
+        columns.Bound(p => p.DateWithSlash).Title("تاریخ");
+        columns.Bound(p => p.TaminKonandehDS).Title("تامین کننده");
+        columns.Bound(p => p.KalaNO).Title("کد کالا");
+        columns.Bound(p => p.KalaDS).Title("نام کالا");
+        columns.Bound(p => p.ShomarehRahgiri).Title("بچ کالا");
+        columns.Bound(p => p.EnghezaDate).Title("تاریخ انقضاء");
+
+
+        columns.Bound(p => p.Mojoodi).Format("{0:#,##}").Title("موجودی تعدادی");
+        columns.Bound(p => p.MojoodiDarRah).Format("{0:#,##}").Title("موجودی بین راهی");
+        columns.Bound(p => p.MojoodiLock).Format("{0:#,##}").Title("موجودی بلاک شده");
+        columns.Bound(p => p.MojoodiRiali).Format("{0:#,##}").Title("موجودی ریالی");
+        columns.Bound(p => p.MojoodiZayeat).Format("{0:#,##}").Title("موجودی ضایعات");
+        columns.Bound(p => p.UpdateTime).Title("زمان دریافت اطلاعات");
+
+    })
+
+    .ToolBar(toolbar =>
+    {
+
+    toolbar.Template(@<text>
+        <div class="toolbar container">
+                    <div class="panel panel-info">
+              <div class="panel-heading">
+                <h3 class="panel-title text-center">@ViewBag.Title</h3>
+              </div>
+            </div>
+            <hr />
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="col-md-2">تامین کننده</div>
+                    <select multiple="" class="form-control" id="MultiSelect-Taminkonandeh" data-placeholder="تامین کننده را انتخاب کنید ...">
+                        @foreach (var tamin in Taminkonandeh)
+                        {
+                            if(firstitem.TaminKonandehSN == tamin.TaminKonandehSN)
+                             {
+                                <option selected="selected" value="@tamin.TaminKonandehSN">@tamin.TaminKonandehDs</option>
+                             }
+                                else {
+                                <option  value="@tamin.TaminKonandehSN">@tamin.TaminKonandehDs</option>
+                                }
+                        }
+                    </select>
+                    @*<select multiple="" class="chosen-select form-control" id="MultiSelect-Kala" data-placeholder="کالا را انتخاب کنید ..."></select>*@
+                    <div class="col-md-2">شعبه</div>
+                    <select multiple="" class="form-control" id="MultiSelect-VahedeTejari" data-placeholder="شعبه را انتخاب کنید ...">
+                        @foreach (var VT in VahedeTejari)
+                        {
+                        <option value="@VT.VahedeTejariSN">@VT.VahedeTejariDs</option>
+                        }
+                    </select>
+
+                </div>
+                <div class="col-md-4">
+                    <fieldset>
+                        <legend></legend>
+                        <input id="Tarikh" type="text" class="form-control" placeholder="تاریخ" style="display: inline-block;width:40%;height:10%" />
+                    </fieldset>
+
+
+                    <script>
+                        $("#Tarikh").persianDatepicker({
+
+                            format: 'YYYY/MM/DD'
+                        });
+                        $today = new Date();
+                        $yesterday = new Date($today);
+
+                        $yesterday.setDate($today.getDate());
+
+                        $("#Tarikh").pDatepicker("setDate", $yesterday);
+
+                    </script>
+
+
+                </div>
+                <div class="col-md-2" style="margin:0px;padding:0px">
+                    <button class="k-button k-button-icontext k-grid-excel pull-left" type="button"><span class="k-icon k-i-excel" style="margin-top:6px;margin-left:5px"></span>خروجی اکسل</button>
+                    <br>
+                    <br>
+                    <button onclick="GetReport()" class="btn btn-primary pull-left" type="button">مشاهده گزارش</button>
+                </div>
+            </div>
+
+
+
+        </div>
+
+
+
+    </text>);
+    })
+    .Pageable(pageable => pageable
+    .Refresh(false)
+    .PageSizes(new int[] { 5, 10, 20, 50, 100, 200, 500, -1 })
+    .Messages(messages => messages.Display("نمایش آیتم {0} تا {1}. تعداد آیتم ها: {2}")
+    )
+    .Messages(messages => messages.ItemsPerPage("تعداد در صفحه")
+    )
+    .ButtonCount(10))
+    .Sortable()
+    .Events(a => { a.DataBound("setColorToSumRow"); })
+    .Groupable(g => g.Messages(messages => messages.Empty("برای گروه بندی آیتم را کشیده و در اینجا رها کنید")))
+    .Excel(excel => excel
+    .FileName("TaminMojoodiWebService.xlsx")
+    .Filterable(true)
+    .AllPages(true)
+    .ProxyURL(Url.Action("ExportToExcel", "ReportGroup"))
+    )
+    .Reorderable(r => r.Columns(true))
+    .Resizable(r => r.Columns(true))
+    .ColumnMenu()
+    .DataSource(dataSource => dataSource
+    .Ajax()
+    .PageSize(10)
+    .ServerOperation(false)
+    .Read(read => read.Action("TaminMojoodiWebService_Read", "ReportGroup").Data("GetParameters"))
+    )
+    )
+
+
+
+<script>
+
+
+    function GetReport() {
+        grid = $("#grid").data("kendoGrid");
+        var TaminKonandehSNs_string = $("#MultiSelect-Taminkonandeh").val();
+        var VahedeTejariSNs_string = $("#MultiSelect-VahedeTejari").val();
+        var Tarikh = $("#Tarikh").val();
+        if (String(TaminKonandehSNs_string) == 'null') {
+            swal.fire(
+                'هشدار',
+                'لطفا تامین کننده را مشخص نمائید ',
+                'warning'
+            );
+            return;
+        }
+        grid.dataSource.read({ TaminKonandehSNs: String(TaminKonandehSNs_string), VahedeTejariSNs: String(VahedeTejariSNs_string), Tarikh: Tarikh, RefreshSession: 1 });
+    }
+
+
+</script>
+
+@section scripts {
+
+
+    <script>
+        function GetParameters() {
+            return {
+                TaminKonandehSNs: String($("#MultiSelect-Taminkonandeh").val())
+                //, KalaSNs: String($("#MultiSelect-Kala").val())
+                , VahedeTejariSNs: String($("#MultiSelect-VahedeTejari").val())
+                , Tarikh: String($("#Tarikh").val())
+                //, EndDate: String($("#enddate").val())
+                //, TypeShobe: parseInt($("input:radio[name='optionsRadios']:checked").val())
+                //, TypeRooz: parseInt($("input:radio[name='optionsRadios1']:checked").val())
+            };
+        }
+
+    </script>
+
+    <script>
+        jQuery(function ($) {
+
+            if (!ace.vars['touch']) {
+                $("#MultiSelect-Taminkonandeh").select2({ 'dir': 'rtl', 'width': '450px' });
+                $("#MultiSelect-VahedeTejari").select2({ 'dir': 'rtl', 'width': '450px' });
+
+            }
+        });
+    </script>
+}
+
+
+
+
+
+

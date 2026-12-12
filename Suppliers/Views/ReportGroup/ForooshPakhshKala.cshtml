@@ -1,0 +1,225 @@
+﻿
+
+@{
+    ViewBag.Title = "گزارش فروش کالا در شعب با تاریخ پخش";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    List<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM> IENUMfirstitem = new List<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM>();
+    Suppliers.ModelViews.TaminKonandeh_Dropdown_VM firstitem =
+        (Suppliers.ModelViews.TaminKonandeh_Dropdown_VM)ViewBag.FirstTaminkonandeh;
+    IENUMfirstitem.Add(firstitem);
+    IEnumerable<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM> Taminkonandeh =
+        (IEnumerable<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM>)ViewBag.TaminKonandeh;
+    IEnumerable<Suppliers.ModelViews.VahedTejari_Dropdown_VM> VahedeTejari =
+        (IEnumerable<Suppliers.ModelViews.VahedTejari_Dropdown_VM>)ViewBag.VahedeTejari;
+}
+
+@* bagheri (HB) New Version For Kabiseh In _Layout Files _14040201 *@
+@*  <link href="/css/persian-datepicker-0.4.5.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="/js/persian-date.js"></script>
+    <script type="text/javascript" src="/js/persian-datepicker-0.4.5.min.js"></script>*@
+
+
+<style>
+    .radio input[type="radio"], .radio-inline input[type="radio"], .checkbox input[type="checkbox"], .checkbox-inline input[type="checkbox"] {
+        float: right;
+        margin-right: -20px;
+        padding-right: 20px;
+    }
+</style>
+@(Html.Kendo().Grid<Suppliers.ModelViews.ForooshPakhshKala_VM>()
+            .Name("grid")
+            .Columns(columns =>
+            {
+                columns.Bound(p => p.VahedetejariDs).Title("شعبه").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+                columns.Bound(p => p.KalaNo).Title("کد کالا").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+                columns.Bound(p => p.KalaDs).Title("نام کالا").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+                columns.Bound(p => p.factorDate).Title("تاریخ فاکتور").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+                columns.Bound(p => p.PakhshDate).Title("تاریخ پخش").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+                columns.Bound(p => p.TedadForoosh).Format("{0:#,##}").Title("فروش تعدادی").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+                columns.Bound(p => p.kartonForoosh).Format("{0:#,##}").Title("فروش کارتنی").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+                columns.Bound(p => p.RialForoosh).Format("{0:#,##}").Title("فروش ریالی").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+                columns.Bound(p => p.UpDateTime).Title("زمان دریافت اطلاعات").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+                //columns.Bound(p => p.MojudiEmroozKarton).Format("{0:#,##}").Title("موجودی امروز کارتنی").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+                //columns.Bound(p => p.ForoshVazni).Format("{0:#,##}").Title("فروش (کیلوگرم)").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+                //columns.Bound(p => p.MojodiVazni).Format("{0:#,##}").Title("موجودی (کیلوگرم)").HtmlAttributes(new { style = "font-size: 17px;font-family:BKoodak;" });
+
+            })
+            //.ToolBar(tools => tools.Excel())
+            .ToolBar(toolbar =>
+            {
+
+            toolbar.Template(@<text>
+        <div class="toolbar container">
+            <div class="panel panel-info">
+              <div class="panel-heading">
+                <h3 class="panel-title text-center">@ViewBag.Title</h3>
+              </div>
+            </div>
+            <hr />
+    <div class="row">
+        <div class="col-md-5">
+            <div class="col-md-2">تامین کننده</div>
+            <select multiple="" class="form-control" id="MultiSelect-Taminkonandeh" data-placeholder="تامین کننده را انتخاب کنید ...">
+                @foreach (var tamin in Taminkonandeh)
+                {
+                    if (tamin.TaminKonandehSN == firstitem.TaminKonandehSN)
+                    {
+                        <option  selected="selected" value="@tamin.TaminKonandehSN">@tamin.TaminKonandehDs</option>
+                    }
+                    else
+                    {
+                        <option value="@tamin.TaminKonandehSN">@tamin.TaminKonandehDs</option>
+                    }
+
+                }
+            </select>
+
+           <div class="col-md-2">شعبه</div>
+            <select multiple="" class="form-control" id="MultiSelect-VahedeTejari" data-placeholder="شعبه را انتخاب کنید ...">
+                @foreach (var VT in VahedeTejari)
+                {
+                    <option value="@VT.VahedeTejariSN">@VT.VahedeTejariDs</option>
+                }
+            </select>
+
+        </div>
+        <div class="col-md-4">
+             <div class="col-md-2">کالا</div>
+            <select multiple="" class="form-control" id="MultiSelect-Kala" data-placeholder="کالا را انتخاب کنید ..."></select>
+            <fieldset>
+                <legend></legend>
+                <input id="startdate" type="text" class="form-control PersianCalender" placeholder="از تاریخ فاکتور " style="display: inline-block;width:40%;height:10%" value="@Suppliers.FilterConfig.OneMonthAgoDate.ToString()"/>
+                <input id="enddate" type="text" class="form-control PersianCalender" placeholder="تا تاریخ فاکتور" style="display: inline-block;width:40%;height:10%" value="@Suppliers.FilterConfig.CurrentDate.ToString()"/>
+            </fieldset>
+
+
+            @* bagheri (HB) New Version For Kabiseh In _Layout Files _14040201 *@
+            @*<script>
+                $("#startdate").persianDatepicker({
+
+                    format: 'YYYY/MM/DD'
+                });
+                $("#enddate").persianDatepicker({
+
+                    format: 'YYYY/MM/DD'
+                });
+
+                $today = new Date();
+                $yesterday = new Date($today);
+
+                $yesterday.setDate($today.getDate());
+
+                $("#startdate").pDatepicker("setDate", $yesterday);
+                $("#enddate").pDatepicker("setDate", $today);
+            </script>*@
+
+        </div>
+        <div class="col-md-2" style="margin:0px;padding:0px">
+            <button class="k-button k-button-icontext k-grid-excel pull-left" type="button"><span class="k-icon k-i-excel" style="margin-top:6px;margin-left:5px"></span>خروجی اکسل</button>
+            <br>
+            <br>
+            <button onclick="GetReport()" class="btn btn-primary pull-left" type="button">مشاهده گزارش</button>
+        </div>
+    </div>
+
+
+
+</div>
+
+
+
+            </text>);
+            })
+            .Pageable(pageable => pageable
+                     .Refresh(false)
+                     .PageSizes(new int[] { 5, 10, 20, 50, 100, 200, 500, -1 })
+                     .Messages(messages => messages.Display("نمایش آیتم {0} تا {1}. تعداد آیتم ها: {2}")
+                        )
+                        .Messages(messages => messages.ItemsPerPage("تعداد در صفحه")
+                        )
+             .ButtonCount(10))
+    .Sortable()
+    .Groupable(g => g.Messages(messages => messages.Empty("برای گروه بندی آیتم را کشیده و در اینجا رها کنید")))
+    .Excel(excel => excel
+        .FileName("ForooshPakhshKala.xlsx")
+        .Filterable(true)
+        .AllPages(true)
+        .ProxyURL(Url.Action("ExportToExcel", "ReportGroup"))
+    )
+    .Reorderable(r => r.Columns(true))
+    .Resizable(r => r.Columns(true))
+    .ColumnMenu()
+    .DataSource(dataSource => dataSource
+        .Ajax()
+        .PageSize(10)
+        .ServerOperation(false)
+        .Read(read => read.Action("ForooshPakhshKala_Read", "ReportGroup").Data("GetParameters"))
+    )
+)
+
+
+
+<script>
+
+    function GetReport() {
+        grid = $("#grid").data("kendoGrid");
+        var TaminKonandehSNs_string = $("#MultiSelect-Taminkonandeh").val();
+        var KalaSNs_string = $("#MultiSelect-Kala").val();
+        var VahedeTejariSNs_string = $("#MultiSelect-VahedeTejari").val();
+        var StartDate = $("#startdate").val();
+        var EndDate = $("#enddate").val();
+
+        grid.dataSource.read({ TaminKonandehSNs: String(TaminKonandehSNs_string), VahedeTejariSNs: String(VahedeTejariSNs_string), KalaSNs: String(KalaSNs_string), StartDate: StartDate, EndDate: EndDate, RefreshSession: 1 });
+
+    }
+
+
+</script>
+
+@section scripts {
+
+
+    <script>
+        function GetParameters() {
+            return {
+                TaminKonandehSNs: String($("#MultiSelect-Taminkonandeh").val())
+                , KalaSNs: String($("#MultiSelect-Kala").val())
+                , VahedeTejariSNs: String($("#MultiSelect-VahedeTejari").val())
+                , StartDate: String($("#startdate").val())
+                , EndDate: String($("#enddate").val())
+                , TypeShobe: parseInt($("input:radio[name='optionsRadios']:checked").val())
+                , TypeRooz: parseInt($("input:radio[name='optionsRadios1']:checked").val())
+            };
+        }
+
+    </script>
+
+    <script>
+        jQuery(function ($) {
+
+
+            if (!ace.vars['touch']) {
+
+                $("#MultiSelect-Taminkonandeh").change(function () {
+
+                    GetKala(String($(this).val()), "#MultiSelect-Kala");
+
+                });
+
+                $("#MultiSelect-Taminkonandeh").select2({ 'dir': 'rtl', 'width': '400px' });
+                $("#MultiSelect-Kala").select2({ 'dir': 'rtl', 'width': '400px' });
+                $("#MultiSelect-VahedeTejari").select2({ 'dir': 'rtl', 'width': '400px' });
+                $("#MultiSelect-Taminkonandeh").trigger('change');
+
+
+
+            }
+        });
+    </script>
+}
+
+
+
+
+
+

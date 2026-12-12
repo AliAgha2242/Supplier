@@ -1,0 +1,196 @@
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Suppliers.dll.config
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Suppliers.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Suppliers.pdb
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Antlr3.Runtime.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\EntityFramework.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\EntityFramework.SqlServer.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Kendo.Mvc.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.AspNet.Identity.Core.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.AspNet.Identity.Owin.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Azure.AppService.ApiApps.Service.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.IO.RecyclableMemoryStream.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.Cookies.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.Facebook.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.Google.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.OAuth.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.Twitter.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Web.Infrastructure.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Newtonsoft.Json.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Owin.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Suppliers.Common.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Suppliers.ModelViews.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Suppliers.Repository.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Net.Http.Formatting.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Helpers.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Http.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Http.WebHost.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Mvc.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Optimization.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Razor.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.WebPages.Deployment.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.WebPages.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.WebPages.Razor.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\WebGrease.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Dapper.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Suppliers.Common.pdb
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Suppliers.ModelViews.pdb
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Suppliers.Repository.pdb
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\EntityFramework.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\EntityFramework.SqlServer.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Kendo.Mvc.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.AspNet.Identity.Core.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.IO.RecyclableMemoryStream.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Newtonsoft.Json.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Net.Http.Formatting.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Helpers.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Mvc.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Razor.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.WebPages.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.WebPages.Deployment.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.WebPages.Razor.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Optimization.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Antlr3.Runtime.pdb
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Http.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\System.Web.Http.WebHost.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.AspNet.Identity.Owin.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.Facebook.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.Cookies.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.OAuth.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.Google.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.Twitter.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Dapper.pdb
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\Dapper.xml
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\bg-BG\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\cs-CZ\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\da-DK\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\de-DE\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\es-ES\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\fr-CA\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\fr-FR\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\it-IT\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\nl-NL\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\pl-PL\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\pt-BR\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\pt-PT\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\ro-RO\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\ru-RU\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\sk-SK\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\sv-SE\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\tr-TR\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\uk-UA\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\bin\zh-CN\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\obj\Release\Suppliers.csproj.AssemblyReference.cache
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\obj\Release\Suppliers.csproj.CoreCompileInputs.cache
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\obj\Release\Suppliers.csproj.CopyComplete
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\obj\Release\Suppliers.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers\obj\Release\Suppliers.pdb
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Suppliers.dll.config
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Suppliers.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Suppliers.pdb
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Antlr3.Runtime.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\EntityFramework.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\EntityFramework.SqlServer.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Kendo.Mvc.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.Core.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.Owin.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Azure.AppService.ApiApps.Service.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.IO.RecyclableMemoryStream.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Cookies.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Facebook.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Google.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.OAuth.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Twitter.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Web.Infrastructure.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Newtonsoft.Json.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Owin.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Suppliers.Common.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Suppliers.ModelViews.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Suppliers.Repository.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.IdentityModel.Tokens.Jwt.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Net.Http.Formatting.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Helpers.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Http.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Http.WebHost.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Mvc.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Optimization.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Razor.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.WebPages.Deployment.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.WebPages.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.WebPages.Razor.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\WebGrease.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Dapper.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Suppliers.Common.pdb
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Suppliers.ModelViews.pdb
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Suppliers.Repository.pdb
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\EntityFramework.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\EntityFramework.SqlServer.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Kendo.Mvc.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.Core.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.IO.RecyclableMemoryStream.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Newtonsoft.Json.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.IdentityModel.Tokens.Jwt.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Net.Http.Formatting.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Helpers.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Mvc.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Razor.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.WebPages.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.WebPages.Deployment.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.WebPages.Razor.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Optimization.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Antlr3.Runtime.pdb
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Http.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\System.Web.Http.WebHost.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.AspNet.Identity.Owin.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Facebook.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Cookies.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.OAuth.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Google.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.Twitter.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Dapper.pdb
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\Dapper.xml
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\bg-BG\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\cs-CZ\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\da-DK\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\de-DE\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\es-ES\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\fr-CA\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\fr-FR\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\it-IT\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\nl-NL\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\pl-PL\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\pt-BR\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\pt-PT\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\ro-RO\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\ru-RU\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\sk-SK\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\sv-SE\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\tr-TR\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\uk-UA\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\bin\zh-CN\Kendo.Mvc.resources.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\obj\Release\Suppliers.csproj.AssemblyReference.cache
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\obj\Release\Suppliers.csproj.CoreCompileInputs.cache
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\obj\Release\Suppliers.csproj.CopyComplete
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\obj\Release\Suppliers.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers\obj\Release\Suppliers.pdb

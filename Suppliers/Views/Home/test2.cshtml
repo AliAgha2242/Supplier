@@ -1,0 +1,28 @@
+﻿
+@{
+    ViewBag.Title = "test2";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>test2</h2>
+
+@section scripts {
+    <script>
+        $.ajax({
+                type: "POST",
+                url: '/api/BarnameHamls/216.312/b30f6b73a9914fed90f017aea4dafad5/123/525252/5/3/970821',
+                beforeSend: function (data) {
+                    alert("ok");
+                },
+                success: function (result) {
+                    alert(result);
+                },
+                error: function (jqXhr, textStatus, errorThrown) {
+                    alert(errorThrown);
+                },
+                context: document.body,
+                dataType: "json"
+            });
+    </script>
+
+    }

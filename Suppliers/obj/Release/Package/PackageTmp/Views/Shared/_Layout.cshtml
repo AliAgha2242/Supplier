@@ -1,0 +1,463 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title</title>
+
+    <link rel="stylesheet" href="~/assets/css/sweetalert2.min.css" />
+    <link rel="stylesheet" href="/assets/css/ace.min.css" class="ace-main-stylesheet" id="main-ace-style" />
+    <!--[if lte IE 9]>
+        <link rel="stylesheet" href="/assets/css/ace-part2.min.css" class="ace-main-stylesheet" />
+    <![endif]-->
+    <link rel="stylesheet" href="/assets/css/ace-rtl.min.css" />
+    <!--[if lte IE 9]>
+      <link rel="stylesheet" href="/assets/css/ace-ie.min.css" />
+    <![endif]-->
+    <script src="/assets/js/ace-extra.min.js"></script>
+    <!--[if lte IE 8]>
+    <script src="/assets/js/html5shiv.min.js"></script>
+    <script src="/assets/js/respond.min.js"></script>
+    <![endif]-->
+
+
+    <link href="~/Content/bootstrap.css" rel="stylesheet" />
+    <link href="~/Content/Site.css" rel="stylesheet" />
+    @Scripts.Render("~/bundles/modernizr")
+
+    <!--This bundle was moved by the Telerik VS Extensions for compatibility reasons-->
+    @Scripts.Render("~/bundles/jquery")
+    <link href="@Url.Content("~/Content/kendo/2016.3.914/kendo.common.min.css")" rel="stylesheet" type="text/css" />
+    <link href="@Url.Content("~/Content/kendo/2016.3.914/kendo.mobile.all.min.css")" rel="stylesheet" type="text/css" />
+    <link href="@Url.Content("~/Content/kendo/2016.3.914/kendo.dataviz.min.css")" rel="stylesheet" type="text/css" />
+    <link href="@Url.Content("~/Content/kendo/2016.3.914/kendo.blueopal.min.css")" rel="stylesheet" type="text/css" />
+    <link href="@Url.Content("~/Content/kendo/2016.3.914/kendo.dataviz.blueopal.min.css")" rel="stylesheet" type="text/css" />
+    <link href="@Url.Content("~/Content/kendo/2016.3.914/kendo.rtl.min.css")" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="~/assets/css/select2.min.css" />
+    <link rel="stylesheet" href="/css2/font-awesome.min.css" />
+    <script src="~/js/common.js"></script>
+    @*<link rel="stylesheet" href="/css2/chosen.min.css" />*@
+    <link rel="icon" href="~/apple-icon-114x114.png" />
+
+
+    @*---------------------------------ACE---------------------------------*@
+
+
+    <!--[if IE]>
+    <script src="/assets/js/jquery-1.11.3.min.js"></script>
+    <![endif]-->
+    <script type="text/javascript">
+        if ('ontouchstart' in document.documentElement) document.write("<script src='/assets/js/jquery.mobile.custom.min.js'>" + "<" + "/script>");
+    </script>
+    <script src="/assets/js/jquery-ui.custom.min.js"></script>
+
+    <<script type="text/javascript">
+        jQuery(function ($) {
+            $('.datepicker-plot-area').css("z-index", '1000000000');
+            $('#simple-colorpicker-1').ace_colorpicker({ pull_right: true }).on('change', function () {
+                var color_class = $(this).find('option:selected').data('class');
+                var new_class = 'widget-box';
+                if (color_class != 'default') new_class += ' widget-color-' + color_class;
+                $(this).closest('.widget-box').attr('class', new_class);
+            });
+
+
+            // scrollables
+            $('.scrollable').each(function () {
+                var $this = $(this);
+                $(this).ace_scroll({
+                    size: $this.attr('data-size') || 100,
+                    //styleClass: 'scroll-left scroll-margin scroll-thin scroll-dark scroll-light no-track scroll-visible'
+                });
+            });
+            $('.scrollable-horizontal').each(function () {
+                var $this = $(this);
+                $(this).ace_scroll(
+                    {
+                        horizontal: true,
+                        styleClass: 'scroll-top',//show the scrollbars on top(default is bottom)
+                        size: $this.attr('data-size') || 500,
+                        mouseWheelLock: true
+                    }
+                ).css({ 'padding-top': 12 });
+            });
+
+            $(window).on('resize.scroll_reset', function () {
+                $('.scrollable-horizontal').ace_scroll('reset');
+            });
+
+
+            $('#id-checkbox-vertical').prop('checked', false).on('click', function () {
+                $('#widget-toolbox-1').toggleClass('toolbox-vertical')
+                    .find('.btn-group').toggleClass('btn-group-vertical')
+                    .filter(':first').toggleClass('hidden')
+                    .parent().toggleClass('btn-toolbar')
+            });
+
+
+            $(document).on('shown.ace.widget hidden.ace.widget closed.ace.widget', '.widget-box', function (event) {
+                var widgets = ace.data.get('demo', 'widget-state', true);
+                if (widgets == null) widgets = {}
+
+                var id = $(this).attr('id');
+                widgets[id] = event.type;
+                ace.data.set('demo', 'widget-state', widgets, null, true);
+            });
+
+
+            (function () {
+                //restore widget order
+                var container_list = ace.data.get('demo', 'widget-order', true);
+                if (container_list) {
+                    for (var container_id in container_list) if (container_list.hasOwnProperty(container_id)) {
+
+                        var widgets_inside_container = container_list[container_id];
+                        if (widgets_inside_container.length == 0) continue;
+
+                        for (var i = 0; i < widgets_inside_container.length; i++) {
+                            var widget = widgets_inside_container[i];
+                            $('#' + widget).appendTo('#' + container_id);
+                        }
+
+                    }
+                }
+
+
+                //restore widget state
+                var widgets = ace.data.get('demo', 'widget-state', true);
+                if (widgets != null) {
+                    for (var id in widgets) if (widgets.hasOwnProperty(id)) {
+                        var state = widgets[id];
+                        var widget = $('#' + id);
+                        if
+                            (
+                            (state == 'shown' && widget.hasClass('collapsed'))
+                            ||
+                            (state == 'hidden' && !widget.hasClass('collapsed'))
+                        ) {
+                            widget.widget_box('toggleFast');
+                        }
+                        else if (state == 'closed') {
+                            widget.widget_box('closeFast');
+                        }
+                    }
+                }
+
+
+                $('#main-widget-container').removeClass('invisible');
+
+
+                //reset saved positions and states
+                $('#reset-widgets').on('click', function () {
+                    ace.data.remove('demo', 'widget-state');
+                    ace.data.remove('demo', 'widget-order');
+                    document.location.reload();
+                });
+
+            })();
+
+        });-->
+    </script>
+    <script src="/assets/js/bootstrap.min.js"></script>
+    <script src="/assets/js/jquery.dataTables.min.js"></script>
+    <script src="/assets/js/jquery.dataTables.bootstrap.min.js"></script>
+    <script src="/assets/js/dataTables.buttons.min.js"></script>
+    <script src="/assets/js/buttons.flash.min.js"></script>
+    <script src="/assets/js/buttons.html5.min.js"></script>
+    <script src="/assets/js/buttons.print.min.js"></script>
+    <script src="/assets/js/buttons.colVis.min.js"></script>
+    <script src="/assets/js/dataTables.select.min.js"></script>
+
+    <script src="/assets/js/ace-elements.min.js"></script>
+
+    @*----------------------------------------------------ACE---------------------------------*@
+
+
+    <script src="@Url.Content("~/Scripts/kendo/2016.3.914/jquery.min.js")"></script>
+    <script src="@Url.Content("~/Scripts/kendo/2016.3.914/jszip.min.js")"></script>
+    <script src="@Url.Content("~/Scripts/kendo/2016.3.914/kendo.all.min.js")"></script>
+    <script src="@Url.Content("~/Scripts/kendo/2016.3.914/kendo.aspnetmvc.min.js")"></script>
+    <script src="@Url.Content("~/Scripts/kendo.modernizr.custom.js")"></script>
+
+    <style>
+        .navbar {
+            height: 35px !important;
+            background: #ffc12d; /* For browsers that do not support gradients */
+            background: -webkit-linear-gradient(#ffc12d, #f98302); /* For Safari 5.1 to 6.0 */
+            background: -o-linear-gradient(#ffc12d, #f98302); /* For Opera 11.1 to 12.0 */
+            background: -moz-linear-gradient(#ffc12d, #f98302); /* For Firefox 3.6 to 15 */
+            background: linear-gradient(#ffc12d, #f98302); /* Standard syntax */
+        }
+        
+    </style>
+</head>
+@{
+    var onlineuser = Suppliers.Classes.UserBussiness.GetOnlineUser();
+    var __UserName = "";
+    if (onlineuser != null)
+    {
+
+        __UserName = onlineuser.TaminKonandehDs;
+        if (__UserName == null || __UserName == "")
+        {
+            __UserName = "کاربر ادمین" + " - " + onlineuser.UserName;
+        }
+    }
+
+}
+<body class="k-rtl" style="background-image:url(/img/bg.jpg);background-repeat: no-repeat;padding-top:5px">
+    <div class="header">
+        <div class="container">
+            <div class="row" style="margin-bottom: 6px;">
+                <img src="~/img/ghasemiran.png" class="pull-right" />
+                <img src="~/img/minoof.gif" class="pull-left" />
+            </div>
+            <div class="navbar navbar-default">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                </div>
+                <div class="navbar-collapse collapse">
+                    <ul class="nav navbar-nav">
+
+                        <li>@Html.ActionLink("صفحه اصلی", "Index", "Home")</li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">گزارش ها <span class="caret"></span></a>
+                            <ul class="dropdown-menu">
+
+                                @*گزارشات عمومی*@
+
+                                @if (onlineuser != null && onlineuser.UserName == Suppliers.Classes.UserBussiness.ISUserByRole(onlineuser.UserName, 5))
+                                {
+                                    <li><a href="/ReportGroup/ForooshMojoodiShoab">فروش و موجودی شعب</a></li>
+                                    <li><a href="/ReportGroup/ForooshMojoodiKala">فروش و موجودی کالایی</a></li>
+                                    <li><a href="/ReportGroup/ForooshMojoodiKalaShoab">فروش و موجودی کالایی شعب</a></li>
+                                    <li role="separator" class="divider"></li>
+                                    <li><a href="/ReportGroup/ForooshMojoodiKalaShoabMahanehNew">فروش و موجودی کالایی شعب ماهانه</a></li>
+                                    <li><a href="/ReportGroup/RavandForooshNew">روند فروش</a></li>
+                                    <li role="separator" class="divider"></li>
+                                }
+                                @*گزارشات عمومی*@
+
+                                @*گزارشات مشتری*@
+                                @if (onlineuser != null && onlineuser.UserName == Suppliers.Classes.UserBussiness.ISUserByRole(onlineuser.UserName, 1))
+                                {
+                                    <li><a href="/ReportGroup/AmalkardeKalaeeyMoshtariyan">عملکرد کالایی مشتریان  شعب ماهانه</a></li>
+                                    <li role="separator" class="divider"></li>
+                                }
+                                @*گزارشات مشتری*@
+
+                                @*گزارشات مشتری با آدرس*@
+                                @if (onlineuser != null && onlineuser.UserName == Suppliers.Classes.UserBussiness.ISUserByRole(onlineuser.UserName, 2))
+                                {
+                                    <li><a href="/ReportGroup/AmalkardeKalaeeyMoshtariyan_Address">عملکرد کالایی مشتریان  شعب ماهانه با آدرس</a></li>
+                                    <li role="separator" class="divider"></li>
+                                }
+                                @*گزارشات مشتری با آدرس*@
+
+                                @*گزارشات فروش با تاریخ پخش*@
+                                @if (onlineuser != null && onlineuser.UserName == Suppliers.Classes.UserBussiness.ISUserByRole(onlineuser.UserName, 6))
+                                {
+                                    <li role="separator" class="divider"></li>
+                                    <li><a href="/ReportGroup/ForooshPakhshKala">گزارش فروش کالا در شعب با تاریخ پخش</a></li>
+                                    <li role="separator" class="divider"></li>
+                                }
+                                @*گزارشات فروش با تاریخ پخش*@
+
+
+
+                                @*گزارشات یکسان با وب سرویس برای تامین کننده*@
+                                @if (onlineuser != null && onlineuser.UserName == Suppliers.Classes.UserBussiness.ISUserByRole(onlineuser.UserName, 8))
+                                {
+                                    <li><a href="/ReportGroup/TaminMojoodiWebService">گزارش موجودی معادل وب سرویس</a></li>
+
+                                    <li><a href="/ReportGroup/TaminForooshWebService">گزارش فروش معادل وب سرویس</a></li>
+
+                                    <li><a href="/ReportGroup/ForooshKhalesMojoodi">گزارش فروش خالص و موجودی</a></li>
+
+                                    <li role="separator" class="divider"></li>
+
+                                }
+                                @* گزارش یکسان با وب سرویس بدون نمایش اطلاعات مشتریان*@
+                                @if (onlineuser != null && onlineuser.UserName == Suppliers.Classes.UserBussiness.ISUserByRole(onlineuser.UserName, 11))
+                                {
+                                    <li><a href="/ReportGroup/ForooshWebService">گزارش فروش معادل وب سرویس</a></li>
+                                    <li role="separator" class="divider"></li>
+                                }
+                                @*گزارشات یکسان با وب سرویس برای تامین کننده*@
+
+
+                                @*گزارشات تغییر نرخ برای تامین کننده*@
+                                @if (onlineuser != null && onlineuser.UserName == Suppliers.Classes.UserBussiness.ISUserByRole(onlineuser.UserName, 9))
+                                {
+
+                                    <li><a href="/ReportGroup/TaghirNerkhWebService">گزارش تغییر نرخ</a></li>
+
+                                    <li role="separator" class="divider"></li>
+
+                                }
+                                @*گزارشات تغییر نرخ برای تامین کننده*@
+
+                                @*گزارشات کد ژنریک برای سازمان غذا و دارو*@
+                                @if (onlineuser != null && onlineuser.UserName == Suppliers.Classes.UserBussiness.ISUserByRole(onlineuser.UserName, 3))
+                                {
+                                    <li><a href="/ReportGroup/ForooshMojodi_Codegeneric">فروش و موجودی دارو با کد ژنریک</a></li>
+                                    <li role="separator" class="divider"></li>
+                                }
+                                @*گزارشات کد ژنریک برای سازمان غذا و دارو*@
+
+
+                                @*گزارشات تاریخ انقضاء*@
+                                @if (onlineuser != null && onlineuser.UserName == Suppliers.Classes.UserBussiness.ISUserByRole(onlineuser.UserName, 7))
+                                {
+                                    <li><a href="/ReportGroup/VazyateEnghezayeKala">وضعیت انقضای کالا</a></li>
+                                    <li role="separator" class="divider"></li>
+                                }
+                                @*گزارشات تاریخ انقضاء*@
+
+
+                                @*گزارشات آخرین بروزرسان*@
+                                @if (onlineuser != null && onlineuser.UserName == Suppliers.Classes.UserBussiness.ISUserByRole(onlineuser.UserName, 5))
+                                {
+                                    <li role="separator" class="divider"></li>
+                                    <li><a href="/ReportGroup/ZamaneBeroozResani">گزارش زمان آخرین بروزرسانی اطلاعات</a></li>
+                                }
+                                @*گزارشات آخرین بروزرسان*@
+
+
+                                @*گزارش موجودی تامین کننده پارس دارو*@
+                                @if (onlineuser != null && onlineuser.UserName == Suppliers.Classes.UserBussiness.ISUserByRole(onlineuser.UserName, 4))
+                                {
+                                    <li><a href="/ReportGroup/MojoodiTaminkonandeganParsdaroo">موجودی مواد اولیه پارس دارو</a></li>
+                                    <li role="separator" class="divider"></li>
+                                }
+                                @*گزارش موجودی تامین کننده پارس دارو*@
+
+                                @*
+        <li><a href="#">فروش شعب ماهانه</a></li>
+
+        <li><a href="#">عملکرد کالایی مشتری ماهانه با آدرس</a></li>
+                                *@
+                                @if (onlineuser != null && onlineuser.UserName == Suppliers.Classes.UserBussiness.ISUserByRole(onlineuser.UserName, 13))
+                                {
+                                    <li><a href="/ReportGroup/ForooshTaminkonandehgan">درخواست فروش از تامین کننده</a></li>
+                                    <li role="separator" class="divider"></li>
+                                }
+
+
+                            </ul>
+                        </li>
+                        @if (onlineuser != null && onlineuser.UserName == "admin")
+                        {
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">مدیریت دسترسی <span class="caret"></span></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="/Account/GroupAccess">گروه های دسترسی</a></li>
+                                    <li><a href="/Account/DetailAccess">دسترسی تامین کنندگان</a></li>
+                                    <li><a href="/Account/DetailAccessReport">دسترسی گروه ها به گزارشات</a></li>
+                                    <li><a href="/Account/SetTaminKonandehLoginUser">تعریف نام کاربری و کلمه عبور تامین کنندگان</a></li>
+                                </ul>
+                            </li>
+                        }
+
+                        <li>@*@Html.ActionLink("زمان بروز رسانی اطلاعات", "Contact", "Home")*@</li>
+
+
+
+                        @*فرم بارگذاری فایل برای نمایندگی ها*@
+                        @if (onlineuser != null && onlineuser.UserName == Suppliers.Classes.UserBussiness.ISUserByRole(onlineuser.UserName, 4))
+                        {
+                            <li><a href="/Account/UploadFileForAgents">بارگذاری فایلهای نمایندگان فروش</a></li>
+                            <li role="separator" class="divider"></li>
+                        }
+                        @*فرم بارگذاری فایل برای نمایندگی ها*@
+
+
+                        @if (onlineuser != null)
+                        {
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">@__UserName <span class="caret"></span></a>
+                                <ul class="dropdown-menu">
+                                    @*<li><a href="#">پروفایل کاربری</a></li>*@
+                                    @if (onlineuser.SpecialUser == true)
+                                    {
+                                        <li><a href="/Account/ChangePassword">تغییر رمز عبور</a></li>
+                                        <li role="separator" class="divider"></li>
+                                    }
+
+                                    <li><a href="/Account/LogOff"><span class="glyphicon  glyphicon-log-out"></span>خروج</a></li>
+                                </ul>
+                            </li>
+                            <li></li>
+                        }
+                        @*<li id="date" style="color:white;right: 300px;top: 6px;font-size:15px;"></li>*@
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container body-content">
+        @RenderBody()
+        <hr />
+        <footer class="footer-inner">
+
+            <div class=" alert alert-warning">
+                <button type="button" class="close" data-dismiss="alert">
+                    <i class="glyphicon glyphicon-eye-close"></i>
+                </button>
+                <br />
+                <strong>کاربران گرامی : <br /> جهت نوسازی صفحه مرورگر کلید های <span>Ctrl</span> و <span>F5</span> را همزمان فشار دهید</strong>
+            </div>
+
+            <div class="panel panel-default">
+                <div class="panel-body">
+                    
+                    گروه صنعتی مینو - شرکت قاسم ایران
+                </div>
+                <div class="panel-footer ">
+
+                    @*تاریخ آخرین بروزرسانی : <span class="numberClass">1402/11/30</span><i class="glyphicon glyphicon-calendar" aria-hidden="true"></i>
+                    <br />*@
+                    <i class="fa fa-copyright" aria-hidden="true"></i>
+                    <span class="numberClass">
+                        نسخه   @typeof(Suppliers.MvcApplication).Assembly.GetName().Version
+                    </span>
+                </div>
+            </div>
+
+            @*<a href="#" class="btn btn-message" id="refresh" data-toggle="tooltip" title="برای نوسازی صفحه کلیک کنید" onclick="refreshPage()"><i class="glyphicon glyphicon-refresh"></i></a>*@
+
+
+
+        </footer>
+    </div>
+
+
+    @Scripts.Render("~/bundles/bootstrap")
+    <script src="~/assets/js/select2.min.js"></script>
+    @*<script src="/js2/chosen.jquery.min.js"></script>*@
+
+
+    <script src="/js2/ace.min.js"></script>
+    <script src="~/assets/js/sweetalert2.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('[data-toggle="tooltip"]').tooltip();
+        });
+        const refreshPage = () => {
+            window.location.href = window.location.href;
+        }
+
+
+    </script>
+
+    @*<script>
+            document.getElementById("date").innerHTML = new Date().toLocaleDateString('fa-IR');;
+        </script>*@
+    @RenderSection("scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,6 @@
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers.Common\bin\Release\Suppliers.Common.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers.Common\bin\Release\Suppliers.Common.pdb
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers.Common\obj\Release\Suppliers.Common.csproj.AssemblyReference.cache
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers.Common\obj\Release\Suppliers.Common.csproj.CoreCompileInputs.cache
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers.Common\obj\Release\Suppliers.Common.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers.Common\obj\Release\Suppliers.Common.pdb

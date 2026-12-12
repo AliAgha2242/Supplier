@@ -1,0 +1,294 @@
+﻿
+@{
+    ViewBag.Title = "گزارش فروش به درخواست تامین کننده ";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    List<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM> IENUMfirstitem = new List<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM>();
+    Suppliers.ModelViews.TaminKonandeh_Dropdown_VM firstitem = (Suppliers.ModelViews.TaminKonandeh_Dropdown_VM)ViewBag.FirstTaminkonandeh;
+    IENUMfirstitem.Add(firstitem);
+    IEnumerable<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM> Taminkonandeh = (IEnumerable<Suppliers.ModelViews.TaminKonandeh_Dropdown_VM>)ViewBag.TaminKonandeh;
+    IEnumerable<Suppliers.ModelViews.VahedTejari_Dropdown_VM> VahedeTejari =
+        (IEnumerable<Suppliers.ModelViews.VahedTejari_Dropdown_VM>)ViewBag.VahedeTejari;
+}
+
+@* bagheri (HB) New Version For Kabiseh In _Layout Files _14040201 *@
+@*<link href="/css/persian-datepicker-0.4.5.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="/js/persian-date.js"></script>
+    <script type="text/javascript" src="/js/persian-datepicker-0.4.5.min.js"></script>*@
+
+<style>
+    .radio input[type="radio"], .radio-inline input[type="radio"], .checkbox input[type="checkbox"], .checkbox-inline input[type="checkbox"] {
+        float: right;
+        margin-right: -20px;
+        padding-right: 20px;
+    }
+
+
+
+
+    .container {
+        max-width: 1680px;
+    }
+</style>
+@(Html.Kendo().Grid<Suppliers.ModelViews.TaminkonandehForooshDarkhast_VM>()
+            .Name("grid")
+
+
+               .Columns(columns =>
+               {
+
+                   columns.Bound(p => p.VahedeTejariDs).Title("شعبه");
+                   columns.Bound(p => p.ShamsiDate).Title("تاریخ");
+
+                   columns.Bound(p => p.KalaNo).Title("کد کالا");
+                   columns.Bound(p => p.KalaDs).Title("نام کالا");
+                   columns.Bound(p => p.TedadDarkhast).Title("تعداد درخواست ");
+                   columns.Bound(p => p.Mojoudi).Title("موجودی ");
+
+               })
+               .Filterable()
+               .Pageable()
+
+
+
+            .ToolBar(toolbar =>
+            {
+
+            toolbar.Template(@<text>
+        <div class="toolbar container">
+             <div class="panel panel-info">
+              <div class="panel-heading">
+                <h3 class="panel-title text-center">@ViewBag.Title</h3>
+              </div>
+            </div>
+            <hr />
+    <div class="row">
+        <div class="col-md-6">
+            <div class="col-md-2">تامین کننده</div>
+            <select multiple="" class="form-control" id="MultiSelect-Taminkonandeh" data-placeholder="تامین کننده را انتخاب کنید ...">
+                @foreach (var tamin in Taminkonandeh)
+                {   if(tamin.TaminKonandehSN == firstitem.TaminKonandehSN)
+                    {
+                        <option  selected="selected" value="@tamin.TaminKonandehSN">@tamin.TaminKonandehDs</option>
+                    }
+                    else
+                    {
+                        <option value="@tamin.TaminKonandehSN">@tamin.TaminKonandehDs</option>
+                    }
+
+                }
+            </select>
+           @*<div class="col-md-2">کالا</div>
+            <select multiple="" class="form-control" id="MultiSelect_Kala" data-placeholder="کالا را انتخاب کنید ..."></select>
+            <div class="col-md-2">شعبه</div>
+            <select multiple="" class="form-control" id="MultiSelect-VahedeTejari" data-placeholder="شعبه را انتخاب کنید ...">
+                @foreach (var VT in VahedeTejari)
+                {
+                    <option value="@VT.VahedeTejariSN">@VT.VahedeTejariDs</option>
+
+                }
+
+            </select>*@
+
+        </div>
+        @*<div class="col-md-4">
+            <lable> از تاریخ</lable>
+            <input id="startdate" type="text" class="form-control" placeholder="از تاریخ " style="display: inline-block; width: 40%; text-align: center; height: 10%" />
+            <lable> تا تاریخ</lable>
+            <input id="enddate" type="text" class="form-control" placeholder="تا تاریخ " style="display: inline-block;width:40%;text-align:center; height:10%"/>
+            <script>
+                $("#startdate").persianDatepicker({
+
+                        format: 'YYYY/MM/DD'
+                });
+                $("#enddate").persianDatepicker({
+
+                    format: 'YYYY/MM/DD'
+                });
+                $firstDayOfMonth = new Date('@ViewBag.firstDayOfMonth');
+                $today = new Date();
+                $("#startdate").pDatepicker("setDate", $firstDayOfMonth);
+                $("#enddate").pDatepicker("setDate", $today );
+            </script>
+
+
+        </div>*@
+        <div class="col-md-4" style="margin:0px;padding:0px">
+            <button class="k-button k-button-icontext k-grid-excel pull-left" type="button"><span class="k-icon k-i-excel" style="margin-top:6px;margin-left:5px"></span>خروجی اکسل</button>
+
+
+           <button onclick="GetReport()" class="btn btn-primary pull-left" type="button">مشاهده گزارش</button>
+        </div>
+    </div>
+
+
+
+</div>
+
+            </text>);
+            })
+            .Pageable(pageable => pageable
+
+                     .Refresh(false)
+
+                     .PageSizes(new int[] { 10, 20, 30, 50, 100, 200, 500, -1 })
+                     .Messages(messages => messages.Display("نمایش آیتم {0} تا {1}. تعداد آیتم ها: {2}")
+                        )
+                        .Messages(messages => messages.ItemsPerPage("تعداد در صفحه")
+                        )
+
+             .ButtonCount(15))
+    .Sortable()
+
+    .Groupable(g => g.Messages(messages => messages.Empty("برای گروه بندی آیتم را کشیده و در اینجا رها کنید")))
+    .Excel(excel => excel
+        .FileName("DarkhastForoosh.xlsx")
+        .Filterable(true)
+        .AllPages(true)
+        .ProxyURL(Url.Action("ExportToExcel", "ReportGroup"))
+    )
+    .Reorderable(r => r.Columns(true))
+
+    .Resizable(r => r.Columns(true))
+    .ColumnMenu()
+
+    .DataSource(dataSource => dataSource
+        .Ajax()
+       // .Sort(S=> { S.Add("VahedeTejariSN"); S.Add("SodoorDate"); })
+        .PageSize(15)
+        //.ServerOperation(true)
+        .Read(read => read.Action("ForooshTaminkonandehgan_Read", "ReportGroup").Data("GetParameters")
+        )
+    )
+
+
+)
+
+
+
+<script>
+
+    function HideCols() {
+        // var TaminKonandehSNs_string = $("#MultiSelect-Taminkonandeh").val();
+
+
+
+    }
+
+
+    function onError(e, status) {
+        swal.fire(
+            'هشدار: عدم بروز رسانی اطلاعات',
+            ' خطا در نمایش اطلاعات ',
+            'warning'
+        );
+
+        return;
+
+    }
+    function exportToExcel() {
+        var FactorDateIsChecked = $("input:radio[name='DateType']:checked").val();
+        var TaminKonandehSNs_string = $("#MultiSelect-Taminkonandeh").val();
+        var KalaSNs_string = $("#MultiSelect_Kala").val();
+        var VahedeTejariSNs_string = $("#MultiSelect-VahedeTejari").val();
+        var StartDate = $("#startdate").val();
+        var EndDate = $("#enddate").val();
+        var TypeShobe = $("input:radio[name='rdbTypeShobe']:checked").val();
+        var TypeRooz = $("input:radio[name='rdbTypeRooz']:checked").val();
+
+        if (VahedeTejariSNs_string != "" && VahedeTejariSNs_string != "null" && VahedeTejariSNs_string != null && TypeShobe == 0) {
+            swal.fire(
+                'هشدار',
+                'برای وضعیت در سطح شرکت ، شعبه نباید فیلتر شود',
+                'warning'
+            );
+
+            return false;
+        }
+        if (String(TaminKonandehSNs_string) == 'null') {
+            swal.fire(
+                'هشدار',
+                'لطفا تامین کننده را مشخص نمائید ',
+                'warning'
+            );
+            return;
+        }
+        $.ajax({
+            url: '/ReportGroup/GenerateExcel',
+            data: {
+                TaminKonandehSNs: String(TaminKonandehSNs_string)
+                , VahedeTejariSNs: String(VahedeTejariSNs_string)
+                , KalaSNs: KalaSNs_string
+                , StartDate: StartDate
+                , EndDate: EndDate
+                , TypeShobe: TypeShobe
+                , TypeRooz: TypeRooz
+                , FactorDateIsChecked: FactorDateIsChecked
+            },
+            success: function (data) {
+                var response = JSON.parse(data);
+                window.location = '/Report/Download?fileGuid=' + response.FileGuid
+                    + '&filename=' + response.FileName;
+            },
+            error: function (Err) {
+
+            }
+        });
+
+    }
+</script>
+
+@section scripts {
+
+
+    <script>
+        function GetParameters() {
+            return {
+                RefreshSession: 1
+
+            };
+        }
+        jQuery(function ($) {
+
+            if (!ace.vars['touch']) {
+                $("#MultiSelect-Taminkonandeh").select2(
+                    {
+                        'dir': 'rtl', 'width': '450px'
+                    });
+                $("#MultiSelect_Kala").select2(
+                    {
+                        'dir': 'rtl', 'width': '450px'
+                    });
+
+                $("#MultiSelect-VahedeTejari").select2(
+                    {
+                        'dir': 'rtl', 'width': '450px'
+                    });
+
+
+
+                $("#MultiSelect-Taminkonandeh").change(function () {
+                    var TaminKonandehSNs_string = $(this).val();
+                    // GetKala(String(TaminKonandehSNs_string), "#MultiSelect_Kala", false);
+                });
+                $("#MultiSelect-Taminkonandeh").trigger('change');
+
+            }
+        });
+    </script>
+    <script>
+        $(document).ready(function () {
+            HideCols();
+            $(this).ajaxComplete(function () {
+            });
+            $(this).ajaxError(function () {
+            })
+        });
+    </script>
+}
+
+
+
+
+
+
+

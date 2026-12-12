@@ -1,0 +1,2662 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="SaleHistoryModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="abBarnamehamlTamin">
+          <Key>
+            <PropertyRef Name="BarnameHamlSN" />
+          </Key>
+          <Property Name="BarnameHamlSN" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="VahedeTejariSN" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="OrderNO" Type="varchar" MaxLength="15" Nullable="false" />
+          <Property Name="KalaNO" Type="varchar" MaxLength="15" Nullable="false" />
+          <Property Name="MeghdareKarton" Type="int" Nullable="false" />
+          <Property Name="MeghdareAdad" Type="int" Nullable="false" />
+          <Property Name="ErsalDate" Type="varchar" MaxLength="50" Nullable="false" />
+          <Property Name="SabtDate" Type="datetime" Nullable="false" />
+          <Property Name="IsSend" Type="int" />
+          <Property Name="IsReceive" Type="int" />
+        </EntityType>
+        <EntityType Name="AmalkardeKalaeeyMoshtariyan">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Tarikh" Type="int" />
+          <Property Name="MoshtariSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="Moshtarino" Type="varchar" MaxLength="15" />
+          <Property Name="MoshtariDs" Type="varchar" MaxLength="90" />
+          <Property Name="Tel" Type="varchar" MaxLength="50" />
+          <Property Name="Address" Type="varchar" MaxLength="500" />
+          <Property Name="ShopName" Type="varchar" MaxLength="100" />
+          <Property Name="NoeAsnafDs" Type="varchar" MaxLength="500" />
+          <Property Name="AsnafDs" Type="varchar" MaxLength="500" />
+          <Property Name="TaminKonandeSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="Taminkonandeno" Type="varchar" MaxLength="15" />
+          <Property Name="TaminkonandeDs" Type="varchar" MaxLength="500" />
+          <Property Name="VahedeTejariDs" Type="varchar" MaxLength="25" />
+          <Property Name="Kalano" Type="varchar" MaxLength="15" Nullable="false" />
+          <Property Name="Kalads" Type="varchar" MaxLength="500" Nullable="false" />
+          <Property Name="GenericCode" Type="int" />
+          <Property Name="KalaLatinDs" Type="varchar" MaxLength="500" />
+          <Property Name="NoeMahsoolDs" Type="varchar" MaxLength="500" />
+          <Property Name="LastTedadAjza" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="VahedeSanjeshDs" Type="varchar" MaxLength="500" Nullable="false" />
+          <Property Name="ForusheKhales" Type="decimal" Precision="38" Scale="3" />
+          <Property Name="TedadeForusheKhales" Type="decimal" Precision="38" Scale="3" />
+          <Property Name="TedadeForusheKhales_Kilo" Type="decimal" Precision="18" Scale="1" />
+          <Property Name="ForusheNakhales" Type="decimal" Precision="38" Scale="6" Nullable="false" />
+          <Property Name="TedadeForusheNakhales" Type="decimal" Precision="38" Scale="3" Nullable="false" />
+          <Property Name="Takhfif" Type="decimal" Precision="38" Scale="3" Nullable="false" />
+          <Property Name="MarjueieForush" Type="decimal" Precision="38" Scale="6" Nullable="false" />
+          <Property Name="TedadeMarjueieForush" Type="decimal" Precision="38" Scale="3" Nullable="false" />
+          <Property Name="BargashtiyeTakhfifForush" Type="decimal" Precision="38" Scale="3" Nullable="false" />
+          <Property Name="MarjueieToziei" Type="decimal" Precision="38" Scale="6" Nullable="false" />
+          <Property Name="TedadeMarjueieToziei" Type="decimal" Precision="38" Scale="3" Nullable="false" />
+          <Property Name="BargashtiyeTakhfifToziei" Type="decimal" Precision="38" Scale="3" Nullable="false" />
+          <Property Name="MarjueieSlahi" Type="decimal" Precision="38" Scale="6" Nullable="false" />
+          <Property Name="TedadeMarjueieSlahi" Type="decimal" Precision="38" Scale="3" Nullable="false" />
+          <Property Name="BargashtiyeMarjueieSlahi" Type="decimal" Precision="38" Scale="3" Nullable="false" />
+          <Property Name="Ostan" Type="varchar" MaxLength="500" />
+          <Property Name="city" Type="varchar" MaxLength="500" />
+          <Property Name="Mantagheh" Type="varchar" MaxLength="500" />
+          <Property Name="NoeAsnafSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="Sal" Type="int" />
+          <Property Name="Mah" Type="int" />
+          <Property Name="VahedeTejariSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="GLN" Type="varchar" MaxLength="100" />
+        </EntityType>
+        <EntityType Name="AmareChardahMahaneh">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="TaminKonandeSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TaminKonandeDS" Type="varchar" MaxLength="500" />
+          <Property Name="VahedeTejariSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="VahedeTejariDs" Type="varchar" MaxLength="500" />
+          <Property Name="KalaSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="KalaNo" Type="varchar" MaxLength="15" />
+          <Property Name="KalaDs" Type="varchar" MaxLength="500" />
+          <Property Name="ForushNakhaleseSal" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeNakhaleseSal" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="ForushKhaleseSal" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeKhaleseSal" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="ForushNakhaleseMah" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeNakhaleseMah" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="ForushKhaleseMah" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeKhaleseMah" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="ForushNakhaleseRuz" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeNakhaleseRuz" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="ForushKhaleseRuz" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeKhaleseRuz" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="MojudiFiziki" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="MojudiRiyali" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="Mojudi" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="MojudiRiyaliBeNerkheKharid" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="Mah" Type="int" />
+          <Property Name="Sal" Type="int" />
+          <Property Name="MojudiRiyaliNerkheForoosh" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TedadBudget" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="RialBudget" Type="decimal" Precision="18" Scale="3" />
+        </EntityType>
+        <EntityType Name="KalaMojoodiEnghezaDate">
+          <Key>
+            <PropertyRef Name="KalaMojoodiEnghezaDateSN" />
+          </Key>
+          <Property Name="KalaMojoodiEnghezaDateSN" Type="int" Nullable="false" />
+          <Property Name="VahedeTejariSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="VahedeTejariDs" Type="varchar" MaxLength="500" Nullable="false" />
+          <Property Name="KalaSn" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="KalaNO" Type="varchar" MaxLength="15" Nullable="false" />
+          <Property Name="KalaDS" Type="varchar" MaxLength="500" Nullable="false" />
+          <Property Name="KalaPhizikiSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="ShomarehRahgiri" Type="varchar" MaxLength="50" Nullable="false" />
+          <Property Name="EnghezaDate" Type="varchar" MaxLength="10" />
+          <Property Name="GorooheKalaSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="GorooheKalaDs" Type="varchar" MaxLength="500" />
+          <Property Name="NoeMahsoolSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="NoeMahsoolDS" Type="varchar" MaxLength="500" />
+          <Property Name="TaminKonandehSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TaminKonandehDS" Type="varchar" MaxLength="500" />
+          <Property Name="NoeVahedeTejariSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="NoeVahedeTejariDs" Type="varchar" MaxLength="500" />
+          <Property Name="RoozTaEngheza" Type="bigint" />
+          <Property Name="Mojoodi" Type="decimal" Precision="38" Scale="3" />
+          <Property Name="TarikhVaredeh" Type="varchar" MaxLength="10" />
+          <Property Name="OCR" Type="varchar" MaxLength="15" />
+          <Property Name="TedadAjza" Type="int" />
+          <Property Name="NerkhForoosh" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="NerkhKharid" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="MojoodiNerkhForoosh" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="MojoodiNerkhKharid" Type="decimal" Precision="18" Scale="3" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'SaleHistory.dbo.paKala' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="paKala">
+          <Key>
+            <PropertyRef Name="KalaSN" />
+            <PropertyRef Name="KalaDs" />
+            <PropertyRef Name="KalaNo" />
+            <PropertyRef Name="KalaStatus" />
+            <PropertyRef Name="AmaliatStatus" />
+            <PropertyRef Name="DateEjad" />
+            <PropertyRef Name="AmvalStatus" />
+            <PropertyRef Name="TimeStamp" />
+          </Key>
+          <Property Name="KalaSN" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="KalaDs" Type="varchar" MaxLength="500" Nullable="false" />
+          <Property Name="KalaNo" Type="varchar" MaxLength="15" Nullable="false" />
+          <Property Name="DasteKalaNo" Type="varchar" MaxLength="15" />
+          <Property Name="KalaLatinDs" Type="varchar" MaxLength="500" />
+          <Property Name="KalaStatus" Type="tinyint" Nullable="false" />
+          <Property Name="GorooheKalaSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="NoeKalaSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="NoeMahsoolSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="NoeBasteBandiSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="NameTejarilSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="PayeSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="AmaliatStatus" Type="tinyint" Nullable="false" />
+          <Property Name="Azmayesh" Type="int" />
+          <Property Name="Gheymat" Type="int" />
+          <Property Name="DateEjad" Type="varchar" MaxLength="10" Nullable="false" />
+          <Property Name="Vazn" Type="decimal" Precision="18" Scale="6" />
+          <Property Name="Hajm" Type="decimal" Precision="18" Scale="6" />
+          <Property Name="Tool" Type="decimal" Precision="18" Scale="6" />
+          <Property Name="Arz" Type="decimal" Precision="18" Scale="6" />
+          <Property Name="Ertefa" Type="decimal" Precision="18" Scale="6" />
+          <Property Name="BarCode" Type="varchar" MaxLength="50" />
+          <Property Name="ForooshCode" Type="varchar" MaxLength="15" />
+          <Property Name="GhabelTakhfif" Type="tinyint" />
+          <Property Name="GhabelSaderat" Type="tinyint" />
+          <Property Name="AmvalStatus" Type="tinyint" Nullable="false" />
+          <Property Name="TafsiliSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TafsiliSN1" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="VahedeTejariSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="UnqStr" Type="varchar" MaxLength="500" />
+          <Property Name="UserID_Name" Type="varchar" MaxLength="500" />
+          <Property Name="Host_Name" Type="varchar" MaxLength="500" />
+          <Property Name="RecChksum" Type="int" />
+          <Property Name="TimeStamp" Type="timestamp" StoreGeneratedPattern="Computed" Nullable="false" />
+          <Property Name="MahiatKalaSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="VazneNaKhales" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="NoeForooshSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="Negahdari" Type="varchar" MaxLength="500" />
+          <Property Name="ModateEngheza" Type="int" />
+          <Property Name="Sazandeh" Type="decimal" Precision="18" Scale="3" />
+        </EntityType>
+        <EntityType Name="paVahedeTejari">
+          <Key>
+            <PropertyRef Name="VahedeTejariSN" />
+          </Key>
+          <Property Name="VahedeTejariSN" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="VahedeTejariDs" Type="varchar" MaxLength="500" Nullable="false" />
+          <Property Name="VahedeTejariNo" Type="varchar" MaxLength="15" Nullable="false" />
+          <Property Name="VahedeTejariStatus" Type="tinyint" Nullable="false" />
+          <Property Name="PedarVahedeTejariSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="OzveGorooh" Type="tinyint" Nullable="false" />
+          <Property Name="Saham" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="Identifier" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="NoeVahedeTejariSN" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="NahieSN" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="ModirName" Type="varchar" MaxLength="500" />
+          <Property Name="TasisDate" Type="char" MaxLength="8" />
+          <Property Name="SabtNo" Type="varchar" MaxLength="50" />
+          <Property Name="CountrySN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="RabetName" Type="varchar" MaxLength="500" />
+          <Property Name="Address" Type="varchar" MaxLength="4000" />
+          <Property Name="POBOX" Type="varchar" MaxLength="50" />
+          <Property Name="Url" Type="varchar" MaxLength="500" />
+          <Property Name="Email" Type="varchar" MaxLength="500" />
+          <Property Name="Tel" Type="varchar" MaxLength="500" />
+          <Property Name="Fax" Type="varchar" MaxLength="500" />
+          <Property Name="Tozih" Type="varchar" MaxLength="500" />
+          <Property Name="PayeSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="UnqStr" Type="varchar" MaxLength="500" />
+          <Property Name="UserID_Name" Type="varchar" MaxLength="500" />
+          <Property Name="Host_Name" Type="varchar" MaxLength="500" />
+          <Property Name="RecChksum" Type="int" />
+          <Property Name="TimeStamp" Type="timestamp" StoreGeneratedPattern="Computed" />
+          <Property Name="CompanyID" Type="int" />
+        </EntityType>
+        <EntityType Name="RavandeForoosh">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="SodoorDate" Type="varchar" MaxLength="10" />
+          <Property Name="TaminKonandeDS" Type="varchar" MaxLength="500" />
+          <Property Name="VahedeTejariSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="VahedeTejariDs" Type="varchar" MaxLength="500" />
+          <Property Name="KalaSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="KalaNo" Type="varchar" MaxLength="15" />
+          <Property Name="KalaDs" Type="varchar" MaxLength="500" />
+          <Property Name="ForushKhaleseRuz" Type="bigint" />
+          <Property Name="TedadeKhaleseRuz" Type="float" />
+          <Property Name="MojudiEmrooz" Type="float" />
+          <Property Name="ForoshVazni" Type="float" />
+          <Property Name="MojodiVazni" Type="float" />
+          <Property Name="MeghdareVaredeh" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="Meghdaresadereh" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="MojoodiRooz" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TaminKonandeSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="MojudiEmrooz_Shoab" Type="float" />
+          <Property Name="MojudiEmrooz_Kol" Type="float" />
+          <Property Name="MojodiVazni_Kol" Type="float" />
+          <Property Name="MojodiVazni_Shoab" Type="float" />
+          <Property Name="KartoneKhaleseRuz" Type="float" />
+          <Property Name="MojudiEmroozKarton" Type="float" />
+          <Property Name="MojudiEmrooz_KolKarton" Type="float" />
+          <Property Name="JayezeFactorTedad" Type="int" />
+          <Property Name="JayezeFactorRial" Type="bigint" />
+          <Property Name="JayezeFactorKarton" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="MojoodiRooz_Kol" Type="bigint" />
+          <Property Name="MojoodiRoozKarton_Kol" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="MojoodiRoozRial_Kol" Type="bigint" />
+        </EntityType>
+        <EntityType Name="RavandeForooshByDarkhast">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="DarkhastDate" Type="varchar" MaxLength="10" />
+          <Property Name="TaminKonandeDS" Type="varchar" MaxLength="500" />
+          <Property Name="VahedeTejariSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="VahedeTejariDs" Type="varchar" MaxLength="500" />
+          <Property Name="KalaSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="KalaNo" Type="varchar" MaxLength="15" />
+          <Property Name="KalaDs" Type="varchar" MaxLength="500" />
+          <Property Name="ForushKhaleseRuz" Type="bigint" />
+          <Property Name="TedadeKhaleseRuz" Type="float" />
+          <Property Name="MojudiEmrooz" Type="float" />
+          <Property Name="ForoshVazni" Type="float" />
+          <Property Name="MojodiVazni" Type="float" />
+          <Property Name="MeghdareVaredeh" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="Meghdaresadereh" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="MojoodiRooz" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TaminKonandeSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="MojudiEmrooz_Shoab" Type="float" />
+          <Property Name="MojudiEmrooz_Kol" Type="float" />
+          <Property Name="MojodiVazni_Kol" Type="float" />
+          <Property Name="MojodiVazni_Shoab" Type="float" />
+          <Property Name="KartoneKhaleseRuz" Type="float" />
+          <Property Name="MojudiEmroozKarton" Type="float" />
+          <Property Name="MojudiEmrooz_KolKarton" Type="float" />
+          <Property Name="JayezeFactorTedad" Type="int" />
+          <Property Name="JayezeFactorRial" Type="bigint" />
+          <Property Name="JayezeFactorKarton" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="MojoodiRooz_Kol" Type="bigint" />
+          <Property Name="MojoodiRoozKarton_Kol" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="MojoodiRoozRial_Kol" Type="bigint" />
+        </EntityType>
+        <EntityType Name="rpForooshForTaminKonandeh_WS">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="UniqueID" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="ProviderID" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="ProviderName" Type="varchar" MaxLength="500" Nullable="false" />
+          <Property Name="FactorID" Type="varchar" MaxLength="15" />
+          <Property Name="FactorDate" Type="varchar" MaxLength="10" Nullable="false" />
+          <Property Name="CreationDate" Type="varchar" MaxLength="10" Nullable="false" />
+          <Property Name="LastModifyDate" Type="varchar" MaxLength="1" Nullable="false" />
+          <Property Name="Quantity" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="Price" Type="decimal" Precision="38" Scale="3" />
+          <Property Name="RecordTypeID" Type="int" />
+          <Property Name="RecordType" Type="varchar" MaxLength="13" />
+          <Property Name="IsPrize" Type="bit" />
+          <Property Name="BatchNumber" Type="varchar" MaxLength="50" Nullable="false" />
+          <Property Name="ExpireDate" Type="varchar" MaxLength="10" />
+          <Property Name="CenterID" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="CenterName" Type="varchar" MaxLength="500" Nullable="false" />
+          <Property Name="CityID" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="CityName" Type="varchar" MaxLength="500" />
+          <Property Name="CustomerID" Type="varchar" MaxLength="2000" />
+          <Property Name="CustomerName" Type="varchar" MaxLength="2001" Nullable="false" />
+          <Property Name="CustomerType" Type="varchar" MaxLength="500" Nullable="false" />
+          <Property Name="CustomerTel" Type="varchar" MaxLength="1000" />
+          <Property Name="Address" Type="varchar" MaxLength="1000" />
+          <Property Name="RegionalMunicipality" Type="varchar" MaxLength="500" />
+          <Property Name="lat" Type="varchar" MaxLength="50" />
+          <Property Name="long" Type="varchar" MaxLength="50" />
+          <Property Name="ProductID" Type="varchar" MaxLength="15" Nullable="false" />
+          <Property Name="ProductName" Type="varchar" MaxLength="500" Nullable="false" />
+          <Property Name="VisitorID" Type="varchar" MaxLength="15" Nullable="false" />
+          <Property Name="VisitorName" Type="varchar" MaxLength="221" Nullable="false" />
+          <Property Name="HIX" Type="varchar" MaxLength="50" />
+          <Property Name="GLN" Type="varchar" MaxLength="50" />
+          <Property Name="DeliveryDate" Type="nvarchar" MaxLength="10" />
+          <Property Name="UpdateTime" Type="varchar" MaxLength="50" />
+          <Property Name="TimeStamp" Type="timestamp" StoreGeneratedPattern="Computed" Nullable="false" />
+        </EntityType>
+        <EntityType Name="rpForooshPakhshKala">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="VahedetejariSN" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="VahedetejariDs" Type="varchar" MaxLength="500" Nullable="false" />
+          <Property Name="factorDate" Type="varchar" MaxLength="10" Nullable="false" />
+          <Property Name="PakhshDate" Type="nvarchar" MaxLength="10" />
+          <Property Name="KalaSN" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="KalaDs" Type="varchar" MaxLength="500" Nullable="false" />
+          <Property Name="KalaNo" Type="varchar" MaxLength="15" Nullable="false" />
+          <Property Name="TaminKonandeSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TaminKonandeDS" Type="varchar" MaxLength="500" />
+          <Property Name="TedadForoosh" Type="decimal" Precision="38" Scale="3" Nullable="false" />
+          <Property Name="kartonForoosh" Type="decimal" Precision="38" Scale="12" Nullable="false" />
+          <Property Name="RialForoosh" Type="decimal" Precision="38" Scale="3" Nullable="false" />
+          <Property Name="UpDateTime" Type="varchar" MaxLength="20" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'SaleHistory.dbo.rpMah' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="rpMah">
+          <Key>
+            <PropertyRef Name="MahCode" />
+            <PropertyRef Name="MahDs" />
+          </Key>
+          <Property Name="MahCode" Type="int" Nullable="false" />
+          <Property Name="MahDs" Type="varchar" MaxLength="15" Nullable="false" />
+          <Property Name="TimeStamp" Type="binary" MaxLength="8" />
+        </EntityType>
+        <EntityType Name="rpMojoodiForTaminKonandeh_WS">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Tarikh" Type="varchar" MaxLength="10" />
+          <Property Name="VahedetejariSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="VahedetejariDS" Type="varchar" MaxLength="500" />
+          <Property Name="TaminKonandehDS" Type="varchar" MaxLength="500" />
+          <Property Name="TaminKonandehSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="KalaNO" Type="varchar" MaxLength="15" />
+          <Property Name="KalaDS" Type="varchar" MaxLength="500" />
+          <Property Name="ShomarehRahgiri" Type="varchar" MaxLength="50" />
+          <Property Name="EnghezaDate" Type="varchar" MaxLength="10" />
+          <Property Name="KalaSN" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="Mojoodi" Type="decimal" Precision="38" Scale="3" Nullable="false" />
+          <Property Name="MojoodiZayeat" Type="decimal" Precision="38" Scale="3" Nullable="false" />
+          <Property Name="MojoodiDarRah" Type="decimal" Precision="38" Scale="3" Nullable="false" />
+          <Property Name="MojoodiLock" Type="int" Nullable="false" />
+          <Property Name="MojoodiRiali" Type="decimal" Precision="38" Scale="3" />
+          <Property Name="UpdateTime" Type="varchar" MaxLength="50" />
+          <Property Name="UniqueID" Type="bigint" />
+          <Property Name="TimeStamp" Type="timestamp" StoreGeneratedPattern="Computed" Nullable="false" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'SaleHistory.dbo.rpSal' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="rpSal">
+          <Key>
+            <PropertyRef Name="SalCode" />
+            <PropertyRef Name="SalDs" />
+          </Key>
+          <Property Name="SalCode" Type="int" Nullable="false" />
+          <Property Name="SalDs" Type="varchar" MaxLength="15" Nullable="false" />
+          <Property Name="TimeStamp" Type="binary" MaxLength="8" />
+        </EntityType>
+        <EntityType Name="rpTaghirNerkh_Web">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="float" Nullable="false" />
+          <Property Name="TaminVahedeTejariSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TaminVahedeTejariDs" Type="varchar" MaxLength="500" />
+          <Property Name="KalaSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="kalano" Type="varchar" MaxLength="15" />
+          <Property Name="KalaDs" Type="varchar" MaxLength="500" />
+          <Property Name="TarikhNerkhKharid" Type="varchar" MaxLength="10" />
+          <Property Name="TarikhNerkhForoosh" Type="varchar" MaxLength="10" />
+          <Property Name="NerkhKharid" Type="decimal" Precision="38" Scale="3" />
+          <Property Name="NerkhForoosh" Type="decimal" Precision="38" Scale="3" />
+          <Property Name="NerkhMasrafKonandeh" Type="decimal" Precision="38" Scale="3" />
+          <Property Name="IRC" Type="varchar" MaxLength="500" />
+          <Property Name="GTIN" Type="varchar" MaxLength="500" />
+        </EntityType>
+        <EntityType Name="TblDetailAccessReport">
+          <Key>
+            <PropertyRef Name="DetailAccessReportSN" />
+          </Key>
+          <Property Name="DetailAccessReportSN" Type="decimal" Precision="18" Scale="0" Nullable="false" />
+          <Property Name="GroupAccessTaminKonandehSN" Type="decimal" Precision="18" Scale="0" Nullable="false" />
+          <Property Name="ReportName" Type="varchar" MaxLength="5000" Nullable="false" />
+        </EntityType>
+        <EntityType Name="TblDetailAccessTaminKonandeh">
+          <Key>
+            <PropertyRef Name="DetailAccessTaminKonandehSN" />
+          </Key>
+          <Property Name="DetailAccessTaminKonandehSN" Type="decimal" Precision="18" Scale="0" Nullable="false" />
+          <Property Name="GroupAccessTaminKonandehSN" Type="decimal" Precision="18" Scale="0" Nullable="false" />
+          <Property Name="TaminKonandehSN" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+        </EntityType>
+        <EntityType Name="TblGroupAccessTaminKonandeh">
+          <Key>
+            <PropertyRef Name="GroupAccessTaminKonandehSN" />
+          </Key>
+          <Property Name="GroupAccessTaminKonandehSN" Type="decimal" Precision="18" Scale="0" Nullable="false" />
+          <Property Name="GroupAccessTaminKonandehNO" Type="varchar" MaxLength="20" Nullable="false" />
+          <Property Name="GroupAccessTaminKonandehDS" Type="varchar" MaxLength="500" Nullable="false" />
+        </EntityType>
+        <EntityType Name="tblMojoodiParsDaroo">
+          <Key>
+            <PropertyRef Name="KalaSN" />
+          </Key>
+          <Property Name="KalaSN" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="TaminKonandehSn" Type="decimal" Precision="6" Scale="3" />
+          <Property Name="kalano" Type="varchar" MaxLength="15" />
+          <Property Name="KalaDs" Type="varchar" MaxLength="500" />
+          <Property Name="KalaLatinDs" Type="varchar" MaxLength="500" />
+          <Property Name="MahiatKalaDS" Type="varchar" MaxLength="500" />
+          <Property Name="VahedeSanjeshDs" Type="varchar" MaxLength="500" />
+          <Property Name="Mojoodi" Type="decimal" Precision="38" Scale="3" />
+          <Property Name="TimeMojoodi" Type="varchar" MaxLength="100" />
+        </EntityType>
+        <EntityType Name="wrpKalaTaminKonandehForoosh">
+          <Key>
+            <PropertyRef Name="KalaSN" />
+          </Key>
+          <Property Name="KalaSN" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="KalaNo" Type="varchar" MaxLength="15" />
+          <Property Name="KalaDs" Type="varchar" MaxLength="500" />
+          <Property Name="DrugsOfficialCode" Type="varchar" MaxLength="15" />
+          <Property Name="GenericCode" Type="int" />
+          <Property Name="KalaLatinDs" Type="varchar" MaxLength="500" />
+          <Property Name="ForooshCode" Type="varchar" MaxLength="15" />
+          <Property Name="TaminKonandeNo" Type="varchar" MaxLength="15" />
+          <Property Name="TaminKonandeDS" Type="varchar" MaxLength="500" />
+          <Property Name="TaminKonandeSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="VahedeTejariStatus" Type="int" />
+          <Property Name="NoeMahsoolSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="NoeMahsoolDs" Type="varchar" MaxLength="500" />
+          <Property Name="LastNerkhKharid" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="LastNerkhForoosh" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="LastVahedeSanjeshDs" Type="varchar" MaxLength="500" />
+          <Property Name="LastNerkhMasraf" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="LastNerkhStandard" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="LastTedadAjza" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="ZaribeTabdileVazni" Type="decimal" Precision="18" Scale="9" />
+          <Property Name="KalaStatus" Type="int" />
+        </EntityType>
+        <EntityType Name="wrpTaminKonandehLogin">
+          <Key>
+            <PropertyRef Name="TaminKonandehLoginSN" />
+          </Key>
+          <Property Name="TaminKonandehLoginSN" Type="decimal" Precision="18" Scale="0" Nullable="false" />
+          <Property Name="TaminKonandehSN" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="UserName" Type="varchar" MaxLength="100" Nullable="false" />
+          <Property Name="Password" Type="varchar" MaxLength="100" Nullable="false" />
+          <Property Name="LPasswordTag" Type="bit" Nullable="false" />
+          <Property Name="FlagAdmin" Type="bit" />
+          <Property Name="PasswordEn" Type="varbinary" MaxLength="256" />
+          <Property Name="UserType" Type="tinyint" />
+          <Property Name="OperatorName" Type="varchar" MaxLength="50" />
+          <Property Name="Tel" Type="varchar" MaxLength="50" />
+          <Property Name="LastEdit" Type="nchar" MaxLength="8" />
+          <Property Name="SpecialUser" Type="bit" />
+          <Property Name="ShowVazn" Type="bit" />
+          <Property Name="ApiHash" Type="varchar" MaxLength="50" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'SaleHistory.dbo.Vw_AmareChardahMahaneh' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="Vw_AmareChardahMahaneh">
+          <Key>
+            <PropertyRef Name="MahDs" />
+          </Key>
+          <Property Name="TaminKonandeDS" Type="varchar" MaxLength="500" />
+          <Property Name="VahedeTejariDs" Type="varchar" MaxLength="500" />
+          <Property Name="VahedeTejarisn" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="KalaNo" Type="varchar" MaxLength="15" />
+          <Property Name="KalaDs" Type="varchar" MaxLength="500" />
+          <Property Name="VahedeSanjeshDs" Type="varchar" MaxLength="500" />
+          <Property Name="TedadAjza" Type="int" />
+          <Property Name="ForushNakhaleseSal" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeNakhaleseSal" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="ForushKhaleseSal" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeKhaleseSal" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="ForushNakhaleseMah" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeNakhaleseMah" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="ForushKhaleseMah" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeKhaleseMah" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="ForushNakhaleseRuz" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeNakhaleseRuz" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="ForushKhaleseRuz" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeKhaleseRuz" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="Mojudi" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="MojudiRiyali" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="MojudiRiyaliBeNerkheKharid" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="MahDs" Type="varchar" MaxLength="15" Nullable="false" />
+          <Property Name="Mah" Type="int" />
+          <Property Name="Sal" Type="int" />
+          <Property Name="NoeMahsoolDs" Type="varchar" MaxLength="500" />
+          <Property Name="TaminKonandeSN" Type="decimal" Precision="18" Scale="3" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'SaleHistory.dbo.Vw_TimeRecord' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="Vw_TimeRecord">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ServerKeyID" Type="numeric" Precision="18" Scale="3" />
+          <Property Name="ServerName" Type="varchar" MaxLength="100" />
+          <Property Name="DataBaseSN" Type="numeric" Precision="18" Scale="3" />
+          <Property Name="DataBaseName" Type="varchar" MaxLength="500" />
+          <Property Name="VahedeTejariSN" Type="numeric" Precision="18" Scale="3" />
+          <Property Name="VahedeTejariNo" Type="varchar" MaxLength="15" />
+          <Property Name="VahedeTejariDs" Type="varchar" MaxLength="500" />
+          <Property Name="LastDate" Type="varchar" MaxLength="10" />
+          <Property Name="LastTime" Type="varchar" MaxLength="8" />
+          <Property Name="ID" Type="bigint" Nullable="false" StoreGeneratedPattern="Identity" />
+          <Property Name="IsShow" Type="bit" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'SaleHistory.dbo.Vw_wrpNoeAsnaf' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="Vw_wrpNoeAsnaf">
+          <Key>
+            <PropertyRef Name="NoeAsnafSN" />
+            <PropertyRef Name="NoeAsnafDs" />
+          </Key>
+          <Property Name="NoeAsnafSN" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="NoeAsnafDs" Type="varchar" MaxLength="500" Nullable="false" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'SaleHistory.dbo.Vw_wrpShoabeGhasem' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="Vw_wrpShoabeGhasem">
+          <Key>
+            <PropertyRef Name="VahedeTejariSN" />
+            <PropertyRef Name="VahedeTejariDs" />
+          </Key>
+          <Property Name="VahedeTejariSN" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="VahedeTejariDs" Type="varchar" MaxLength="500" Nullable="false" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'SaleHistory.dbo.Vw_wrpTaminKonandehLogin' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="Vw_wrpTaminKonandehLogin">
+          <Key>
+            <PropertyRef Name="TaminKonandehLoginSN" />
+            <PropertyRef Name="TaminKonandehSN" />
+            <PropertyRef Name="UserName" />
+            <PropertyRef Name="Password" />
+            <PropertyRef Name="LPasswordTag" />
+          </Key>
+          <Property Name="TaminKonandehLoginSN" Type="decimal" Precision="18" Scale="0" Nullable="false" />
+          <Property Name="TaminKonandehSN" Type="decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="TaminKonandehDs" Type="varchar" MaxLength="500" />
+          <Property Name="UserName" Type="varchar" MaxLength="20" Nullable="false" />
+          <Property Name="Password" Type="varchar" MaxLength="10" Nullable="false" />
+          <Property Name="LPasswordTag" Type="bit" Nullable="false" />
+          <Property Name="FlagAdmin" Type="bit" />
+          <Property Name="TaminKonandehNo" Type="varchar" MaxLength="15" />
+          <Property Name="PasswordEn" Type="varbinary" MaxLength="256" />
+          <Property Name="UserType" Type="tinyint" />
+          <Property Name="VahedeTejariSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="SpecialUser" Type="bit" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'SaleHistory.dbo.Vw_wrpTaminKonandehLogin_Role' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="Vw_wrpTaminKonandehLogin_Role">
+          <Key>
+            <PropertyRef Name="RoleID" />
+          </Key>
+          <Property Name="RoleID" Type="varchar" MaxLength="20" Nullable="false" />
+          <Property Name="TaminKonandehLoginSN" Type="decimal" Precision="18" Scale="0" />
+          <Property Name="TaminKonandehSN" Type="decimal" Precision="18" Scale="3" />
+          <Property Name="UserName" Type="varchar" MaxLength="100" />
+          <Property Name="Password" Type="varchar" MaxLength="100" />
+          <Property Name="LPasswordTag" Type="bit" />
+          <Property Name="FlagAdmin" Type="bit" />
+          <Property Name="PasswordEn" Type="varbinary" MaxLength="256" />
+          <Property Name="UserType" Type="tinyint" />
+          <Property Name="OperatorName" Type="varchar" MaxLength="50" />
+          <Property Name="Tel" Type="varchar" MaxLength="50" />
+          <Property Name="LastEdit" Type="nchar" MaxLength="8" />
+          <Property Name="SpecialUser" Type="bit" />
+          <Property Name="ShowVazn" Type="bit" />
+          <Property Name="ApiHash" Type="varchar" MaxLength="50" />
+          <Property Name="TaminKonandeNo" Type="varchar" MaxLength="15" />
+          <Property Name="TaminKonandeDS" Type="varchar" MaxLength="500" />
+        </EntityType>
+        <Association Name="FK_TblDetailAccessReport_TblGroupAccessTaminKonandeh">
+          <End Role="TblGroupAccessTaminKonandeh" Type="Self.TblGroupAccessTaminKonandeh" Multiplicity="1" />
+          <End Role="TblDetailAccessReport" Type="Self.TblDetailAccessReport" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TblGroupAccessTaminKonandeh">
+              <PropertyRef Name="GroupAccessTaminKonandehSN" />
+            </Principal>
+            <Dependent Role="TblDetailAccessReport">
+              <PropertyRef Name="GroupAccessTaminKonandehSN" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TblDetailAccessTaminKonandeh_TblGroupAccessTaminKonandeh">
+          <End Role="TblGroupAccessTaminKonandeh" Type="Self.TblGroupAccessTaminKonandeh" Multiplicity="1" />
+          <End Role="TblDetailAccessTaminKonandeh" Type="Self.TblDetailAccessTaminKonandeh" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TblGroupAccessTaminKonandeh">
+              <PropertyRef Name="GroupAccessTaminKonandehSN" />
+            </Principal>
+            <Dependent Role="TblDetailAccessTaminKonandeh">
+              <PropertyRef Name="GroupAccessTaminKonandehSN" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TblGroupAccessTaminKonandeh_TblGroupAccessTaminKonandeh">
+          <End Role="TblGroupAccessTaminKonandeh" Type="Self.TblGroupAccessTaminKonandeh" Multiplicity="1" />
+          <End Role="TblGroupAccessTaminKonandeh1" Type="Self.TblGroupAccessTaminKonandeh" Multiplicity="0..1" />
+          <ReferentialConstraint>
+            <Principal Role="TblGroupAccessTaminKonandeh">
+              <PropertyRef Name="GroupAccessTaminKonandehSN" />
+            </Principal>
+            <Dependent Role="TblGroupAccessTaminKonandeh1">
+              <PropertyRef Name="GroupAccessTaminKonandehSN" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Function Name="f_rpSpG_GetForooshMojoodi_ForWS" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" StoreFunctionName="_rpSpG_GetForooshMojoodi_ForWS">
+          <Parameter Name="TaminkonandehSn" Type="decimal" Mode="In" />
+          <Parameter Name="Aztarikh" Type="varchar" Mode="In" />
+          <Parameter Name="Tatarikh" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="f_rpSPG_RavandeForoosh" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" StoreFunctionName="_rpSPG_RavandeForoosh">
+          <Parameter Name="KalaSN" Type="varchar(max)" Mode="In" />
+          <Parameter Name="VahedeTejariSN" Type="varchar(max)" Mode="In" />
+          <Parameter Name="TaminKonandehSN" Type="varchar(max)" Mode="In" />
+          <Parameter Name="Fromdate" Type="varchar" Mode="In" />
+          <Parameter Name="ToDate" Type="varchar" Mode="In" />
+          <Parameter Name="TypeShobe" Type="bit" Mode="In" />
+          <Parameter Name="TypeRooz" Type="bit" Mode="In" />
+        </Function>
+        <Function Name="f_rpSPG_RavandeForooshByDateDarkhast" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" StoreFunctionName="_rpSPG_RavandeForooshByDateDarkhast">
+          <Parameter Name="KalaSN" Type="varchar(max)" Mode="In" />
+          <Parameter Name="VahedeTejariSN" Type="varchar(max)" Mode="In" />
+          <Parameter Name="TaminKonandehSN" Type="varchar(max)" Mode="In" />
+          <Parameter Name="Fromdate" Type="varchar" Mode="In" />
+          <Parameter Name="ToDate" Type="varchar" Mode="In" />
+          <Parameter Name="TypeShobe" Type="bit" Mode="In" />
+          <Parameter Name="TypeRooz" Type="bit" Mode="In" />
+        </Function>
+        <Function Name="FillLogEvents" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="UserName" Type="varchar" Mode="In" />
+          <Parameter Name="EventDescription" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="GetAmareChardahMahaneh2" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="TaminKonandeSN" Type="varchar(max)" Mode="In" />
+          <Parameter Name="Sal" Type="varchar(max)" Mode="In" />
+          <Parameter Name="Mah" Type="varchar(max)" Mode="In" />
+          <Parameter Name="VahedeTejariSn" Type="varchar(max)" Mode="In" />
+          <Parameter Name="TaminKonandehLoginSN" Type="decimal" Mode="In" />
+          <Parameter Name="Type" Type="int" Mode="In" />
+        </Function>
+        <Function Name="GetForooshShoabMahanehDaroee" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="Vahedetejarisn" Type="decimal" Mode="In" />
+          <Parameter Name="Sal" Type="int" Mode="In" />
+          <Parameter Name="Mah" Type="int" Mode="In" />
+        </Function>
+        <Function Name="GetTaminKonandeganWithNoLoginUser" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+        <Function Name="GetTaminKonandeh" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="TaminKonandehSN" Type="decimal" Mode="In" />
+          <Parameter Name="TaminKonandehLoginSN" Type="decimal" Mode="In" />
+        </Function>
+        <Function Name="GetTaminKonandeh_Daroo" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="TaminKonandehSN" Type="decimal" Mode="In" />
+          <Parameter Name="TaminKonandehLoginSN" Type="decimal" Mode="In" />
+        </Function>
+        <Function Name="GetVahedeTejari" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="TaminKonandehSN" Type="decimal" Mode="In" />
+          <Parameter Name="VahedeTejariSN" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="IsUserInRole" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="RoleId" Type="int" Mode="In" />
+          <Parameter Name="Username" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="TaminKonandeSN" Type="decimal" Mode="In" />
+          <Parameter Name="VahedeTejariSN" Type="decimal" Mode="In" />
+          <Parameter Name="TaminKonandehLoginSN" Type="decimal" Mode="In" />
+        </Function>
+        <Function Name="wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW2" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="TaminKonandeSN" Type="varchar(max)" Mode="In" />
+          <Parameter Name="VahedeTejariSN" Type="decimal" Mode="In" />
+          <Parameter Name="TaminKonandehLoginSN" Type="decimal" Mode="In" />
+        </Function>
+        <Function Name="wrpSPR_AmalkardeShoabTaminKonandehKhasKala2" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="TaminKonandeSN" Type="varchar(max)" Mode="In" />
+          <Parameter Name="KalaSN" Type="varchar(max)" Mode="In" />
+          <Parameter Name="TaminKonandehLoginSN" Type="decimal" Mode="In" />
+        </Function>
+        <Function Name="wrpSPR_AmalkardeTaminKonandehKhas_NEW2" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="TaminKonandeSN" Type="varchar(max)" Mode="In" />
+          <Parameter Name="VahedeTejariSN" Type="varchar(max)" Mode="In" />
+          <Parameter Name="KalaSN" Type="varchar(max)" Mode="In" />
+          <Parameter Name="TaminKonandehLoginSN" Type="decimal" Mode="In" />
+        </Function>
+        <Function Name="wrpSPR_ForooshMojodi_Codegeneric" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="TaminKonandeSN" Type="varchar(max)" Mode="In" />
+          <Parameter Name="VahedeTejariSN" Type="varchar(max)" Mode="In" />
+          <Parameter Name="KalaLatinDs" Type="varchar(max)" Mode="In" />
+          <Parameter Name="Type" Type="int" Mode="In" />
+          <Parameter Name="ShowType" Type="int" Mode="In" />
+        </Function>
+        <EntityContainer Name="SaleHistoryModelStoreContainer">
+          <EntitySet Name="abBarnamehamlTamin" EntityType="Self.abBarnamehamlTamin" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="AmalkardeKalaeeyMoshtariyan" EntityType="Self.AmalkardeKalaeeyMoshtariyan" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="AmareChardahMahaneh" EntityType="Self.AmareChardahMahaneh" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="KalaMojoodiEnghezaDate" EntityType="Self.KalaMojoodiEnghezaDate" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="paVahedeTejari" EntityType="Self.paVahedeTejari" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="RavandeForoosh" EntityType="Self.RavandeForoosh" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="RavandeForooshByDarkhast" EntityType="Self.RavandeForooshByDarkhast" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="rpForooshForTaminKonandeh_WS" EntityType="Self.rpForooshForTaminKonandeh_WS" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="rpForooshPakhshKala" EntityType="Self.rpForooshPakhshKala" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="rpMojoodiForTaminKonandeh_WS" EntityType="Self.rpMojoodiForTaminKonandeh_WS" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="rpTaghirNerkh_Web" EntityType="Self.rpTaghirNerkh_Web" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TblDetailAccessReport" EntityType="Self.TblDetailAccessReport" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TblDetailAccessTaminKonandeh" EntityType="Self.TblDetailAccessTaminKonandeh" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TblGroupAccessTaminKonandeh" EntityType="Self.TblGroupAccessTaminKonandeh" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="tblMojoodiParsDaroo" EntityType="Self.tblMojoodiParsDaroo" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="wrpKalaTaminKonandehForoosh" EntityType="Self.wrpKalaTaminKonandehForoosh" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="wrpTaminKonandehLogin" EntityType="Self.wrpTaminKonandehLogin" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="paKala" EntityType="Self.paKala" store:Type="Tables" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+    [paKala].[KalaSN] AS [KalaSN], 
+    [paKala].[KalaDs] AS [KalaDs], 
+    [paKala].[KalaNo] AS [KalaNo], 
+    [paKala].[DasteKalaNo] AS [DasteKalaNo], 
+    [paKala].[KalaLatinDs] AS [KalaLatinDs], 
+    [paKala].[KalaStatus] AS [KalaStatus], 
+    [paKala].[GorooheKalaSN] AS [GorooheKalaSN], 
+    [paKala].[NoeKalaSN] AS [NoeKalaSN], 
+    [paKala].[NoeMahsoolSN] AS [NoeMahsoolSN], 
+    [paKala].[NoeBasteBandiSN] AS [NoeBasteBandiSN], 
+    [paKala].[NameTejarilSN] AS [NameTejarilSN], 
+    [paKala].[PayeSN] AS [PayeSN], 
+    [paKala].[AmaliatStatus] AS [AmaliatStatus], 
+    [paKala].[Azmayesh] AS [Azmayesh], 
+    [paKala].[Gheymat] AS [Gheymat], 
+    [paKala].[DateEjad] AS [DateEjad], 
+    [paKala].[Vazn] AS [Vazn], 
+    [paKala].[Hajm] AS [Hajm], 
+    [paKala].[Tool] AS [Tool], 
+    [paKala].[Arz] AS [Arz], 
+    [paKala].[Ertefa] AS [Ertefa], 
+    [paKala].[BarCode] AS [BarCode], 
+    [paKala].[ForooshCode] AS [ForooshCode], 
+    [paKala].[GhabelTakhfif] AS [GhabelTakhfif], 
+    [paKala].[GhabelSaderat] AS [GhabelSaderat], 
+    [paKala].[AmvalStatus] AS [AmvalStatus], 
+    [paKala].[TafsiliSN] AS [TafsiliSN], 
+    [paKala].[TafsiliSN1] AS [TafsiliSN1], 
+    [paKala].[VahedeTejariSN] AS [VahedeTejariSN], 
+    [paKala].[UnqStr] AS [UnqStr], 
+    [paKala].[UserID_Name] AS [UserID_Name], 
+    [paKala].[Host_Name] AS [Host_Name], 
+    [paKala].[RecChksum] AS [RecChksum], 
+    [paKala].[TimeStamp] AS [TimeStamp], 
+    [paKala].[MahiatKalaSN] AS [MahiatKalaSN], 
+    [paKala].[VazneNaKhales] AS [VazneNaKhales], 
+    [paKala].[NoeForooshSN] AS [NoeForooshSN], 
+    [paKala].[Negahdari] AS [Negahdari], 
+    [paKala].[ModateEngheza] AS [ModateEngheza], 
+    [paKala].[Sazandeh] AS [Sazandeh]
+    FROM [dbo].[paKala] AS [paKala]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="rpMah" EntityType="Self.rpMah" store:Type="Tables" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+    [rpMah].[MahCode] AS [MahCode], 
+    [rpMah].[MahDs] AS [MahDs], 
+    [rpMah].[TimeStamp] AS [TimeStamp]
+    FROM [dbo].[rpMah] AS [rpMah]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="rpSal" EntityType="Self.rpSal" store:Type="Tables" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+    [rpSal].[SalCode] AS [SalCode], 
+    [rpSal].[SalDs] AS [SalDs], 
+    [rpSal].[TimeStamp] AS [TimeStamp]
+    FROM [dbo].[rpSal] AS [rpSal]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="Vw_AmareChardahMahaneh" EntityType="Self.Vw_AmareChardahMahaneh" store:Type="Views" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+    [Vw_AmareChardahMahaneh].[TaminKonandeDS] AS [TaminKonandeDS], 
+    [Vw_AmareChardahMahaneh].[VahedeTejariDs] AS [VahedeTejariDs], 
+    [Vw_AmareChardahMahaneh].[VahedeTejarisn] AS [VahedeTejarisn], 
+    [Vw_AmareChardahMahaneh].[KalaNo] AS [KalaNo], 
+    [Vw_AmareChardahMahaneh].[KalaDs] AS [KalaDs], 
+    [Vw_AmareChardahMahaneh].[VahedeSanjeshDs] AS [VahedeSanjeshDs], 
+    [Vw_AmareChardahMahaneh].[TedadAjza] AS [TedadAjza], 
+    [Vw_AmareChardahMahaneh].[ForushNakhaleseSal] AS [ForushNakhaleseSal], 
+    [Vw_AmareChardahMahaneh].[TedadeNakhaleseSal] AS [TedadeNakhaleseSal], 
+    [Vw_AmareChardahMahaneh].[ForushKhaleseSal] AS [ForushKhaleseSal], 
+    [Vw_AmareChardahMahaneh].[TedadeKhaleseSal] AS [TedadeKhaleseSal], 
+    [Vw_AmareChardahMahaneh].[ForushNakhaleseMah] AS [ForushNakhaleseMah], 
+    [Vw_AmareChardahMahaneh].[TedadeNakhaleseMah] AS [TedadeNakhaleseMah], 
+    [Vw_AmareChardahMahaneh].[ForushKhaleseMah] AS [ForushKhaleseMah], 
+    [Vw_AmareChardahMahaneh].[TedadeKhaleseMah] AS [TedadeKhaleseMah], 
+    [Vw_AmareChardahMahaneh].[ForushNakhaleseRuz] AS [ForushNakhaleseRuz], 
+    [Vw_AmareChardahMahaneh].[TedadeNakhaleseRuz] AS [TedadeNakhaleseRuz], 
+    [Vw_AmareChardahMahaneh].[ForushKhaleseRuz] AS [ForushKhaleseRuz], 
+    [Vw_AmareChardahMahaneh].[TedadeKhaleseRuz] AS [TedadeKhaleseRuz], 
+    [Vw_AmareChardahMahaneh].[Mojudi] AS [Mojudi], 
+    [Vw_AmareChardahMahaneh].[MojudiRiyali] AS [MojudiRiyali], 
+    [Vw_AmareChardahMahaneh].[MojudiRiyaliBeNerkheKharid] AS [MojudiRiyaliBeNerkheKharid], 
+    [Vw_AmareChardahMahaneh].[MahDs] AS [MahDs], 
+    [Vw_AmareChardahMahaneh].[Mah] AS [Mah], 
+    [Vw_AmareChardahMahaneh].[Sal] AS [Sal], 
+    [Vw_AmareChardahMahaneh].[NoeMahsoolDs] AS [NoeMahsoolDs], 
+    [Vw_AmareChardahMahaneh].[TaminKonandeSN] AS [TaminKonandeSN]
+    FROM [dbo].[Vw_AmareChardahMahaneh] AS [Vw_AmareChardahMahaneh]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="Vw_TimeRecord" EntityType="Self.Vw_TimeRecord" store:Type="Views" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+    [Vw_TimeRecord].[ServerKeyID] AS [ServerKeyID], 
+    [Vw_TimeRecord].[ServerName] AS [ServerName], 
+    [Vw_TimeRecord].[DataBaseSN] AS [DataBaseSN], 
+    [Vw_TimeRecord].[DataBaseName] AS [DataBaseName], 
+    [Vw_TimeRecord].[VahedeTejariSN] AS [VahedeTejariSN], 
+    [Vw_TimeRecord].[VahedeTejariNo] AS [VahedeTejariNo], 
+    [Vw_TimeRecord].[VahedeTejariDs] AS [VahedeTejariDs], 
+    [Vw_TimeRecord].[LastDate] AS [LastDate], 
+    [Vw_TimeRecord].[LastTime] AS [LastTime], 
+    [Vw_TimeRecord].[ID] AS [ID], 
+    [Vw_TimeRecord].[IsShow] AS [IsShow]
+    FROM [dbo].[Vw_TimeRecord] AS [Vw_TimeRecord]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="Vw_wrpNoeAsnaf" EntityType="Self.Vw_wrpNoeAsnaf" store:Type="Views" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+    [Vw_wrpNoeAsnaf].[NoeAsnafSN] AS [NoeAsnafSN], 
+    [Vw_wrpNoeAsnaf].[NoeAsnafDs] AS [NoeAsnafDs]
+    FROM [dbo].[Vw_wrpNoeAsnaf] AS [Vw_wrpNoeAsnaf]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="Vw_wrpShoabeGhasem" EntityType="Self.Vw_wrpShoabeGhasem" store:Type="Views" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+    [Vw_wrpShoabeGhasem].[VahedeTejariSN] AS [VahedeTejariSN], 
+    [Vw_wrpShoabeGhasem].[VahedeTejariDs] AS [VahedeTejariDs]
+    FROM [dbo].[Vw_wrpShoabeGhasem] AS [Vw_wrpShoabeGhasem]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="Vw_wrpTaminKonandehLogin" EntityType="Self.Vw_wrpTaminKonandehLogin" store:Type="Views" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+    [Vw_wrpTaminKonandehLogin].[TaminKonandehLoginSN] AS [TaminKonandehLoginSN], 
+    [Vw_wrpTaminKonandehLogin].[TaminKonandehSN] AS [TaminKonandehSN], 
+    [Vw_wrpTaminKonandehLogin].[TaminKonandehDs] AS [TaminKonandehDs], 
+    [Vw_wrpTaminKonandehLogin].[UserName] AS [UserName], 
+    [Vw_wrpTaminKonandehLogin].[Password] AS [Password], 
+    [Vw_wrpTaminKonandehLogin].[LPasswordTag] AS [LPasswordTag], 
+    [Vw_wrpTaminKonandehLogin].[FlagAdmin] AS [FlagAdmin], 
+    [Vw_wrpTaminKonandehLogin].[TaminKonandehNo] AS [TaminKonandehNo], 
+    [Vw_wrpTaminKonandehLogin].[PasswordEn] AS [PasswordEn], 
+    [Vw_wrpTaminKonandehLogin].[UserType] AS [UserType], 
+    [Vw_wrpTaminKonandehLogin].[VahedeTejariSN] AS [VahedeTejariSN], 
+    [Vw_wrpTaminKonandehLogin].[SpecialUser] AS [SpecialUser]
+    FROM [dbo].[Vw_wrpTaminKonandehLogin] AS [Vw_wrpTaminKonandehLogin]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="Vw_wrpTaminKonandehLogin_Role" EntityType="Self.Vw_wrpTaminKonandehLogin_Role" store:Type="Views" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+    [Vw_wrpTaminKonandehLogin_Role].[RoleID] AS [RoleID], 
+    [Vw_wrpTaminKonandehLogin_Role].[TaminKonandehLoginSN] AS [TaminKonandehLoginSN], 
+    [Vw_wrpTaminKonandehLogin_Role].[TaminKonandehSN] AS [TaminKonandehSN], 
+    [Vw_wrpTaminKonandehLogin_Role].[UserName] AS [UserName], 
+    [Vw_wrpTaminKonandehLogin_Role].[Password] AS [Password], 
+    [Vw_wrpTaminKonandehLogin_Role].[LPasswordTag] AS [LPasswordTag], 
+    [Vw_wrpTaminKonandehLogin_Role].[FlagAdmin] AS [FlagAdmin], 
+    [Vw_wrpTaminKonandehLogin_Role].[PasswordEn] AS [PasswordEn], 
+    [Vw_wrpTaminKonandehLogin_Role].[UserType] AS [UserType], 
+    [Vw_wrpTaminKonandehLogin_Role].[OperatorName] AS [OperatorName], 
+    [Vw_wrpTaminKonandehLogin_Role].[Tel] AS [Tel], 
+    [Vw_wrpTaminKonandehLogin_Role].[LastEdit] AS [LastEdit], 
+    [Vw_wrpTaminKonandehLogin_Role].[SpecialUser] AS [SpecialUser], 
+    [Vw_wrpTaminKonandehLogin_Role].[ShowVazn] AS [ShowVazn], 
+    [Vw_wrpTaminKonandehLogin_Role].[ApiHash] AS [ApiHash], 
+    [Vw_wrpTaminKonandehLogin_Role].[TaminKonandeNo] AS [TaminKonandeNo], 
+    [Vw_wrpTaminKonandehLogin_Role].[TaminKonandeDS] AS [TaminKonandeDS]
+    FROM [dbo].[Vw_wrpTaminKonandehLogin_Role] AS [Vw_wrpTaminKonandehLogin_Role]</DefiningQuery>
+          </EntitySet>
+          <AssociationSet Name="FK_TblDetailAccessReport_TblGroupAccessTaminKonandeh" Association="Self.FK_TblDetailAccessReport_TblGroupAccessTaminKonandeh">
+            <End Role="TblGroupAccessTaminKonandeh" EntitySet="TblGroupAccessTaminKonandeh" />
+            <End Role="TblDetailAccessReport" EntitySet="TblDetailAccessReport" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TblDetailAccessTaminKonandeh_TblGroupAccessTaminKonandeh" Association="Self.FK_TblDetailAccessTaminKonandeh_TblGroupAccessTaminKonandeh">
+            <End Role="TblGroupAccessTaminKonandeh" EntitySet="TblGroupAccessTaminKonandeh" />
+            <End Role="TblDetailAccessTaminKonandeh" EntitySet="TblDetailAccessTaminKonandeh" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TblGroupAccessTaminKonandeh_TblGroupAccessTaminKonandeh" Association="Self.FK_TblGroupAccessTaminKonandeh_TblGroupAccessTaminKonandeh">
+            <End Role="TblGroupAccessTaminKonandeh" EntitySet="TblGroupAccessTaminKonandeh" />
+            <End Role="TblGroupAccessTaminKonandeh1" EntitySet="TblGroupAccessTaminKonandeh" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="SaleHistoryModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="Vw_wrpTaminKonandehLogin">
+          <Key>
+            <PropertyRef Name="TaminKonandehLoginSN" />
+            <PropertyRef Name="TaminKonandehSN" />
+            <PropertyRef Name="UserName" />
+            <PropertyRef Name="Password" />
+            <PropertyRef Name="LPasswordTag" />
+          </Key>
+          <Property Name="TaminKonandehLoginSN" Type="Decimal" Precision="18" Scale="0" Nullable="false" />
+          <Property Name="TaminKonandehSN" Type="Decimal" Precision="18" Scale="3" Nullable="false" />
+          <Property Name="TaminKonandehDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="UserName" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="Password" Type="String" MaxLength="10" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="LPasswordTag" Type="Boolean" Nullable="false" />
+          <Property Name="FlagAdmin" Type="Boolean" />
+          <Property Name="TaminKonandehNo" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="PasswordEn" Type="Binary" MaxLength="256" FixedLength="false" />
+          <Property Name="UserType" Type="Byte" />
+          <Property Name="VahedeTejariSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="SpecialUser" Type="Boolean" />
+        </EntityType>
+        <EntityContainer Name="SaleHistoryEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="Vw_wrpTaminKonandehLogin" EntityType="Self.Vw_wrpTaminKonandehLogin" />
+          <FunctionImport Name="GetTaminKonandeh" ReturnType="Collection(SaleHistoryModel.GetTaminKonandeh_Result)">
+            <Parameter Name="TaminKonandehSN" Mode="In" Type="Decimal" />
+            <Parameter Name="TaminKonandehLoginSN" Mode="In" Type="Decimal" />
+          </FunctionImport>
+          <FunctionImport Name="wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW" ReturnType="Collection(SaleHistoryModel.wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW_Result)">
+            <Parameter Name="TaminKonandeSN" Mode="In" Type="Decimal" />
+            <Parameter Name="VahedeTejariSN" Mode="In" Type="Decimal" />
+            <Parameter Name="TaminKonandehLoginSN" Mode="In" Type="Decimal" />
+          </FunctionImport>
+          <FunctionImport Name="wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW2" ReturnType="Collection(SaleHistoryModel.wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW2_Result)">
+            <Parameter Name="TaminKonandeSN" Mode="In" Type="String" />
+            <Parameter Name="VahedeTejariSN" Mode="In" Type="Decimal" />
+            <Parameter Name="TaminKonandehLoginSN" Mode="In" Type="Decimal" />
+          </FunctionImport>
+          <FunctionImport Name="wrpSPR_AmalkardeShoabTaminKonandehKhasKala2" ReturnType="Collection(SaleHistoryModel.wrpSPR_AmalkardeShoabTaminKonandehKhasKala2_Result)">
+            <Parameter Name="TaminKonandeSN" Mode="In" Type="String" />
+            <Parameter Name="KalaSN" Mode="In" Type="String" />
+            <Parameter Name="TaminKonandehLoginSN" Mode="In" Type="Decimal" />
+          </FunctionImport>
+          <EntitySet Name="wrpKalaTaminKonandehForoosh" EntityType="SaleHistoryModel.wrpKalaTaminKonandehForoosh" />
+          <FunctionImport Name="GetVahedeTejari" ReturnType="Collection(SaleHistoryModel.GetVahedeTejari_Result)">
+            <Parameter Name="TaminKonandehSN" Mode="In" Type="Decimal" />
+            <Parameter Name="VahedeTejariSN" Mode="In" Type="String" />
+          </FunctionImport>
+          <EntitySet Name="Vw_wrpShoabeGhasem" EntityType="SaleHistoryModel.Vw_wrpShoabeGhasem" />
+          <FunctionImport Name="wrpSPR_AmalkardeTaminKonandehKhas_NEW2" ReturnType="Collection(SaleHistoryModel.wrpSPR_AmalkardeTaminKonandehKhas_NEW2_Result)">
+            <Parameter Name="TaminKonandeSN" Mode="In" Type="String" />
+            <Parameter Name="VahedeTejariSN" Mode="In" Type="String" />
+            <Parameter Name="KalaSN" Mode="In" Type="String" />
+            <Parameter Name="TaminKonandehLoginSN" Mode="In" Type="Decimal" />
+          </FunctionImport>
+          <EntitySet Name="rpMah" EntityType="SaleHistoryModel.rpMah" />
+          <EntitySet Name="rpSal" EntityType="SaleHistoryModel.rpSal" />
+          <FunctionImport Name="GetAmareChardahMahaneh2" ReturnType="Collection(SaleHistoryModel.GetAmareChardahMahaneh2_Result)">
+            <Parameter Name="TaminKonandeSN" Mode="In" Type="String" />
+            <Parameter Name="Sal" Mode="In" Type="String" />
+            <Parameter Name="Mah" Mode="In" Type="String" />
+            <Parameter Name="VahedeTejariSn" Mode="In" Type="String" />
+            <Parameter Name="TaminKonandehLoginSN" Mode="In" Type="Decimal" />
+            <Parameter Name="Type" Mode="In" Type="Int32" />
+          </FunctionImport>
+          <EntitySet Name="Vw_AmareChardahMahaneh" EntityType="SaleHistoryModel.Vw_AmareChardahMahaneh" />
+          <EntitySet Name="paKala" EntityType="SaleHistoryModel.paKala" />
+          <EntitySet Name="AmalkardeKalaeeyMoshtariyan" EntityType="SaleHistoryModel.AmalkardeKalaeeyMoshtariyan" />
+          <EntitySet Name="Vw_wrpNoeAsnaf" EntityType="SaleHistoryModel.Vw_wrpNoeAsnaf" />
+          <EntitySet Name="Vw_wrpTaminKonandehLogin_Role" EntityType="SaleHistoryModel.Vw_wrpTaminKonandehLogin_Role" />
+          <FunctionImport Name="IsUserInRole" ReturnType="Collection(String)">
+            <Parameter Name="RoleId" Mode="In" Type="Int32" />
+            <Parameter Name="Username" Mode="In" Type="String" />
+          </FunctionImport>
+          <EntitySet Name="paVahedeTejari" EntityType="SaleHistoryModel.paVahedeTejari" />
+          <EntitySet Name="RavandeForoosh" EntityType="SaleHistoryModel.RavandeForoosh" />
+          <FunctionImport Name="wrpSPR_ForooshMojodi_Codegeneric" ReturnType="Collection(SaleHistoryModel.wrpSPR_ForooshMojodi_Codegeneric_Result)">
+            <Parameter Name="TaminKonandeSN" Mode="In" Type="String" />
+            <Parameter Name="VahedeTejariSN" Mode="In" Type="String" />
+            <Parameter Name="KalaLatinDs" Mode="In" Type="String" />
+            <Parameter Name="Type" Mode="In" Type="Int32" />
+            <Parameter Name="ShowType" Mode="In" Type="Int32" />
+          </FunctionImport>
+          <FunctionImport Name="GetTaminKonandeh_Daroo" ReturnType="Collection(SaleHistoryModel.GetTaminKonandeh_Daroo_Result)" >
+            <Parameter Name="TaminKonandehSN" Mode="In" Type="Decimal" />
+            <Parameter Name="TaminKonandehLoginSN" Mode="In" Type="Decimal" />
+          </FunctionImport>
+          <EntitySet Name="Vw_TimeRecord" EntityType="SaleHistoryModel.Vw_TimeRecord" />
+          <FunctionImport Name="GetForooshShoabMahanehDaroee" ReturnType="Collection(SaleHistoryModel.GetForooshShoabMahanehDaroee_Result)">
+            <Parameter Name="Vahedetejarisn" Mode="In" Type="Decimal" />
+            <Parameter Name="Sal" Mode="In" Type="Int32" />
+            <Parameter Name="Mah" Mode="In" Type="Int32" />
+          </FunctionImport>
+          <EntitySet Name="tblMojoodiParsDaroo" EntityType="SaleHistoryModel.tblMojoodiParsDaroo" />
+          <EntitySet Name="TblDetailAccessReport" EntityType="SaleHistoryModel.TblDetailAccessReport" />
+          <EntitySet Name="TblDetailAccessTaminKonandeh" EntityType="SaleHistoryModel.TblDetailAccessTaminKonandeh" />
+          <EntitySet Name="TblGroupAccessTaminKonandeh" EntityType="SaleHistoryModel.TblGroupAccessTaminKonandeh" />
+          <AssociationSet Name="FK_TblDetailAccessReport_TblGroupAccessTaminKonandeh" Association="SaleHistoryModel.FK_TblDetailAccessReport_TblGroupAccessTaminKonandeh">
+            <End Role="TblGroupAccessTaminKonandeh" EntitySet="TblGroupAccessTaminKonandeh" />
+            <End Role="TblDetailAccessReport" EntitySet="TblDetailAccessReport" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TblDetailAccessTaminKonandeh_TblGroupAccessTaminKonandeh" Association="SaleHistoryModel.FK_TblDetailAccessTaminKonandeh_TblGroupAccessTaminKonandeh">
+            <End Role="TblGroupAccessTaminKonandeh" EntitySet="TblGroupAccessTaminKonandeh" />
+            <End Role="TblDetailAccessTaminKonandeh" EntitySet="TblDetailAccessTaminKonandeh" />
+          </AssociationSet>
+          <AssociationSet Name="FK_TblGroupAccessTaminKonandeh_TblGroupAccessTaminKonandeh" Association="SaleHistoryModel.FK_TblGroupAccessTaminKonandeh_TblGroupAccessTaminKonandeh">
+            <End Role="TblGroupAccessTaminKonandeh" EntitySet="TblGroupAccessTaminKonandeh" />
+            <End Role="TblGroupAccessTaminKonandeh1" EntitySet="TblGroupAccessTaminKonandeh" />
+          </AssociationSet>
+          <EntitySet Name="KalaMojoodiEnghezaDate" EntityType="SaleHistoryModel.KalaMojoodiEnghezaDate" />
+          <EntitySet Name="wrpTaminKonandehLogin" EntityType="SaleHistoryModel.wrpTaminKonandehLogin" />
+          <EntitySet Name="abBarnamehamlTamin" EntityType="SaleHistoryModel.abBarnamehamlTamin" />
+          <EntitySet Name="AmareChardahMahaneh" EntityType="SaleHistoryModel.AmareChardahMahaneh" />
+          <FunctionImport Name="GetTaminKonandeganWithNoLoginUser" ReturnType="Collection(SaleHistoryModel.GetTaminKonandeganWithNoLoginUser_Result)" />
+          <EntitySet Name="rpForooshPakhshKala" EntityType="SaleHistoryModel.rpForooshPakhshKala" />
+          <EntitySet Name="rpForooshForTaminKonandeh_WS" EntityType="SaleHistoryModel.rpForooshForTaminKonandeh_WS" />
+          <EntitySet Name="rpMojoodiForTaminKonandeh_WS" EntityType="SaleHistoryModel.rpMojoodiForTaminKonandeh_WS" />
+          <EntitySet Name="rpTaghirNerkh_Web" EntityType="SaleHistoryModel.rpTaghirNerkh_Web" />
+          <FunctionImport Name="f_rpSpG_GetForooshMojoodi_ForWS" ReturnType="Collection(SaleHistoryModel.f_rpSpG_GetForooshMojoodi_ForWS_Result)">
+            <Parameter Name="TaminkonandehSn" Mode="In" Type="Decimal" />
+            <Parameter Name="Aztarikh" Mode="In" Type="String" />
+            <Parameter Name="Tatarikh" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="FillLogEvents">
+            <Parameter Name="UserName" Mode="In" Type="String" />
+            <Parameter Name="EventDescription" Mode="In" Type="String" />
+          </FunctionImport>
+          <EntitySet Name="RavandeForooshByDarkhast" EntityType="SaleHistoryModel.RavandeForooshByDarkhast" />
+          <FunctionImport Name="f_rpSPG_RavandeForoosh" ReturnType="Collection(SaleHistoryModel.f_rpSPG_RavandeForoosh)">
+            <Parameter Name="KalaSN" Mode="In" Type="String" />
+            <Parameter Name="VahedeTejariSN" Mode="In" Type="String" />
+            <Parameter Name="TaminKonandehSN" Mode="In" Type="String" />
+            <Parameter Name="Fromdate" Mode="In" Type="String" />
+            <Parameter Name="ToDate" Mode="In" Type="String" />
+            <Parameter Name="TypeShobe" Mode="In" Type="Boolean" />
+            <Parameter Name="TypeRooz" Mode="In" Type="Boolean" />
+          </FunctionImport>
+          <FunctionImport Name="f_rpSPG_RavandeForooshByDateDarkhast" ReturnType="Collection(SaleHistoryModel.f_rpSPG_RavandeForoosh)">
+            <Parameter Name="KalaSN" Mode="In" Type="String" />
+            <Parameter Name="VahedeTejariSN" Mode="In" Type="String" />
+            <Parameter Name="TaminKonandehSN" Mode="In" Type="String" />
+            <Parameter Name="Fromdate" Mode="In" Type="String" />
+            <Parameter Name="ToDate" Mode="In" Type="String" />
+            <Parameter Name="TypeShobe" Mode="In" Type="Boolean" />
+            <Parameter Name="TypeRooz" Mode="In" Type="Boolean" />
+          </FunctionImport>
+          </EntityContainer>
+        <ComplexType Name="GetTaminKonandeh_Result">
+          <Property Type="Decimal" Name="TaminKonandehSN" Nullable="true" Precision="18" Scale="3" />
+          <Property Type="String" Name="TaminKonandehDs" Nullable="true" MaxLength="500" />
+        </ComplexType>
+        <ComplexType Name="wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW_Result">
+          <Property Type="String" Name="VahedeTejariDs" Nullable="true" MaxLength="500" />
+          <Property Type="Decimal" Name="Forush" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="TedadeForush" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Int32" Name="Takhfif" Nullable="false" />
+          <Property Type="Decimal" Name="Mojudi" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="MojudiRiali" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="MablagheMah" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="TedadeMah" Nullable="false" Precision="38" Scale="3" />
+        </ComplexType>
+        <ComplexType Name="wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW2_Result">
+          <Property Type="String" Name="VahedeTejariDs" Nullable="true" MaxLength="500" />
+          <Property Type="Decimal" Name="Forush" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="TedadeForush" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Int32" Name="Takhfif" Nullable="false" />
+          <Property Type="Decimal" Name="Mojudi" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="MojudiRiali" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="MablagheMah" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="TedadeMah" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Int32" Name="TedadeForushKarton" Nullable="true" />
+          <Property Type="Int32" Name="MojudiKarton" Nullable="true" />
+          <Property Type="Int32" Name="TedadeKartonMah" Nullable="true" />
+        </ComplexType>
+        <ComplexType Name="wrpSPR_AmalkardeShoabTaminKonandehKhasKala2_Result">
+          <Property Type="String" Name="KalaDs" Nullable="true" MaxLength="500" />
+          <Property Type="String" Name="KalaNo" Nullable="true" MaxLength="15" />
+          <Property Type="Decimal" Name="Forush" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="TedadeForush" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Int32" Name="Takhfif" Nullable="false" />
+          <Property Type="Decimal" Name="Mojudi" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="MojudiRiali" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="MablagheMah" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="TedadeMah" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="TedadKartonForoosh" Nullable="false" Precision="38" Scale="14" />
+          <Property Type="Decimal" Name="MojudiKarton" Nullable="false" Precision="38" Scale="14" />
+          <Property Type="Decimal" Name="TedadKartonMah" Nullable="false" Precision="38" Scale="14" />
+        </ComplexType>
+        <EntityType Name="wrpKalaTaminKonandehForoosh">
+          <Key>
+            <PropertyRef Name="KalaSN" />
+          </Key>
+          <Property Name="KalaSN" Type="Decimal" Nullable="false" Precision="18" Scale="3" />
+          <Property Name="KalaNo" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="KalaDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="DrugsOfficialCode" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="GenericCode" Type="Int32" />
+          <Property Name="KalaLatinDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="ForooshCode" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="TaminKonandeNo" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="TaminKonandeDS" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="TaminKonandeSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="VahedeTejariStatus" Type="Int32" />
+          <Property Name="NoeMahsoolSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="NoeMahsoolDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="LastNerkhKharid" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="LastNerkhForoosh" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="LastVahedeSanjeshDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="LastNerkhMasraf" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="LastNerkhStandard" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="LastTedadAjza" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="ZaribeTabdileVazni" Type="Decimal" Precision="18" Scale="9" />
+          <Property Name="KalaStatus" Type="Int32" />
+        </EntityType>
+        <ComplexType Name="GetVahedeTejari_Result">
+          <Property Type="Decimal" Name="VahedeTejariSN" Nullable="false" Precision="18" Scale="3" />
+          <Property Type="String" Name="VahedeTejariDs" Nullable="false" MaxLength="500" />
+        </ComplexType>
+        <EntityType Name="Vw_wrpShoabeGhasem">
+          <Key>
+            <PropertyRef Name="VahedeTejariSN" />
+            <PropertyRef Name="VahedeTejariDs" />
+          </Key>
+          <Property Name="VahedeTejariSN" Type="Decimal" Nullable="false" Precision="18" Scale="3" />
+          <Property Name="VahedeTejariDs" Type="String" Nullable="false" MaxLength="500" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <ComplexType Name="wrpSPR_AmalkardeTaminKonandehKhas_NEW2_Result">
+          <Property Type="String" Name="VahedeTejariDs" Nullable="true" MaxLength="500" />
+          <Property Type="String" Name="KalaDs" Nullable="true" MaxLength="500" />
+          <Property Type="String" Name="KalaNo" Nullable="true" MaxLength="15" />
+          <Property Type="Decimal" Name="MablagheSal" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="TedadeSal" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="MablagheMah" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="TedadeMah" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="Mojodi" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="MojudiRiali" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="TedadKartonSal" Nullable="false" Precision="38" Scale="14" />
+          <Property Type="Decimal" Name="TedadKartonMah" Nullable="false" Precision="38" Scale="14" />
+          <Property Type="Decimal" Name="MojodiKarton" Nullable="false" Precision="38" Scale="14" />
+        </ComplexType>
+        <EntityType Name="rpMah">
+          <Key>
+            <PropertyRef Name="MahCode" />
+            <PropertyRef Name="MahDs" />
+          </Key>
+          <Property Name="MahCode" Type="Int32" Nullable="false" />
+          <Property Name="MahDs" Type="String" Nullable="false" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="TimeStamp" Type="Binary" MaxLength="8" FixedLength="true" />
+        </EntityType>
+        <EntityType Name="rpSal">
+          <Key>
+            <PropertyRef Name="SalCode" />
+            <PropertyRef Name="SalDs" />
+          </Key>
+          <Property Name="SalCode" Type="Int32" Nullable="false" />
+          <Property Name="SalDs" Type="String" Nullable="false" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="TimeStamp" Type="Binary" MaxLength="8" FixedLength="true" />
+        </EntityType>
+        <ComplexType Name="GetAmareChardahMahaneh2_Result">
+          <Property Type="String" Name="VahedeTejariDs" Nullable="true" MaxLength="500" />
+          <Property Type="String" Name="KalaDs" Nullable="true" MaxLength="500" />
+          <Property Type="String" Name="KalaNo" Nullable="true" MaxLength="15" />
+          <Property Type="Decimal" Name="ForushNakhaleseSal" Nullable="true" Precision="18" Scale="3" />
+          <Property Type="Decimal" Name="TedadeNakhaleseSal" Nullable="true" Precision="18" Scale="3" />
+          <Property Type="Decimal" Name="TedadekhaleseSal" Nullable="true" Precision="18" Scale="3" />
+          <Property Type="Decimal" Name="ForushKhaleseSal" Nullable="true" Precision="18" Scale="3" />
+          <Property Type="Decimal" Name="ForushNakhaleseMah" Nullable="true" Precision="18" Scale="3" />
+          <Property Type="Decimal" Name="TedadeNakhaleseMah" Nullable="true" Precision="18" Scale="3" />
+          <Property Type="Decimal" Name="TedadekhaleseMah" Nullable="true" Precision="18" Scale="3" />
+          <Property Type="Decimal" Name="ForushKhaleseMah" Nullable="true" Precision="18" Scale="3" />
+          <Property Type="Decimal" Name="Mojudi" Nullable="true" Precision="18" Scale="3" />
+          <Property Type="Decimal" Name="MojudiRiali" Nullable="true" Precision="18" Scale="3" />
+          <Property Type="Decimal" Name="TedadBudget" Nullable="true" Precision="18" Scale="3" />
+          <Property Type="Decimal" Name="RialBudget" Nullable="true" Precision="18" Scale="3" />
+          <Property Type="String" Name="MahDs" Nullable="false" MaxLength="1" />
+        </ComplexType>
+        <EntityType Name="Vw_AmareChardahMahaneh">
+          <Key>
+            <PropertyRef Name="MahDs" />
+          </Key>
+          <Property Name="TaminKonandeDS" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="VahedeTejariDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="VahedeTejarisn" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="KalaNo" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="KalaDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="VahedeSanjeshDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="TedadAjza" Type="Int32" />
+          <Property Name="ForushNakhaleseSal" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeNakhaleseSal" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="ForushKhaleseSal" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeKhaleseSal" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="ForushNakhaleseMah" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeNakhaleseMah" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="ForushKhaleseMah" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeKhaleseMah" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="ForushNakhaleseRuz" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeNakhaleseRuz" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="ForushKhaleseRuz" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeKhaleseRuz" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="Mojudi" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="MojudiRiyali" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="MojudiRiyaliBeNerkheKharid" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="MahDs" Type="String" Nullable="false" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="Mah" Type="Int32" />
+          <Property Name="Sal" Type="Int32" />
+          <Property Name="NoeMahsoolDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="TaminKonandeSN" Type="Decimal" Precision="18" Scale="3" />
+        </EntityType>
+        <EntityType Name="paKala">
+          <Key>
+            <PropertyRef Name="KalaSN" />
+            <PropertyRef Name="KalaDs" />
+            <PropertyRef Name="KalaNo" />
+            <PropertyRef Name="KalaStatus" />
+            <PropertyRef Name="AmaliatStatus" />
+            <PropertyRef Name="DateEjad" />
+            <PropertyRef Name="AmvalStatus" />
+            <PropertyRef Name="TimeStamp" />
+          </Key>
+          <Property Name="KalaSN" Type="Decimal" Nullable="false" Precision="18" Scale="3" />
+          <Property Name="KalaDs" Type="String" Nullable="false" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="KalaNo" Type="String" Nullable="false" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="DasteKalaNo" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="KalaLatinDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="KalaStatus" Type="Byte" Nullable="false" />
+          <Property Name="GorooheKalaSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="NoeKalaSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="NoeMahsoolSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="NoeBasteBandiSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="NameTejarilSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="PayeSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="AmaliatStatus" Type="Byte" Nullable="false" />
+          <Property Name="Azmayesh" Type="Int32" />
+          <Property Name="Gheymat" Type="Int32" />
+          <Property Name="DateEjad" Type="String" Nullable="false" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="Vazn" Type="Decimal" Precision="18" Scale="6" />
+          <Property Name="Hajm" Type="Decimal" Precision="18" Scale="6" />
+          <Property Name="Tool" Type="Decimal" Precision="18" Scale="6" />
+          <Property Name="Arz" Type="Decimal" Precision="18" Scale="6" />
+          <Property Name="Ertefa" Type="Decimal" Precision="18" Scale="6" />
+          <Property Name="BarCode" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="ForooshCode" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="GhabelTakhfif" Type="Byte" />
+          <Property Name="GhabelSaderat" Type="Byte" />
+          <Property Name="AmvalStatus" Type="Byte" Nullable="false" />
+          <Property Name="TafsiliSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TafsiliSN1" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="VahedeTejariSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="UnqStr" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="UserID_Name" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="Host_Name" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="RecChksum" Type="Int32" />
+          <Property Name="TimeStamp" Type="Binary" Nullable="false" MaxLength="8" FixedLength="true" annotation:StoreGeneratedPattern="Computed" />
+          <Property Name="MahiatKalaSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="VazneNaKhales" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="NoeForooshSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="Negahdari" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="ModateEngheza" Type="Int32" />
+          <Property Name="Sazandeh" Type="Decimal" Precision="18" Scale="3" />
+        </EntityType>
+        <EntityType Name="AmalkardeKalaeeyMoshtariyan">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Tarikh" Type="Int32" />
+          <Property Name="MoshtariSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="Moshtarino" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="MoshtariDs" Type="String" MaxLength="90" FixedLength="false" Unicode="false" />
+          <Property Name="Tel" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Address" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="ShopName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="NoeAsnafDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="AsnafDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="TaminKonandeSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="Taminkonandeno" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="TaminkonandeDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="VahedeTejariDs" Type="String" MaxLength="25" FixedLength="false" Unicode="false" />
+          <Property Name="Kalano" Type="String" Nullable="false" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="Kalads" Type="String" Nullable="false" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="GenericCode" Type="Int32" />
+          <Property Name="KalaLatinDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="NoeMahsoolDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="LastTedadAjza" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="VahedeSanjeshDs" Type="String" Nullable="false" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="ForusheKhales" Type="Decimal" Precision="38" Scale="3" />
+          <Property Name="TedadeForusheKhales" Type="Decimal" Precision="38" Scale="3" />
+          <Property Name="TedadeForusheKhales_Kilo" Type="Decimal" Precision="18" Scale="1" />
+          <Property Name="ForusheNakhales" Type="Decimal" Nullable="false" Precision="38" Scale="6" />
+          <Property Name="TedadeForusheNakhales" Type="Decimal" Nullable="false" Precision="38" Scale="3" />
+          <Property Name="Takhfif" Type="Decimal" Nullable="false" Precision="38" Scale="3" />
+          <Property Name="MarjueieForush" Type="Decimal" Nullable="false" Precision="38" Scale="6" />
+          <Property Name="TedadeMarjueieForush" Type="Decimal" Nullable="false" Precision="38" Scale="3" />
+          <Property Name="BargashtiyeTakhfifForush" Type="Decimal" Nullable="false" Precision="38" Scale="3" />
+          <Property Name="MarjueieToziei" Type="Decimal" Nullable="false" Precision="38" Scale="6" />
+          <Property Name="TedadeMarjueieToziei" Type="Decimal" Nullable="false" Precision="38" Scale="3" />
+          <Property Name="BargashtiyeTakhfifToziei" Type="Decimal" Nullable="false" Precision="38" Scale="3" />
+          <Property Name="MarjueieSlahi" Type="Decimal" Nullable="false" Precision="38" Scale="6" />
+          <Property Name="TedadeMarjueieSlahi" Type="Decimal" Nullable="false" Precision="38" Scale="3" />
+          <Property Name="BargashtiyeMarjueieSlahi" Type="Decimal" Nullable="false" Precision="38" Scale="3" />
+          <Property Name="Ostan" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="city" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="Mantagheh" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="NoeAsnafSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="Sal" Type="Int32" />
+          <Property Name="Mah" Type="Int32" />
+          <Property Name="VahedeTejariSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="GLN" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="Vw_wrpNoeAsnaf">
+          <Key>
+            <PropertyRef Name="NoeAsnafSN" />
+            <PropertyRef Name="NoeAsnafDs" />
+          </Key>
+          <Property Name="NoeAsnafSN" Type="Decimal" Nullable="false" Precision="18" Scale="3" />
+          <Property Name="NoeAsnafDs" Type="String" Nullable="false" MaxLength="500" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="Vw_wrpTaminKonandehLogin_Role">
+          <Key>
+            <PropertyRef Name="RoleID" />
+          </Key>
+          <Property Name="RoleID" Type="String" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="TaminKonandehLoginSN" Type="Decimal" Precision="18" Scale="0" />
+          <Property Name="TaminKonandehSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="UserName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="Password" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="LPasswordTag" Type="Boolean" />
+          <Property Name="FlagAdmin" Type="Boolean" />
+          <Property Name="PasswordEn" Type="Binary" MaxLength="256" FixedLength="false" />
+          <Property Name="UserType" Type="Byte" />
+          <Property Name="OperatorName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Tel" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="LastEdit" Type="String" MaxLength="8" FixedLength="true" Unicode="true" />
+          <Property Name="SpecialUser" Type="Boolean" />
+          <Property Name="ShowVazn" Type="Boolean" />
+          <Property Name="ApiHash" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="TaminKonandeNo" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="TaminKonandeDS" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="paVahedeTejari">
+          <Key>
+            <PropertyRef Name="VahedeTejariSN" />
+          </Key>
+          <Property Name="VahedeTejariSN" Type="Decimal" Nullable="false" Precision="18" Scale="3" />
+          <Property Name="VahedeTejariDs" Type="String" Nullable="false" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="VahedeTejariNo" Type="String" Nullable="false" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="VahedeTejariStatus" Type="Byte" Nullable="false" />
+          <Property Name="PedarVahedeTejariSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="OzveGorooh" Type="Byte" Nullable="false" />
+          <Property Name="Saham" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="Identifier" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="NoeVahedeTejariSN" Type="Decimal" Nullable="false" Precision="18" Scale="3" />
+          <Property Name="NahieSN" Type="Decimal" Nullable="false" Precision="18" Scale="3" />
+          <Property Name="ModirName" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="TasisDate" Type="String" MaxLength="8" FixedLength="true" Unicode="false" />
+          <Property Name="SabtNo" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="CountrySN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="RabetName" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="Address" Type="String" MaxLength="4000" FixedLength="false" Unicode="false" />
+          <Property Name="POBOX" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Url" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="Email" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="Tel" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="Fax" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="Tozih" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="PayeSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="UnqStr" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="UserID_Name" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="Host_Name" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="RecChksum" Type="Int32" />
+          <Property Name="TimeStamp" Type="Binary" MaxLength="8" FixedLength="true" annotation:StoreGeneratedPattern="Computed" />
+          <Property Name="CompanyID" Type="Int32" />
+        </EntityType>
+        <EntityType Name="RavandeForoosh">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="SodoorDate" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="TaminKonandeDS" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="VahedeTejariSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="VahedeTejariDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="KalaSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="KalaNo" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="KalaDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="ForushKhaleseRuz" Type="Int64" />
+          <Property Name="TedadeKhaleseRuz" Type="Double" />
+          <Property Name="MojudiEmrooz" Type="Double" />
+          <Property Name="ForoshVazni" Type="Double" />
+          <Property Name="MojodiVazni" Type="Double" />
+          <Property Name="MeghdareVaredeh" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="Meghdaresadereh" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="MojoodiRooz" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TaminKonandeSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="MojudiEmrooz_Shoab" Type="Double" />
+          <Property Name="MojudiEmrooz_Kol" Type="Double" />
+          <Property Name="MojodiVazni_Kol" Type="Double" />
+          <Property Name="MojodiVazni_Shoab" Type="Double" />
+          <Property Name="KartoneKhaleseRuz" Type="Double" />
+          <Property Name="MojudiEmroozKarton" Type="Double" />
+          <Property Name="MojudiEmrooz_KolKarton" Type="Double" />
+          <Property Name="JayezeFactorTedad" Type="Int32" />
+          <Property Name="JayezeFactorRial" Type="Int64" />
+          <Property Name="JayezeFactorKarton" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="MojoodiRooz_Kol" Type="Int64" />
+          <Property Name="MojoodiRoozKarton_Kol" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="MojoodiRoozRial_Kol" Type="Int64" />
+        </EntityType>
+        <ComplexType Name="wrpSPR_ForooshMojodi_Codegeneric_Result">
+          <Property Type="String" Name="TaminKonandeDS" Nullable="true" MaxLength="500" />
+          <Property Type="String" Name="VahedeTejariDs" Nullable="true" MaxLength="500" />
+          <Property Type="Int32" Name="GenericCode" Nullable="true" />
+          <Property Type="String" Name="KalaLatinDs" Nullable="true" MaxLength="500" />
+          <Property Type="String" Name="KalaDs" Nullable="true" MaxLength="500" />
+          <Property Type="String" Name="KalaNo" Nullable="true" MaxLength="15" />
+          <Property Type="Decimal" Name="TedadeSal" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="Mojodi" Nullable="false" Precision="38" Scale="3" />
+        </ComplexType>
+        <ComplexType Name="GetTaminKonandeh_Daroo_Result">
+          <Property Type="Decimal" Name="TaminKonandehSN" Nullable="true" Precision="18" Scale="3" />
+          <Property Type="String" Name="TaminKonandehDs" Nullable="true" MaxLength="500" />
+        </ComplexType>
+        <EntityType Name="Vw_TimeRecord">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ServerKeyID" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="ServerName" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="DataBaseSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="DataBaseName" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="VahedeTejariSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="VahedeTejariNo" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="VahedeTejariDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="LastDate" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="LastTime" Type="String" MaxLength="8" FixedLength="false" Unicode="false" />
+          <Property Name="ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="IsShow" Type="Boolean" />
+        </EntityType>
+        <ComplexType Name="GetForooshShoabMahanehDaroee_Result">
+          <Property Type="String" Name="VahedeTejariDs" Nullable="true" MaxLength="500" />
+          <Property Type="Decimal" Name="ForushKhaleseMah" Nullable="true" Precision="38" Scale="3" />
+        </ComplexType>
+        <EntityType Name="tblMojoodiParsDaroo">
+          <Key>
+            <PropertyRef Name="KalaSN" />
+          </Key>
+          <Property Name="KalaSN" Type="Decimal" Nullable="false" Precision="18" Scale="3" />
+          <Property Name="TaminKonandehSn" Type="Decimal" Precision="6" Scale="3" />
+          <Property Name="kalano" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="KalaDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="KalaLatinDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="MahiatKalaDS" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="VahedeSanjeshDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="Mojoodi" Type="Decimal" Precision="38" Scale="3" />
+          <Property Name="TimeMojoodi" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="TblDetailAccessReport">
+          <Key>
+            <PropertyRef Name="DetailAccessReportSN" />
+          </Key>
+          <Property Name="DetailAccessReportSN" Type="Decimal" Nullable="false" Precision="18" Scale="0" />
+          <Property Name="GroupAccessTaminKonandehSN" Type="Decimal" Nullable="false" Precision="18" Scale="0" />
+          <Property Name="ReportName" Type="String" Nullable="false" MaxLength="5000" FixedLength="false" Unicode="false" />
+          <NavigationProperty Name="TblGroupAccessTaminKonandeh" Relationship="SaleHistoryModel.FK_TblDetailAccessReport_TblGroupAccessTaminKonandeh" FromRole="TblDetailAccessReport" ToRole="TblGroupAccessTaminKonandeh" />
+        </EntityType>
+        <EntityType Name="TblDetailAccessTaminKonandeh">
+          <Key>
+            <PropertyRef Name="DetailAccessTaminKonandehSN" />
+          </Key>
+          <Property Name="DetailAccessTaminKonandehSN" Type="Decimal" Nullable="false" Precision="18" Scale="0" />
+          <Property Name="GroupAccessTaminKonandehSN" Type="Decimal" Nullable="false" Precision="18" Scale="0" />
+          <Property Name="TaminKonandehSN" Type="Decimal" Nullable="false" Precision="18" Scale="3" />
+          <NavigationProperty Name="TblGroupAccessTaminKonandeh" Relationship="SaleHistoryModel.FK_TblDetailAccessTaminKonandeh_TblGroupAccessTaminKonandeh" FromRole="TblDetailAccessTaminKonandeh" ToRole="TblGroupAccessTaminKonandeh" />
+        </EntityType>
+        <EntityType Name="TblGroupAccessTaminKonandeh">
+          <Key>
+            <PropertyRef Name="GroupAccessTaminKonandehSN" />
+          </Key>
+          <Property Name="GroupAccessTaminKonandehSN" Type="Decimal" Nullable="false" Precision="18" Scale="0" />
+          <Property Name="GroupAccessTaminKonandehNO" Type="String" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="GroupAccessTaminKonandehDS" Type="String" Nullable="false" MaxLength="500" FixedLength="false" Unicode="false" />
+          <NavigationProperty Name="TblDetailAccessReport" Relationship="SaleHistoryModel.FK_TblDetailAccessReport_TblGroupAccessTaminKonandeh" FromRole="TblGroupAccessTaminKonandeh" ToRole="TblDetailAccessReport" />
+          <NavigationProperty Name="TblDetailAccessTaminKonandeh" Relationship="SaleHistoryModel.FK_TblDetailAccessTaminKonandeh_TblGroupAccessTaminKonandeh" FromRole="TblGroupAccessTaminKonandeh" ToRole="TblDetailAccessTaminKonandeh" />
+          <NavigationProperty Name="TblGroupAccessTaminKonandeh1" Relationship="SaleHistoryModel.FK_TblGroupAccessTaminKonandeh_TblGroupAccessTaminKonandeh" FromRole="TblGroupAccessTaminKonandeh" ToRole="TblGroupAccessTaminKonandeh1" />
+          <NavigationProperty Name="TblGroupAccessTaminKonandeh2" Relationship="SaleHistoryModel.FK_TblGroupAccessTaminKonandeh_TblGroupAccessTaminKonandeh" FromRole="TblGroupAccessTaminKonandeh1" ToRole="TblGroupAccessTaminKonandeh" />
+        </EntityType>
+        <Association Name="FK_TblDetailAccessReport_TblGroupAccessTaminKonandeh">
+          <End Type="SaleHistoryModel.TblGroupAccessTaminKonandeh" Role="TblGroupAccessTaminKonandeh" Multiplicity="1" />
+          <End Type="SaleHistoryModel.TblDetailAccessReport" Role="TblDetailAccessReport" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TblGroupAccessTaminKonandeh">
+              <PropertyRef Name="GroupAccessTaminKonandehSN" />
+            </Principal>
+            <Dependent Role="TblDetailAccessReport">
+              <PropertyRef Name="GroupAccessTaminKonandehSN" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TblDetailAccessTaminKonandeh_TblGroupAccessTaminKonandeh">
+          <End Type="SaleHistoryModel.TblGroupAccessTaminKonandeh" Role="TblGroupAccessTaminKonandeh" Multiplicity="1" />
+          <End Type="SaleHistoryModel.TblDetailAccessTaminKonandeh" Role="TblDetailAccessTaminKonandeh" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TblGroupAccessTaminKonandeh">
+              <PropertyRef Name="GroupAccessTaminKonandehSN" />
+            </Principal>
+            <Dependent Role="TblDetailAccessTaminKonandeh">
+              <PropertyRef Name="GroupAccessTaminKonandehSN" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_TblGroupAccessTaminKonandeh_TblGroupAccessTaminKonandeh">
+          <End Type="SaleHistoryModel.TblGroupAccessTaminKonandeh" Role="TblGroupAccessTaminKonandeh" Multiplicity="1" />
+          <End Type="SaleHistoryModel.TblGroupAccessTaminKonandeh" Role="TblGroupAccessTaminKonandeh1" Multiplicity="0..1" />
+          <ReferentialConstraint>
+            <Principal Role="TblGroupAccessTaminKonandeh">
+              <PropertyRef Name="GroupAccessTaminKonandehSN" />
+            </Principal>
+            <Dependent Role="TblGroupAccessTaminKonandeh1">
+              <PropertyRef Name="GroupAccessTaminKonandehSN" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityType Name="KalaMojoodiEnghezaDate">
+          <Key>
+            <PropertyRef Name="KalaMojoodiEnghezaDateSN" />
+          </Key>
+          <Property Name="KalaMojoodiEnghezaDateSN" Type="Int32" Nullable="false" />
+          <Property Name="VahedeTejariSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="VahedeTejariDs" Type="String" Nullable="false" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="KalaSn" Type="Decimal" Nullable="false" Precision="18" Scale="3" />
+          <Property Name="KalaNO" Type="String" Nullable="false" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="KalaDS" Type="String" Nullable="false" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="KalaPhizikiSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="ShomarehRahgiri" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="EnghezaDate" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="GorooheKalaSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="GorooheKalaDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="NoeMahsoolSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="NoeMahsoolDS" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="TaminKonandehSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TaminKonandehDS" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="NoeVahedeTejariSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="NoeVahedeTejariDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="RoozTaEngheza" Type="Int64" />
+          <Property Name="Mojoodi" Type="Decimal" Precision="38" Scale="3" />
+          <Property Name="TarikhVaredeh" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="OCR" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="TedadAjza" Type="Int32" />
+          <Property Name="NerkhForoosh" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="NerkhKharid" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="MojoodiNerkhForoosh" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="MojoodiNerkhKharid" Type="Decimal" Precision="18" Scale="3" />
+        </EntityType>
+        <EntityType Name="wrpTaminKonandehLogin">
+          <Key>
+            <PropertyRef Name="TaminKonandehLoginSN" />
+          </Key>
+          <Property Name="TaminKonandehLoginSN" Type="Decimal" Nullable="false" Precision="18" Scale="0" />
+          <Property Name="TaminKonandehSN" Type="Decimal" Nullable="false" Precision="18" Scale="3" />
+          <Property Name="UserName" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="Password" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="LPasswordTag" Type="Boolean" Nullable="false" />
+          <Property Name="FlagAdmin" Type="Boolean" />
+          <Property Name="PasswordEn" Type="Binary" MaxLength="256" FixedLength="false" />
+          <Property Name="UserType" Type="Byte" />
+          <Property Name="OperatorName" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Tel" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="LastEdit" Type="String" MaxLength="8" FixedLength="true" Unicode="true" />
+          <Property Name="SpecialUser" Type="Boolean" />
+          <Property Name="ShowVazn" Type="Boolean" />
+          <Property Name="ApiHash" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="abBarnamehamlTamin">
+          <Key>
+            <PropertyRef Name="BarnameHamlSN" />
+          </Key>
+          <Property Name="BarnameHamlSN" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="VahedeTejariSN" Type="Decimal" Nullable="false" Precision="18" Scale="3" />
+          <Property Name="OrderNO" Type="String" Nullable="false" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="KalaNO" Type="String" Nullable="false" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="MeghdareKarton" Type="Int32" Nullable="false" />
+          <Property Name="MeghdareAdad" Type="Int32" Nullable="false" />
+          <Property Name="ErsalDate" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="SabtDate" Type="DateTime" Nullable="false" Precision="3" />
+          <Property Name="IsSend" Type="Int32" />
+          <Property Name="IsReceive" Type="Int32" />
+        </EntityType>
+        <EntityType Name="AmareChardahMahaneh">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="TaminKonandeSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TaminKonandeDS" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="VahedeTejariSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="VahedeTejariDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="KalaSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="KalaNo" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="KalaDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="ForushNakhaleseSal" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeNakhaleseSal" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="ForushKhaleseSal" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeKhaleseSal" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="ForushNakhaleseMah" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeNakhaleseMah" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="ForushKhaleseMah" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeKhaleseMah" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="ForushNakhaleseRuz" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeNakhaleseRuz" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="ForushKhaleseRuz" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TedadeKhaleseRuz" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="MojudiFiziki" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="MojudiRiyali" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="Mojudi" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="MojudiRiyaliBeNerkheKharid" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="Mah" Type="Int32" />
+          <Property Name="Sal" Type="Int32" />
+          <Property Name="MojudiRiyaliNerkheForoosh" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TedadBudget" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="RialBudget" Type="Decimal" Precision="18" Scale="3" />
+        </EntityType>
+        <ComplexType Name="GetTaminKonandeganWithNoLoginUser_Result">
+          <Property Type="Decimal" Name="TaminKonandehSN" Nullable="true" Precision="18" Scale="3" />
+          <Property Type="String" Name="TaminKonandehDs" Nullable="true" MaxLength="500" />
+        </ComplexType>
+        <EntityType Name="rpForooshPakhshKala">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="VahedetejariSN" Type="Decimal" Nullable="false" Precision="18" Scale="3" />
+          <Property Name="VahedetejariDs" Type="String" Nullable="false" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="factorDate" Type="String" Nullable="false" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="PakhshDate" Type="String" MaxLength="10" FixedLength="false" Unicode="true" />
+          <Property Name="KalaSN" Type="Decimal" Nullable="false" Precision="18" Scale="3" />
+          <Property Name="KalaDs" Type="String" Nullable="false" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="KalaNo" Type="String" Nullable="false" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="TaminKonandeDS" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="TaminKonandeSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TedadForoosh" Type="Decimal" Nullable="false" Precision="38" Scale="3" />
+          <Property Name="kartonForoosh" Type="Decimal" Nullable="false" Precision="38" Scale="12" />
+          <Property Name="RialForoosh" Type="Decimal" Nullable="false" Precision="38" Scale="3" />
+          <Property Name="UpDateTime" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <EntityType Name="rpForooshForTaminKonandeh_WS">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="UniqueID" Type="Decimal" Nullable="false" Precision="18" Scale="3" />
+          <Property Name="ProviderID" Type="Decimal" Nullable="false" Precision="18" Scale="3" />
+          <Property Name="ProviderName" Type="String" Nullable="false" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="FactorID" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="FactorDate" Type="String" Nullable="false" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="CreationDate" Type="String" Nullable="false" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="LastModifyDate" Type="String" Nullable="false" MaxLength="1" FixedLength="false" Unicode="false" />
+          <Property Name="Quantity" Type="Decimal" Nullable="false" Precision="18" Scale="3" />
+          <Property Name="Price" Type="Decimal" Precision="38" Scale="3" />
+          <Property Name="RecordTypeID" Type="Int32" />
+          <Property Name="RecordType" Type="String" MaxLength="13" FixedLength="false" Unicode="false" />
+          <Property Name="IsPrize" Type="Boolean" />
+          <Property Name="BatchNumber" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="ExpireDate" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="CenterID" Type="Decimal" Nullable="false" Precision="18" Scale="3" />
+          <Property Name="CenterName" Type="String" Nullable="false" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="CityID" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="CityName" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="CustomerID" Type="String" MaxLength="2000" FixedLength="false" Unicode="false" />
+          <Property Name="CustomerName" Type="String" Nullable="false" MaxLength="2001" FixedLength="false" Unicode="false" />
+          <Property Name="CustomerType" Type="String" Nullable="false" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="CustomerTel" Type="String" MaxLength="1000" FixedLength="false" Unicode="false" />
+          <Property Name="Address" Type="String" MaxLength="1000" FixedLength="false" Unicode="false" />
+          <Property Name="RegionalMunicipality" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="lat" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="long" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="ProductID" Type="String" Nullable="false" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="ProductName" Type="String" Nullable="false" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="VisitorID" Type="String" Nullable="false" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="VisitorName" Type="String" Nullable="false" MaxLength="221" FixedLength="false" Unicode="false" />
+          <Property Name="HIX" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="GLN" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="UpdateTime" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="DeliveryDate" Type="String" MaxLength="10" FixedLength="false" Unicode="true" />
+          <Property Name="TimeStamp" Type="Binary" Nullable="false" MaxLength="8" FixedLength="true" annotation:StoreGeneratedPattern="Computed" />
+        </EntityType>
+        <EntityType Name="rpMojoodiForTaminKonandeh_WS">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Tarikh" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="VahedetejariSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="VahedetejariDS" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="TaminKonandehDS" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="TaminKonandehSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="KalaNO" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="KalaDS" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="ShomarehRahgiri" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="EnghezaDate" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="KalaSN" Type="Decimal" Nullable="false" Precision="18" Scale="3" />
+          <Property Name="Mojoodi" Type="Decimal" Nullable="false" Precision="38" Scale="3" />
+          <Property Name="MojoodiZayeat" Type="Decimal" Nullable="false" Precision="38" Scale="3" />
+          <Property Name="MojoodiDarRah" Type="Decimal" Nullable="false" Precision="38" Scale="3" />
+          <Property Name="MojoodiLock" Type="Int32" Nullable="false" />
+          <Property Name="MojoodiRiali" Type="Decimal" Precision="38" Scale="3" />
+          <Property Name="UpdateTime" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="UniqueID" Type="Int64" />
+          <Property Name="TimeStamp" Type="Binary" Nullable="false" MaxLength="8" FixedLength="true" annotation:StoreGeneratedPattern="Computed" />
+        </EntityType>
+        <EntityType Name="rpTaghirNerkh_Web">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Double" Nullable="false" />
+          <Property Name="TaminVahedeTejariSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TaminVahedeTejariDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="KalaSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="kalano" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="KalaDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="TarikhNerkhKharid" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="TarikhNerkhForoosh" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="NerkhKharid" Type="Decimal" Precision="38" Scale="3" />
+          <Property Name="NerkhForoosh" Type="Decimal" Precision="38" Scale="3" />
+          <Property Name="NerkhMasrafKonandeh" Type="Decimal" Precision="38" Scale="3" />
+          <Property Name="IRC" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="GTIN" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+        </EntityType>
+        <ComplexType Name="f_rpSpG_GetForooshMojoodi_ForWS_Result">
+          <Property Type="String" Name="ProviderName" Nullable="true" MaxLength="500" />
+          <Property Type="String" Name="ProductID" Nullable="true" MaxLength="15" />
+          <Property Type="String" Name="ProductName" Nullable="true" MaxLength="500" />
+          <Property Type="Decimal" Name="TedadForooshkhales" Nullable="true" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="RialForooshkhales" Nullable="true" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="TedadMojoodi" Nullable="false" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="RialMojoodi" Nullable="true" Precision="38" Scale="6" />
+          <Property Type="Decimal" Name="Tedadprize" Nullable="true" Precision="38" Scale="3" />
+          <Property Type="Decimal" Name="TedadMarjoo" Nullable="false" Precision="38" Scale="3" />
+        </ComplexType>
+        <EntityType Name="RavandeForooshByDarkhast">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int64" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="DarkhastDate" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="TaminKonandeDS" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="VahedeTejariSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="VahedeTejariDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="KalaSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="KalaNo" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="KalaDs" Type="String" MaxLength="500" FixedLength="false" Unicode="false" />
+          <Property Name="ForushKhaleseRuz" Type="Int64" />
+          <Property Name="TedadeKhaleseRuz" Type="Double" />
+          <Property Name="MojudiEmrooz" Type="Double" />
+          <Property Name="ForoshVazni" Type="Double" />
+          <Property Name="MojodiVazni" Type="Double" />
+          <Property Name="MeghdareVaredeh" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="Meghdaresadereh" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="MojoodiRooz" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="TaminKonandeSN" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="MojudiEmrooz_Shoab" Type="Double" />
+          <Property Name="MojudiEmrooz_Kol" Type="Double" />
+          <Property Name="MojodiVazni_Kol" Type="Double" />
+          <Property Name="MojodiVazni_Shoab" Type="Double" />
+          <Property Name="KartoneKhaleseRuz" Type="Double" />
+          <Property Name="MojudiEmroozKarton" Type="Double" />
+          <Property Name="MojudiEmrooz_KolKarton" Type="Double" />
+          <Property Name="JayezeFactorTedad" Type="Int32" />
+          <Property Name="JayezeFactorRial" Type="Int64" />
+          <Property Name="JayezeFactorKarton" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="MojoodiRooz_Kol" Type="Int64" />
+          <Property Name="MojoodiRoozKarton_Kol" Type="Decimal" Precision="18" Scale="3" />
+          <Property Name="MojoodiRoozRial_Kol" Type="Int64" />
+        </EntityType>
+        <ComplexType Name="f_rpSPG_RavandeForoosh" >
+          <Property Type="String" Name="KalaDs" Nullable="false" />
+          <Property Type="Decimal" Name="TaminKonandeSN" Nullable="false" />
+          <Property Type="String" Name="TaminKonandeDS" Nullable="false" />
+          <Property Type="Double" Name="MojudiEmrooz" Nullable="true" />
+          <Property Type="Double" Name="MojudiEmrooz_Kol" Nullable="true" DefaultValue="0" />
+          <Property Type="Decimal" Name="KalaSN" Nullable="true" />
+          <Property Type="String" Name="SodoorDate" Nullable="false" />
+          <Property Type="Int64" Name="ForushKhaleseRuz" Nullable="true" />
+          <Property Type="Double" Name="TedadeKhaleseRuz" Nullable="true" />
+          <Property Type="Double" Name="ForoshVazni" Nullable="true" />
+          <Property Type="Double" Name="KartoneKhaleseRuz" Nullable="true" />
+          <Property Type="Int64" Name="JayezeFactorRial" Nullable="true" />
+          <Property Type="Int32" Name="JayezeFactorTedad" Nullable="true" />
+          <Property Type="Double" Name="MojudiEmroozKarton" Nullable="true" />
+          <Property Type="Double" Name="MojodiVazni" Nullable="true" />
+          <Property Type="String" Name="VahedeTejariDs" Nullable="true" />
+          <Property Type="String" Name="KalaNo" Nullable="true" />
+        </ComplexType>
+        </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="SaleHistoryModelStoreContainer" CdmEntityContainer="SaleHistoryEntities">
+          <EntitySetMapping Name="Vw_wrpTaminKonandehLogin">
+            <EntityTypeMapping TypeName="SaleHistoryModel.Vw_wrpTaminKonandehLogin">
+              <MappingFragment StoreEntitySet="Vw_wrpTaminKonandehLogin">
+                <ScalarProperty Name="TaminKonandehLoginSN" ColumnName="TaminKonandehLoginSN" />
+                <ScalarProperty Name="TaminKonandehSN" ColumnName="TaminKonandehSN" />
+                <ScalarProperty Name="TaminKonandehDs" ColumnName="TaminKonandehDs" />
+                <ScalarProperty Name="UserName" ColumnName="UserName" />
+                <ScalarProperty Name="Password" ColumnName="Password" />
+                <ScalarProperty Name="LPasswordTag" ColumnName="LPasswordTag" />
+                <ScalarProperty Name="FlagAdmin" ColumnName="FlagAdmin" />
+                <ScalarProperty Name="TaminKonandehNo" ColumnName="TaminKonandehNo" />
+                <ScalarProperty Name="PasswordEn" ColumnName="PasswordEn" />
+                <ScalarProperty Name="UserType" ColumnName="UserType" />
+                <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+                <ScalarProperty Name="SpecialUser" ColumnName="SpecialUser" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <FunctionImportMapping FunctionImportName="GetTaminKonandeh" FunctionName="SaleHistoryModel.Store.GetTaminKonandeh">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="SaleHistoryModel.GetTaminKonandeh_Result">
+                <ScalarProperty Name="TaminKonandehSN" ColumnName="TaminKonandehSN" />
+                <ScalarProperty Name="TaminKonandehDs" ColumnName="TaminKonandehDs" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <FunctionImportMapping FunctionImportName="wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW" FunctionName="SaleHistoryModel.Store.wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="SaleHistoryModel.wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW_Result">
+                <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+                <ScalarProperty Name="Forush" ColumnName="Forush" />
+                <ScalarProperty Name="TedadeForush" ColumnName="TedadeForush" />
+                <ScalarProperty Name="Takhfif" ColumnName="Takhfif" />
+                <ScalarProperty Name="Mojudi" ColumnName="Mojudi" />
+                <ScalarProperty Name="MojudiRiali" ColumnName="MojudiRiali" />
+                <ScalarProperty Name="MablagheMah" ColumnName="MablagheMah" />
+                <ScalarProperty Name="TedadeMah" ColumnName="TedadeMah" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <FunctionImportMapping FunctionImportName="wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW2" FunctionName="SaleHistoryModel.Store.wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW2">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="SaleHistoryModel.wrpSPR_AmalkardeShoabTaminKonandehKhas_NEW2_Result">
+                <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+                <ScalarProperty Name="Forush" ColumnName="Forush" />
+                <ScalarProperty Name="TedadeForush" ColumnName="TedadeForush" />
+                <ScalarProperty Name="Takhfif" ColumnName="Takhfif" />
+                <ScalarProperty Name="Mojudi" ColumnName="Mojudi" />
+                <ScalarProperty Name="MojudiRiali" ColumnName="MojudiRiali" />
+                <ScalarProperty Name="MablagheMah" ColumnName="MablagheMah" />
+                <ScalarProperty Name="TedadeMah" ColumnName="TedadeMah" />
+                <ScalarProperty Name="TedadeForushKarton" ColumnName="TedadeForushKarton" />
+                <ScalarProperty Name="MojudiKarton" ColumnName="MojudiKarton" />
+                <ScalarProperty Name="TedadeKartonMah" ColumnName="TedadeKartonMah" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <FunctionImportMapping FunctionImportName="wrpSPR_AmalkardeShoabTaminKonandehKhasKala2" FunctionName="SaleHistoryModel.Store.wrpSPR_AmalkardeShoabTaminKonandehKhasKala2">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="SaleHistoryModel.wrpSPR_AmalkardeShoabTaminKonandehKhasKala2_Result">
+                <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+                <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+                <ScalarProperty Name="Forush" ColumnName="Forush" />
+                <ScalarProperty Name="TedadeForush" ColumnName="TedadeForush" />
+                <ScalarProperty Name="Takhfif" ColumnName="Takhfif" />
+                <ScalarProperty Name="Mojudi" ColumnName="Mojudi" />
+                <ScalarProperty Name="MojudiRiali" ColumnName="MojudiRiali" />
+                <ScalarProperty Name="MablagheMah" ColumnName="MablagheMah" />
+                <ScalarProperty Name="TedadeMah" ColumnName="TedadeMah" />
+                <ScalarProperty Name="TedadKartonForoosh" ColumnName="TedadKartonForoosh" />
+                <ScalarProperty Name="MojudiKarton" ColumnName="MojudiKarton" />
+                <ScalarProperty Name="TedadKartonMah" ColumnName="TedadKartonMah" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <EntitySetMapping Name="wrpKalaTaminKonandehForoosh">
+            <EntityTypeMapping TypeName="SaleHistoryModel.wrpKalaTaminKonandehForoosh">
+              <MappingFragment StoreEntitySet="wrpKalaTaminKonandehForoosh">
+                <ScalarProperty Name="KalaStatus" ColumnName="KalaStatus" />
+                <ScalarProperty Name="ZaribeTabdileVazni" ColumnName="ZaribeTabdileVazni" />
+                <ScalarProperty Name="LastTedadAjza" ColumnName="LastTedadAjza" />
+                <ScalarProperty Name="LastNerkhStandard" ColumnName="LastNerkhStandard" />
+                <ScalarProperty Name="LastNerkhMasraf" ColumnName="LastNerkhMasraf" />
+                <ScalarProperty Name="LastVahedeSanjeshDs" ColumnName="LastVahedeSanjeshDs" />
+                <ScalarProperty Name="LastNerkhForoosh" ColumnName="LastNerkhForoosh" />
+                <ScalarProperty Name="LastNerkhKharid" ColumnName="LastNerkhKharid" />
+                <ScalarProperty Name="NoeMahsoolDs" ColumnName="NoeMahsoolDs" />
+                <ScalarProperty Name="NoeMahsoolSN" ColumnName="NoeMahsoolSN" />
+                <ScalarProperty Name="VahedeTejariStatus" ColumnName="VahedeTejariStatus" />
+                <ScalarProperty Name="TaminKonandeSN" ColumnName="TaminKonandeSN" />
+                <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+                <ScalarProperty Name="TaminKonandeNo" ColumnName="TaminKonandeNo" />
+                <ScalarProperty Name="ForooshCode" ColumnName="ForooshCode" />
+                <ScalarProperty Name="KalaLatinDs" ColumnName="KalaLatinDs" />
+                <ScalarProperty Name="GenericCode" ColumnName="GenericCode" />
+                <ScalarProperty Name="DrugsOfficialCode" ColumnName="DrugsOfficialCode" />
+                <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+                <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+                <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <FunctionImportMapping FunctionImportName="GetVahedeTejari" FunctionName="SaleHistoryModel.Store.GetVahedeTejari">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="SaleHistoryModel.GetVahedeTejari_Result">
+                <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+                <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <EntitySetMapping Name="Vw_wrpShoabeGhasem">
+            <EntityTypeMapping TypeName="SaleHistoryModel.Vw_wrpShoabeGhasem">
+              <MappingFragment StoreEntitySet="Vw_wrpShoabeGhasem">
+                <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+                <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <FunctionImportMapping FunctionImportName="wrpSPR_AmalkardeTaminKonandehKhas_NEW2" FunctionName="SaleHistoryModel.Store.wrpSPR_AmalkardeTaminKonandehKhas_NEW2">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="SaleHistoryModel.wrpSPR_AmalkardeTaminKonandehKhas_NEW2_Result">
+                <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+                <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+                <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+                <ScalarProperty Name="MablagheSal" ColumnName="MablagheSal" />
+                <ScalarProperty Name="TedadeSal" ColumnName="TedadeSal" />
+                <ScalarProperty Name="MablagheMah" ColumnName="MablagheMah" />
+                <ScalarProperty Name="TedadeMah" ColumnName="TedadeMah" />
+                <ScalarProperty Name="Mojodi" ColumnName="Mojodi" />
+                <ScalarProperty Name="MojudiRiali" ColumnName="MojudiRiali" />
+                <ScalarProperty Name="TedadKartonSal" ColumnName="TedadKartonSal" />
+                <ScalarProperty Name="TedadKartonMah" ColumnName="TedadKartonMah" />
+                <ScalarProperty Name="MojodiKarton" ColumnName="MojodiKarton" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <EntitySetMapping Name="rpMah">
+            <EntityTypeMapping TypeName="SaleHistoryModel.rpMah">
+              <MappingFragment StoreEntitySet="rpMah">
+                <ScalarProperty Name="TimeStamp" ColumnName="TimeStamp" />
+                <ScalarProperty Name="MahDs" ColumnName="MahDs" />
+                <ScalarProperty Name="MahCode" ColumnName="MahCode" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="rpSal">
+            <EntityTypeMapping TypeName="SaleHistoryModel.rpSal">
+              <MappingFragment StoreEntitySet="rpSal">
+                <ScalarProperty Name="TimeStamp" ColumnName="TimeStamp" />
+                <ScalarProperty Name="SalDs" ColumnName="SalDs" />
+                <ScalarProperty Name="SalCode" ColumnName="SalCode" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <FunctionImportMapping FunctionImportName="GetAmareChardahMahaneh2" FunctionName="SaleHistoryModel.Store.GetAmareChardahMahaneh2">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="SaleHistoryModel.GetAmareChardahMahaneh2_Result">
+                <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+                <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+                <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+                <ScalarProperty Name="ForushNakhaleseSal" ColumnName="ForushNakhaleseSal" />
+                <ScalarProperty Name="TedadeNakhaleseSal" ColumnName="TedadeNakhaleseSal" />
+                <ScalarProperty Name="TedadekhaleseSal" ColumnName="TedadekhaleseSal" />
+                <ScalarProperty Name="ForushKhaleseSal" ColumnName="ForushKhaleseSal" />
+                <ScalarProperty Name="ForushNakhaleseMah" ColumnName="ForushNakhaleseMah" />
+                <ScalarProperty Name="TedadeNakhaleseMah" ColumnName="TedadeNakhaleseMah" />
+                <ScalarProperty Name="TedadekhaleseMah" ColumnName="TedadekhaleseMah" />
+                <ScalarProperty Name="ForushKhaleseMah" ColumnName="ForushKhaleseMah" />
+                <ScalarProperty Name="Mojudi" ColumnName="Mojudi" />
+                <ScalarProperty Name="MojudiRiali" ColumnName="MojudiRiali" />
+                <ScalarProperty Name="TedadBudget" ColumnName="TedadBudget" />
+                <ScalarProperty Name="RialBudget" ColumnName="RialBudget" />
+                <ScalarProperty Name="MahDs" ColumnName="MahDs" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <EntitySetMapping Name="Vw_AmareChardahMahaneh">
+            <EntityTypeMapping TypeName="SaleHistoryModel.Vw_AmareChardahMahaneh">
+              <MappingFragment StoreEntitySet="Vw_AmareChardahMahaneh">
+                <ScalarProperty Name="TaminKonandeSN" ColumnName="TaminKonandeSN" />
+                <ScalarProperty Name="NoeMahsoolDs" ColumnName="NoeMahsoolDs" />
+                <ScalarProperty Name="Sal" ColumnName="Sal" />
+                <ScalarProperty Name="Mah" ColumnName="Mah" />
+                <ScalarProperty Name="MahDs" ColumnName="MahDs" />
+                <ScalarProperty Name="MojudiRiyaliBeNerkheKharid" ColumnName="MojudiRiyaliBeNerkheKharid" />
+                <ScalarProperty Name="MojudiRiyali" ColumnName="MojudiRiyali" />
+                <ScalarProperty Name="Mojudi" ColumnName="Mojudi" />
+                <ScalarProperty Name="TedadeKhaleseRuz" ColumnName="TedadeKhaleseRuz" />
+                <ScalarProperty Name="ForushKhaleseRuz" ColumnName="ForushKhaleseRuz" />
+                <ScalarProperty Name="TedadeNakhaleseRuz" ColumnName="TedadeNakhaleseRuz" />
+                <ScalarProperty Name="ForushNakhaleseRuz" ColumnName="ForushNakhaleseRuz" />
+                <ScalarProperty Name="TedadeKhaleseMah" ColumnName="TedadeKhaleseMah" />
+                <ScalarProperty Name="ForushKhaleseMah" ColumnName="ForushKhaleseMah" />
+                <ScalarProperty Name="TedadeNakhaleseMah" ColumnName="TedadeNakhaleseMah" />
+                <ScalarProperty Name="ForushNakhaleseMah" ColumnName="ForushNakhaleseMah" />
+                <ScalarProperty Name="TedadeKhaleseSal" ColumnName="TedadeKhaleseSal" />
+                <ScalarProperty Name="ForushKhaleseSal" ColumnName="ForushKhaleseSal" />
+                <ScalarProperty Name="TedadeNakhaleseSal" ColumnName="TedadeNakhaleseSal" />
+                <ScalarProperty Name="ForushNakhaleseSal" ColumnName="ForushNakhaleseSal" />
+                <ScalarProperty Name="TedadAjza" ColumnName="TedadAjza" />
+                <ScalarProperty Name="VahedeSanjeshDs" ColumnName="VahedeSanjeshDs" />
+                <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+                <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+                <ScalarProperty Name="VahedeTejarisn" ColumnName="VahedeTejarisn" />
+                <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+                <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="paKala">
+            <EntityTypeMapping TypeName="SaleHistoryModel.paKala">
+              <MappingFragment StoreEntitySet="paKala">
+                <ScalarProperty Name="Sazandeh" ColumnName="Sazandeh" />
+                <ScalarProperty Name="ModateEngheza" ColumnName="ModateEngheza" />
+                <ScalarProperty Name="Negahdari" ColumnName="Negahdari" />
+                <ScalarProperty Name="NoeForooshSN" ColumnName="NoeForooshSN" />
+                <ScalarProperty Name="VazneNaKhales" ColumnName="VazneNaKhales" />
+                <ScalarProperty Name="MahiatKalaSN" ColumnName="MahiatKalaSN" />
+                <ScalarProperty Name="TimeStamp" ColumnName="TimeStamp" />
+                <ScalarProperty Name="RecChksum" ColumnName="RecChksum" />
+                <ScalarProperty Name="Host_Name" ColumnName="Host_Name" />
+                <ScalarProperty Name="UserID_Name" ColumnName="UserID_Name" />
+                <ScalarProperty Name="UnqStr" ColumnName="UnqStr" />
+                <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+                <ScalarProperty Name="TafsiliSN1" ColumnName="TafsiliSN1" />
+                <ScalarProperty Name="TafsiliSN" ColumnName="TafsiliSN" />
+                <ScalarProperty Name="AmvalStatus" ColumnName="AmvalStatus" />
+                <ScalarProperty Name="GhabelSaderat" ColumnName="GhabelSaderat" />
+                <ScalarProperty Name="GhabelTakhfif" ColumnName="GhabelTakhfif" />
+                <ScalarProperty Name="ForooshCode" ColumnName="ForooshCode" />
+                <ScalarProperty Name="BarCode" ColumnName="BarCode" />
+                <ScalarProperty Name="Ertefa" ColumnName="Ertefa" />
+                <ScalarProperty Name="Arz" ColumnName="Arz" />
+                <ScalarProperty Name="Tool" ColumnName="Tool" />
+                <ScalarProperty Name="Hajm" ColumnName="Hajm" />
+                <ScalarProperty Name="Vazn" ColumnName="Vazn" />
+                <ScalarProperty Name="DateEjad" ColumnName="DateEjad" />
+                <ScalarProperty Name="Gheymat" ColumnName="Gheymat" />
+                <ScalarProperty Name="Azmayesh" ColumnName="Azmayesh" />
+                <ScalarProperty Name="AmaliatStatus" ColumnName="AmaliatStatus" />
+                <ScalarProperty Name="PayeSN" ColumnName="PayeSN" />
+                <ScalarProperty Name="NameTejarilSN" ColumnName="NameTejarilSN" />
+                <ScalarProperty Name="NoeBasteBandiSN" ColumnName="NoeBasteBandiSN" />
+                <ScalarProperty Name="NoeMahsoolSN" ColumnName="NoeMahsoolSN" />
+                <ScalarProperty Name="NoeKalaSN" ColumnName="NoeKalaSN" />
+                <ScalarProperty Name="GorooheKalaSN" ColumnName="GorooheKalaSN" />
+                <ScalarProperty Name="KalaStatus" ColumnName="KalaStatus" />
+                <ScalarProperty Name="KalaLatinDs" ColumnName="KalaLatinDs" />
+                <ScalarProperty Name="DasteKalaNo" ColumnName="DasteKalaNo" />
+                <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+                <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+                <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="AmalkardeKalaeeyMoshtariyan">
+            <EntityTypeMapping TypeName="SaleHistoryModel.AmalkardeKalaeeyMoshtariyan">
+              <MappingFragment StoreEntitySet="AmalkardeKalaeeyMoshtariyan">
+                <ScalarProperty Name="GLN" ColumnName="GLN" />
+                <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+                <ScalarProperty Name="Mah" ColumnName="Mah" />
+                <ScalarProperty Name="Sal" ColumnName="Sal" />
+                <ScalarProperty Name="NoeAsnafSN" ColumnName="NoeAsnafSN" />
+                <ScalarProperty Name="Mantagheh" ColumnName="Mantagheh" />
+                <ScalarProperty Name="city" ColumnName="city" />
+                <ScalarProperty Name="Ostan" ColumnName="Ostan" />
+                <ScalarProperty Name="BargashtiyeMarjueieSlahi" ColumnName="BargashtiyeMarjueieSlahi" />
+                <ScalarProperty Name="TedadeMarjueieSlahi" ColumnName="TedadeMarjueieSlahi" />
+                <ScalarProperty Name="MarjueieSlahi" ColumnName="MarjueieSlahi" />
+                <ScalarProperty Name="BargashtiyeTakhfifToziei" ColumnName="BargashtiyeTakhfifToziei" />
+                <ScalarProperty Name="TedadeMarjueieToziei" ColumnName="TedadeMarjueieToziei" />
+                <ScalarProperty Name="MarjueieToziei" ColumnName="MarjueieToziei" />
+                <ScalarProperty Name="BargashtiyeTakhfifForush" ColumnName="BargashtiyeTakhfifForush" />
+                <ScalarProperty Name="TedadeMarjueieForush" ColumnName="TedadeMarjueieForush" />
+                <ScalarProperty Name="MarjueieForush" ColumnName="MarjueieForush" />
+                <ScalarProperty Name="Takhfif" ColumnName="Takhfif" />
+                <ScalarProperty Name="TedadeForusheNakhales" ColumnName="TedadeForusheNakhales" />
+                <ScalarProperty Name="ForusheNakhales" ColumnName="ForusheNakhales" />
+                <ScalarProperty Name="TedadeForusheKhales_Kilo" ColumnName="TedadeForusheKhales_Kilo" />
+                <ScalarProperty Name="TedadeForusheKhales" ColumnName="TedadeForusheKhales" />
+                <ScalarProperty Name="ForusheKhales" ColumnName="ForusheKhales" />
+                <ScalarProperty Name="VahedeSanjeshDs" ColumnName="VahedeSanjeshDs" />
+                <ScalarProperty Name="LastTedadAjza" ColumnName="LastTedadAjza" />
+                <ScalarProperty Name="NoeMahsoolDs" ColumnName="NoeMahsoolDs" />
+                <ScalarProperty Name="KalaLatinDs" ColumnName="KalaLatinDs" />
+                <ScalarProperty Name="GenericCode" ColumnName="GenericCode" />
+                <ScalarProperty Name="Kalads" ColumnName="Kalads" />
+                <ScalarProperty Name="Kalano" ColumnName="Kalano" />
+                <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+                <ScalarProperty Name="TaminkonandeDs" ColumnName="TaminkonandeDs" />
+                <ScalarProperty Name="Taminkonandeno" ColumnName="Taminkonandeno" />
+                <ScalarProperty Name="TaminKonandeSN" ColumnName="TaminKonandeSN" />
+                <ScalarProperty Name="AsnafDs" ColumnName="AsnafDs" />
+                <ScalarProperty Name="NoeAsnafDs" ColumnName="NoeAsnafDs" />
+                <ScalarProperty Name="ShopName" ColumnName="ShopName" />
+                <ScalarProperty Name="Address" ColumnName="Address" />
+                <ScalarProperty Name="Tel" ColumnName="Tel" />
+                <ScalarProperty Name="MoshtariDs" ColumnName="MoshtariDs" />
+                <ScalarProperty Name="Moshtarino" ColumnName="Moshtarino" />
+                <ScalarProperty Name="MoshtariSN" ColumnName="MoshtariSN" />
+                <ScalarProperty Name="Tarikh" ColumnName="Tarikh" />
+                <ScalarProperty Name="ID" ColumnName="ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Vw_wrpNoeAsnaf">
+            <EntityTypeMapping TypeName="SaleHistoryModel.Vw_wrpNoeAsnaf">
+              <MappingFragment StoreEntitySet="Vw_wrpNoeAsnaf">
+                <ScalarProperty Name="NoeAsnafDs" ColumnName="NoeAsnafDs" />
+                <ScalarProperty Name="NoeAsnafSN" ColumnName="NoeAsnafSN" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="Vw_wrpTaminKonandehLogin_Role">
+            <EntityTypeMapping TypeName="SaleHistoryModel.Vw_wrpTaminKonandehLogin_Role">
+              <MappingFragment StoreEntitySet="Vw_wrpTaminKonandehLogin_Role">
+                <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+                <ScalarProperty Name="TaminKonandeNo" ColumnName="TaminKonandeNo" />
+                <ScalarProperty Name="ApiHash" ColumnName="ApiHash" />
+                <ScalarProperty Name="ShowVazn" ColumnName="ShowVazn" />
+                <ScalarProperty Name="SpecialUser" ColumnName="SpecialUser" />
+                <ScalarProperty Name="LastEdit" ColumnName="LastEdit" />
+                <ScalarProperty Name="Tel" ColumnName="Tel" />
+                <ScalarProperty Name="OperatorName" ColumnName="OperatorName" />
+                <ScalarProperty Name="UserType" ColumnName="UserType" />
+                <ScalarProperty Name="PasswordEn" ColumnName="PasswordEn" />
+                <ScalarProperty Name="FlagAdmin" ColumnName="FlagAdmin" />
+                <ScalarProperty Name="LPasswordTag" ColumnName="LPasswordTag" />
+                <ScalarProperty Name="Password" ColumnName="Password" />
+                <ScalarProperty Name="UserName" ColumnName="UserName" />
+                <ScalarProperty Name="TaminKonandehSN" ColumnName="TaminKonandehSN" />
+                <ScalarProperty Name="TaminKonandehLoginSN" ColumnName="TaminKonandehLoginSN" />
+                <ScalarProperty Name="RoleID" ColumnName="RoleID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <FunctionImportMapping FunctionImportName="IsUserInRole" FunctionName="SaleHistoryModel.Store.IsUserInRole" />
+          <EntitySetMapping Name="paVahedeTejari">
+            <EntityTypeMapping TypeName="SaleHistoryModel.paVahedeTejari">
+              <MappingFragment StoreEntitySet="paVahedeTejari">
+                <ScalarProperty Name="CompanyID" ColumnName="CompanyID" />
+                <ScalarProperty Name="TimeStamp" ColumnName="TimeStamp" />
+                <ScalarProperty Name="RecChksum" ColumnName="RecChksum" />
+                <ScalarProperty Name="Host_Name" ColumnName="Host_Name" />
+                <ScalarProperty Name="UserID_Name" ColumnName="UserID_Name" />
+                <ScalarProperty Name="UnqStr" ColumnName="UnqStr" />
+                <ScalarProperty Name="PayeSN" ColumnName="PayeSN" />
+                <ScalarProperty Name="Tozih" ColumnName="Tozih" />
+                <ScalarProperty Name="Fax" ColumnName="Fax" />
+                <ScalarProperty Name="Tel" ColumnName="Tel" />
+                <ScalarProperty Name="Email" ColumnName="Email" />
+                <ScalarProperty Name="Url" ColumnName="Url" />
+                <ScalarProperty Name="POBOX" ColumnName="POBOX" />
+                <ScalarProperty Name="Address" ColumnName="Address" />
+                <ScalarProperty Name="RabetName" ColumnName="RabetName" />
+                <ScalarProperty Name="CountrySN" ColumnName="CountrySN" />
+                <ScalarProperty Name="SabtNo" ColumnName="SabtNo" />
+                <ScalarProperty Name="TasisDate" ColumnName="TasisDate" />
+                <ScalarProperty Name="ModirName" ColumnName="ModirName" />
+                <ScalarProperty Name="NahieSN" ColumnName="NahieSN" />
+                <ScalarProperty Name="NoeVahedeTejariSN" ColumnName="NoeVahedeTejariSN" />
+                <ScalarProperty Name="Identifier" ColumnName="Identifier" />
+                <ScalarProperty Name="Saham" ColumnName="Saham" />
+                <ScalarProperty Name="OzveGorooh" ColumnName="OzveGorooh" />
+                <ScalarProperty Name="PedarVahedeTejariSN" ColumnName="PedarVahedeTejariSN" />
+                <ScalarProperty Name="VahedeTejariStatus" ColumnName="VahedeTejariStatus" />
+                <ScalarProperty Name="VahedeTejariNo" ColumnName="VahedeTejariNo" />
+                <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+                <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="RavandeForoosh">
+            <EntityTypeMapping TypeName="SaleHistoryModel.RavandeForoosh">
+              <MappingFragment StoreEntitySet="RavandeForoosh">
+                <ScalarProperty Name="MojoodiRoozRial_Kol" ColumnName="MojoodiRoozRial_Kol" />
+                <ScalarProperty Name="MojoodiRoozKarton_Kol" ColumnName="MojoodiRoozKarton_Kol" />
+                <ScalarProperty Name="MojoodiRooz_Kol" ColumnName="MojoodiRooz_Kol" />
+                <ScalarProperty Name="JayezeFactorKarton" ColumnName="JayezeFactorKarton" />
+                <ScalarProperty Name="JayezeFactorRial" ColumnName="JayezeFactorRial" />
+                <ScalarProperty Name="JayezeFactorTedad" ColumnName="JayezeFactorTedad" />
+                <ScalarProperty Name="MojudiEmrooz_KolKarton" ColumnName="MojudiEmrooz_KolKarton" />
+                <ScalarProperty Name="MojudiEmroozKarton" ColumnName="MojudiEmroozKarton" />
+                <ScalarProperty Name="KartoneKhaleseRuz" ColumnName="KartoneKhaleseRuz" />
+                <ScalarProperty Name="MojodiVazni_Shoab" ColumnName="MojodiVazni_Shoab" />
+                <ScalarProperty Name="MojodiVazni_Kol" ColumnName="MojodiVazni_Kol" />
+                <ScalarProperty Name="MojudiEmrooz_Kol" ColumnName="MojudiEmrooz_Kol" />
+                <ScalarProperty Name="MojudiEmrooz_Shoab" ColumnName="MojudiEmrooz_Shoab" />
+                <ScalarProperty Name="TaminKonandeSN" ColumnName="TaminKonandeSN" />
+                <ScalarProperty Name="MojoodiRooz" ColumnName="MojoodiRooz" />
+                <ScalarProperty Name="Meghdaresadereh" ColumnName="Meghdaresadereh" />
+                <ScalarProperty Name="MeghdareVaredeh" ColumnName="MeghdareVaredeh" />
+                <ScalarProperty Name="MojodiVazni" ColumnName="MojodiVazni" />
+                <ScalarProperty Name="ForoshVazni" ColumnName="ForoshVazni" />
+                <ScalarProperty Name="MojudiEmrooz" ColumnName="MojudiEmrooz" />
+                <ScalarProperty Name="TedadeKhaleseRuz" ColumnName="TedadeKhaleseRuz" />
+                <ScalarProperty Name="ForushKhaleseRuz" ColumnName="ForushKhaleseRuz" />
+                <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+                <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+                <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+                <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+                <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+                <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+                <ScalarProperty Name="SodoorDate" ColumnName="SodoorDate" />
+                <ScalarProperty Name="ID" ColumnName="ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <FunctionImportMapping FunctionImportName="wrpSPR_ForooshMojodi_Codegeneric" FunctionName="SaleHistoryModel.Store.wrpSPR_ForooshMojodi_Codegeneric">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="SaleHistoryModel.wrpSPR_ForooshMojodi_Codegeneric_Result">
+                <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+                <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+                <ScalarProperty Name="GenericCode" ColumnName="GenericCode" />
+                <ScalarProperty Name="KalaLatinDs" ColumnName="KalaLatinDs" />
+                <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+                <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+                <ScalarProperty Name="TedadeSal" ColumnName="TedadeSal" />
+                <ScalarProperty Name="Mojodi" ColumnName="Mojodi" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <FunctionImportMapping FunctionImportName="GetTaminKonandeh_Daroo" FunctionName="SaleHistoryModel.Store.GetTaminKonandeh_Daroo">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="SaleHistoryModel.GetTaminKonandeh_Daroo_Result">
+                <ScalarProperty Name="TaminKonandehSN" ColumnName="TaminKonandehSN" />
+                <ScalarProperty Name="TaminKonandehDs" ColumnName="TaminKonandehDs" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <EntitySetMapping Name="Vw_TimeRecord">
+            <EntityTypeMapping TypeName="SaleHistoryModel.Vw_TimeRecord">
+              <MappingFragment StoreEntitySet="Vw_TimeRecord">
+                <ScalarProperty Name="IsShow" ColumnName="IsShow" />
+                <ScalarProperty Name="ID" ColumnName="ID" />
+                <ScalarProperty Name="LastTime" ColumnName="LastTime" />
+                <ScalarProperty Name="LastDate" ColumnName="LastDate" />
+                <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+                <ScalarProperty Name="VahedeTejariNo" ColumnName="VahedeTejariNo" />
+                <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+                <ScalarProperty Name="DataBaseName" ColumnName="DataBaseName" />
+                <ScalarProperty Name="DataBaseSN" ColumnName="DataBaseSN" />
+                <ScalarProperty Name="ServerName" ColumnName="ServerName" />
+                <ScalarProperty Name="ServerKeyID" ColumnName="ServerKeyID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <FunctionImportMapping FunctionImportName="GetForooshShoabMahanehDaroee" FunctionName="SaleHistoryModel.Store.GetForooshShoabMahanehDaroee">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="SaleHistoryModel.GetForooshShoabMahanehDaroee_Result">
+                <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+                <ScalarProperty Name="ForushKhaleseMah" ColumnName="ForushKhaleseMah" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <EntitySetMapping Name="tblMojoodiParsDaroo">
+            <EntityTypeMapping TypeName="SaleHistoryModel.tblMojoodiParsDaroo">
+              <MappingFragment StoreEntitySet="tblMojoodiParsDaroo">
+                <ScalarProperty Name="TimeMojoodi" ColumnName="TimeMojoodi" />
+                <ScalarProperty Name="Mojoodi" ColumnName="Mojoodi" />
+                <ScalarProperty Name="VahedeSanjeshDs" ColumnName="VahedeSanjeshDs" />
+                <ScalarProperty Name="MahiatKalaDS" ColumnName="MahiatKalaDS" />
+                <ScalarProperty Name="KalaLatinDs" ColumnName="KalaLatinDs" />
+                <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+                <ScalarProperty Name="kalano" ColumnName="kalano" />
+                <ScalarProperty Name="TaminKonandehSn" ColumnName="TaminKonandehSn" />
+                <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="TblDetailAccessReport">
+            <EntityTypeMapping TypeName="SaleHistoryModel.TblDetailAccessReport">
+              <MappingFragment StoreEntitySet="TblDetailAccessReport">
+                <ScalarProperty Name="ReportName" ColumnName="ReportName" />
+                <ScalarProperty Name="GroupAccessTaminKonandehSN" ColumnName="GroupAccessTaminKonandehSN" />
+                <ScalarProperty Name="DetailAccessReportSN" ColumnName="DetailAccessReportSN" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="TblDetailAccessTaminKonandeh">
+            <EntityTypeMapping TypeName="SaleHistoryModel.TblDetailAccessTaminKonandeh">
+              <MappingFragment StoreEntitySet="TblDetailAccessTaminKonandeh">
+                <ScalarProperty Name="TaminKonandehSN" ColumnName="TaminKonandehSN" />
+                <ScalarProperty Name="GroupAccessTaminKonandehSN" ColumnName="GroupAccessTaminKonandehSN" />
+                <ScalarProperty Name="DetailAccessTaminKonandehSN" ColumnName="DetailAccessTaminKonandehSN" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="TblGroupAccessTaminKonandeh">
+            <EntityTypeMapping TypeName="SaleHistoryModel.TblGroupAccessTaminKonandeh">
+              <MappingFragment StoreEntitySet="TblGroupAccessTaminKonandeh">
+                <ScalarProperty Name="GroupAccessTaminKonandehDS" ColumnName="GroupAccessTaminKonandehDS" />
+                <ScalarProperty Name="GroupAccessTaminKonandehNO" ColumnName="GroupAccessTaminKonandehNO" />
+                <ScalarProperty Name="GroupAccessTaminKonandehSN" ColumnName="GroupAccessTaminKonandehSN" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="KalaMojoodiEnghezaDate">
+            <EntityTypeMapping TypeName="SaleHistoryModel.KalaMojoodiEnghezaDate">
+              <MappingFragment StoreEntitySet="KalaMojoodiEnghezaDate">
+                <ScalarProperty Name="MojoodiNerkhKharid" ColumnName="MojoodiNerkhKharid" />
+                <ScalarProperty Name="MojoodiNerkhForoosh" ColumnName="MojoodiNerkhForoosh" />
+                <ScalarProperty Name="NerkhKharid" ColumnName="NerkhKharid" />
+                <ScalarProperty Name="NerkhForoosh" ColumnName="NerkhForoosh" />
+                <ScalarProperty Name="TedadAjza" ColumnName="TedadAjza" />
+                <ScalarProperty Name="OCR" ColumnName="OCR" />
+                <ScalarProperty Name="TarikhVaredeh" ColumnName="TarikhVaredeh" />
+                <ScalarProperty Name="Mojoodi" ColumnName="Mojoodi" />
+                <ScalarProperty Name="RoozTaEngheza" ColumnName="RoozTaEngheza" />
+                <ScalarProperty Name="NoeVahedeTejariDs" ColumnName="NoeVahedeTejariDs" />
+                <ScalarProperty Name="NoeVahedeTejariSN" ColumnName="NoeVahedeTejariSN" />
+                <ScalarProperty Name="TaminKonandehDS" ColumnName="TaminKonandehDS" />
+                <ScalarProperty Name="TaminKonandehSN" ColumnName="TaminKonandehSN" />
+                <ScalarProperty Name="NoeMahsoolDS" ColumnName="NoeMahsoolDS" />
+                <ScalarProperty Name="NoeMahsoolSN" ColumnName="NoeMahsoolSN" />
+                <ScalarProperty Name="GorooheKalaDs" ColumnName="GorooheKalaDs" />
+                <ScalarProperty Name="GorooheKalaSN" ColumnName="GorooheKalaSN" />
+                <ScalarProperty Name="EnghezaDate" ColumnName="EnghezaDate" />
+                <ScalarProperty Name="ShomarehRahgiri" ColumnName="ShomarehRahgiri" />
+                <ScalarProperty Name="KalaPhizikiSN" ColumnName="KalaPhizikiSN" />
+                <ScalarProperty Name="KalaDS" ColumnName="KalaDS" />
+                <ScalarProperty Name="KalaNO" ColumnName="KalaNO" />
+                <ScalarProperty Name="KalaSn" ColumnName="KalaSn" />
+                <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+                <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+                <ScalarProperty Name="KalaMojoodiEnghezaDateSN" ColumnName="KalaMojoodiEnghezaDateSN" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="wrpTaminKonandehLogin">
+            <EntityTypeMapping TypeName="SaleHistoryModel.wrpTaminKonandehLogin">
+              <MappingFragment StoreEntitySet="wrpTaminKonandehLogin">
+                <ScalarProperty Name="ApiHash" ColumnName="ApiHash" />
+                <ScalarProperty Name="ShowVazn" ColumnName="ShowVazn" />
+                <ScalarProperty Name="SpecialUser" ColumnName="SpecialUser" />
+                <ScalarProperty Name="LastEdit" ColumnName="LastEdit" />
+                <ScalarProperty Name="Tel" ColumnName="Tel" />
+                <ScalarProperty Name="OperatorName" ColumnName="OperatorName" />
+                <ScalarProperty Name="UserType" ColumnName="UserType" />
+                <ScalarProperty Name="PasswordEn" ColumnName="PasswordEn" />
+                <ScalarProperty Name="FlagAdmin" ColumnName="FlagAdmin" />
+                <ScalarProperty Name="LPasswordTag" ColumnName="LPasswordTag" />
+                <ScalarProperty Name="Password" ColumnName="Password" />
+                <ScalarProperty Name="UserName" ColumnName="UserName" />
+                <ScalarProperty Name="TaminKonandehSN" ColumnName="TaminKonandehSN" />
+                <ScalarProperty Name="TaminKonandehLoginSN" ColumnName="TaminKonandehLoginSN" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="abBarnamehamlTamin">
+            <EntityTypeMapping TypeName="SaleHistoryModel.abBarnamehamlTamin">
+              <MappingFragment StoreEntitySet="abBarnamehamlTamin">
+                <ScalarProperty Name="IsReceive" ColumnName="IsReceive" />
+                <ScalarProperty Name="IsSend" ColumnName="IsSend" />
+                <ScalarProperty Name="SabtDate" ColumnName="SabtDate" />
+                <ScalarProperty Name="ErsalDate" ColumnName="ErsalDate" />
+                <ScalarProperty Name="MeghdareAdad" ColumnName="MeghdareAdad" />
+                <ScalarProperty Name="MeghdareKarton" ColumnName="MeghdareKarton" />
+                <ScalarProperty Name="KalaNO" ColumnName="KalaNO" />
+                <ScalarProperty Name="OrderNO" ColumnName="OrderNO" />
+                <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+                <ScalarProperty Name="BarnameHamlSN" ColumnName="BarnameHamlSN" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="AmareChardahMahaneh">
+            <EntityTypeMapping TypeName="SaleHistoryModel.AmareChardahMahaneh">
+              <MappingFragment StoreEntitySet="AmareChardahMahaneh">
+                <ScalarProperty Name="RialBudget" ColumnName="RialBudget" />
+                <ScalarProperty Name="TedadBudget" ColumnName="TedadBudget" />
+                <ScalarProperty Name="MojudiRiyaliNerkheForoosh" ColumnName="MojudiRiyaliNerkheForoosh" />
+                <ScalarProperty Name="Sal" ColumnName="Sal" />
+                <ScalarProperty Name="Mah" ColumnName="Mah" />
+                <ScalarProperty Name="MojudiRiyaliBeNerkheKharid" ColumnName="MojudiRiyaliBeNerkheKharid" />
+                <ScalarProperty Name="Mojudi" ColumnName="Mojudi" />
+                <ScalarProperty Name="MojudiRiyali" ColumnName="MojudiRiyali" />
+                <ScalarProperty Name="MojudiFiziki" ColumnName="MojudiFiziki" />
+                <ScalarProperty Name="TedadeKhaleseRuz" ColumnName="TedadeKhaleseRuz" />
+                <ScalarProperty Name="ForushKhaleseRuz" ColumnName="ForushKhaleseRuz" />
+                <ScalarProperty Name="TedadeNakhaleseRuz" ColumnName="TedadeNakhaleseRuz" />
+                <ScalarProperty Name="ForushNakhaleseRuz" ColumnName="ForushNakhaleseRuz" />
+                <ScalarProperty Name="TedadeKhaleseMah" ColumnName="TedadeKhaleseMah" />
+                <ScalarProperty Name="ForushKhaleseMah" ColumnName="ForushKhaleseMah" />
+                <ScalarProperty Name="TedadeNakhaleseMah" ColumnName="TedadeNakhaleseMah" />
+                <ScalarProperty Name="ForushNakhaleseMah" ColumnName="ForushNakhaleseMah" />
+                <ScalarProperty Name="TedadeKhaleseSal" ColumnName="TedadeKhaleseSal" />
+                <ScalarProperty Name="ForushKhaleseSal" ColumnName="ForushKhaleseSal" />
+                <ScalarProperty Name="TedadeNakhaleseSal" ColumnName="TedadeNakhaleseSal" />
+                <ScalarProperty Name="ForushNakhaleseSal" ColumnName="ForushNakhaleseSal" />
+                <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+                <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+                <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+                <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+                <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+                <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+                <ScalarProperty Name="TaminKonandeSN" ColumnName="TaminKonandeSN" />
+                <ScalarProperty Name="ID" ColumnName="ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <FunctionImportMapping FunctionImportName="GetTaminKonandeganWithNoLoginUser" FunctionName="SaleHistoryModel.Store.GetTaminKonandeganWithNoLoginUser">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="SaleHistoryModel.GetTaminKonandeganWithNoLoginUser_Result">
+                <ScalarProperty Name="TaminKonandehSN" ColumnName="TaminKonandehSN" />
+                <ScalarProperty Name="TaminKonandehDs" ColumnName="TaminKonandehDs" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <EntitySetMapping Name="rpForooshPakhshKala">
+            <EntityTypeMapping TypeName="SaleHistoryModel.rpForooshPakhshKala">
+              <MappingFragment StoreEntitySet="rpForooshPakhshKala">
+                <ScalarProperty Name="UpDateTime" ColumnName="UpDateTime" />
+                <ScalarProperty Name="RialForoosh" ColumnName="RialForoosh" />
+                <ScalarProperty Name="kartonForoosh" ColumnName="kartonForoosh" />
+                <ScalarProperty Name="TedadForoosh" ColumnName="TedadForoosh" />
+                <ScalarProperty Name="TaminKonandeSN" ColumnName="TaminKonandeSN" />
+                <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+                <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+                <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+                <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+                <ScalarProperty Name="PakhshDate" ColumnName="PakhshDate" />
+                <ScalarProperty Name="factorDate" ColumnName="factorDate" />
+                <ScalarProperty Name="VahedetejariDs" ColumnName="VahedetejariDs" />
+                <ScalarProperty Name="VahedetejariSN" ColumnName="VahedetejariSN" />
+                <ScalarProperty Name="ID" ColumnName="ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="rpForooshForTaminKonandeh_WS">
+            <EntityTypeMapping TypeName="SaleHistoryModel.rpForooshForTaminKonandeh_WS">
+              <MappingFragment StoreEntitySet="rpForooshForTaminKonandeh_WS">
+                <ScalarProperty Name="TimeStamp" ColumnName="TimeStamp" />
+                <ScalarProperty Name="DeliveryDate" ColumnName="DeliveryDate" />
+                <ScalarProperty Name="UpdateTime" ColumnName="UpdateTime" />
+                <ScalarProperty Name="GLN" ColumnName="GLN" />
+                <ScalarProperty Name="HIX" ColumnName="HIX" />
+                <ScalarProperty Name="VisitorName" ColumnName="VisitorName" />
+                <ScalarProperty Name="VisitorID" ColumnName="VisitorID" />
+                <ScalarProperty Name="ProductName" ColumnName="ProductName" />
+                <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+                <ScalarProperty Name="long" ColumnName="long" />
+                <ScalarProperty Name="lat" ColumnName="lat" />
+                <ScalarProperty Name="RegionalMunicipality" ColumnName="RegionalMunicipality" />
+                <ScalarProperty Name="Address" ColumnName="Address" />
+                <ScalarProperty Name="CustomerTel" ColumnName="CustomerTel" />
+                <ScalarProperty Name="CustomerType" ColumnName="CustomerType" />
+                <ScalarProperty Name="CustomerName" ColumnName="CustomerName" />
+                <ScalarProperty Name="CustomerID" ColumnName="CustomerID" />
+                <ScalarProperty Name="CityName" ColumnName="CityName" />
+                <ScalarProperty Name="CityID" ColumnName="CityID" />
+                <ScalarProperty Name="CenterName" ColumnName="CenterName" />
+                <ScalarProperty Name="CenterID" ColumnName="CenterID" />
+                <ScalarProperty Name="ExpireDate" ColumnName="ExpireDate" />
+                <ScalarProperty Name="BatchNumber" ColumnName="BatchNumber" />
+                <ScalarProperty Name="IsPrize" ColumnName="IsPrize" />
+                <ScalarProperty Name="RecordType" ColumnName="RecordType" />
+                <ScalarProperty Name="RecordTypeID" ColumnName="RecordTypeID" />
+                <ScalarProperty Name="Price" ColumnName="Price" />
+                <ScalarProperty Name="Quantity" ColumnName="Quantity" />
+                <ScalarProperty Name="LastModifyDate" ColumnName="LastModifyDate" />
+                <ScalarProperty Name="CreationDate" ColumnName="CreationDate" />
+                <ScalarProperty Name="FactorDate" ColumnName="FactorDate" />
+                <ScalarProperty Name="FactorID" ColumnName="FactorID" />
+                <ScalarProperty Name="ProviderName" ColumnName="ProviderName" />
+                <ScalarProperty Name="ProviderID" ColumnName="ProviderID" />
+                <ScalarProperty Name="UniqueID" ColumnName="UniqueID" />
+                <ScalarProperty Name="ID" ColumnName="ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="rpMojoodiForTaminKonandeh_WS">
+            <EntityTypeMapping TypeName="SaleHistoryModel.rpMojoodiForTaminKonandeh_WS">
+              <MappingFragment StoreEntitySet="rpMojoodiForTaminKonandeh_WS">
+                <ScalarProperty Name="TimeStamp" ColumnName="TimeStamp" />
+                <ScalarProperty Name="UniqueID" ColumnName="UniqueID" />
+                <ScalarProperty Name="UpdateTime" ColumnName="UpdateTime" />
+                <ScalarProperty Name="MojoodiRiali" ColumnName="MojoodiRiali" />
+                <ScalarProperty Name="MojoodiLock" ColumnName="MojoodiLock" />
+                <ScalarProperty Name="MojoodiDarRah" ColumnName="MojoodiDarRah" />
+                <ScalarProperty Name="MojoodiZayeat" ColumnName="MojoodiZayeat" />
+                <ScalarProperty Name="Mojoodi" ColumnName="Mojoodi" />
+                <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+                <ScalarProperty Name="EnghezaDate" ColumnName="EnghezaDate" />
+                <ScalarProperty Name="ShomarehRahgiri" ColumnName="ShomarehRahgiri" />
+                <ScalarProperty Name="KalaDS" ColumnName="KalaDS" />
+                <ScalarProperty Name="KalaNO" ColumnName="KalaNO" />
+                <ScalarProperty Name="TaminKonandehSN" ColumnName="TaminKonandehSN" />
+                <ScalarProperty Name="TaminKonandehDS" ColumnName="TaminKonandehDS" />
+                <ScalarProperty Name="VahedetejariDS" ColumnName="VahedetejariDS" />
+                <ScalarProperty Name="VahedetejariSN" ColumnName="VahedetejariSN" />
+                <ScalarProperty Name="Tarikh" ColumnName="Tarikh" />
+                <ScalarProperty Name="ID" ColumnName="ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="rpTaghirNerkh_Web">
+            <EntityTypeMapping TypeName="SaleHistoryModel.rpTaghirNerkh_Web">
+              <MappingFragment StoreEntitySet="rpTaghirNerkh_Web">
+                <ScalarProperty Name="GTIN" ColumnName="GTIN" />
+                <ScalarProperty Name="IRC" ColumnName="IRC" />
+                <ScalarProperty Name="NerkhMasrafKonandeh" ColumnName="NerkhMasrafKonandeh" />
+                <ScalarProperty Name="NerkhForoosh" ColumnName="NerkhForoosh" />
+                <ScalarProperty Name="NerkhKharid" ColumnName="NerkhKharid" />
+                <ScalarProperty Name="TarikhNerkhForoosh" ColumnName="TarikhNerkhForoosh" />
+                <ScalarProperty Name="TarikhNerkhKharid" ColumnName="TarikhNerkhKharid" />
+                <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+                <ScalarProperty Name="kalano" ColumnName="kalano" />
+                <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+                <ScalarProperty Name="TaminVahedeTejariDs" ColumnName="TaminVahedeTejariDs" />
+                <ScalarProperty Name="TaminVahedeTejariSN" ColumnName="TaminVahedeTejariSN" />
+                <ScalarProperty Name="ID" ColumnName="ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <FunctionImportMapping FunctionImportName="f_rpSpG_GetForooshMojoodi_ForWS" FunctionName="SaleHistoryModel.Store.f_rpSpG_GetForooshMojoodi_ForWS">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="SaleHistoryModel.f_rpSpG_GetForooshMojoodi_ForWS_Result">
+                <ScalarProperty Name="ProviderName" ColumnName="ProviderName" />
+                <ScalarProperty Name="ProductID" ColumnName="ProductID" />
+                <ScalarProperty Name="ProductName" ColumnName="ProductName" />
+                <ScalarProperty Name="TedadForooshkhales" ColumnName="TedadForooshkhales" />
+                <ScalarProperty Name="RialForooshkhales" ColumnName="RialForooshkhales" />
+                <ScalarProperty Name="TedadMojoodi" ColumnName="TedadMojoodi" />
+                <ScalarProperty Name="RialMojoodi" ColumnName="RialMojoodi" />
+                <ScalarProperty Name="Tedadprize" ColumnName="Tedadprize" />
+                <ScalarProperty Name="TedadMarjoo" ColumnName="TedadMarjoo" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <FunctionImportMapping FunctionImportName="FillLogEvents" FunctionName="SaleHistoryModel.Store.FillLogEvents" />
+          <EntitySetMapping Name="RavandeForooshByDarkhast">
+            <EntityTypeMapping TypeName="SaleHistoryModel.RavandeForooshByDarkhast">
+              <MappingFragment StoreEntitySet="RavandeForooshByDarkhast">
+                <ScalarProperty Name="MojoodiRoozRial_Kol" ColumnName="MojoodiRoozRial_Kol" />
+                <ScalarProperty Name="MojoodiRoozKarton_Kol" ColumnName="MojoodiRoozKarton_Kol" />
+                <ScalarProperty Name="MojoodiRooz_Kol" ColumnName="MojoodiRooz_Kol" />
+                <ScalarProperty Name="JayezeFactorKarton" ColumnName="JayezeFactorKarton" />
+                <ScalarProperty Name="JayezeFactorRial" ColumnName="JayezeFactorRial" />
+                <ScalarProperty Name="JayezeFactorTedad" ColumnName="JayezeFactorTedad" />
+                <ScalarProperty Name="MojudiEmrooz_KolKarton" ColumnName="MojudiEmrooz_KolKarton" />
+                <ScalarProperty Name="MojudiEmroozKarton" ColumnName="MojudiEmroozKarton" />
+                <ScalarProperty Name="KartoneKhaleseRuz" ColumnName="KartoneKhaleseRuz" />
+                <ScalarProperty Name="MojodiVazni_Shoab" ColumnName="MojodiVazni_Shoab" />
+                <ScalarProperty Name="MojodiVazni_Kol" ColumnName="MojodiVazni_Kol" />
+                <ScalarProperty Name="MojudiEmrooz_Kol" ColumnName="MojudiEmrooz_Kol" />
+                <ScalarProperty Name="MojudiEmrooz_Shoab" ColumnName="MojudiEmrooz_Shoab" />
+                <ScalarProperty Name="TaminKonandeSN" ColumnName="TaminKonandeSN" />
+                <ScalarProperty Name="MojoodiRooz" ColumnName="MojoodiRooz" />
+                <ScalarProperty Name="Meghdaresadereh" ColumnName="Meghdaresadereh" />
+                <ScalarProperty Name="MeghdareVaredeh" ColumnName="MeghdareVaredeh" />
+                <ScalarProperty Name="MojodiVazni" ColumnName="MojodiVazni" />
+                <ScalarProperty Name="ForoshVazni" ColumnName="ForoshVazni" />
+                <ScalarProperty Name="MojudiEmrooz" ColumnName="MojudiEmrooz" />
+                <ScalarProperty Name="TedadeKhaleseRuz" ColumnName="TedadeKhaleseRuz" />
+                <ScalarProperty Name="ForushKhaleseRuz" ColumnName="ForushKhaleseRuz" />
+                <ScalarProperty Name="KalaDs" ColumnName="KalaDs" />
+                <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+                <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+                <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+                <ScalarProperty Name="VahedeTejariSN" ColumnName="VahedeTejariSN" />
+                <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+                <ScalarProperty Name="DarkhastDate" ColumnName="DarkhastDate" />
+                <ScalarProperty Name="ID" ColumnName="ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <FunctionImportMapping FunctionImportName="f_rpSPG_RavandeForoosh" FunctionName="SaleHistoryModel.Store.f_rpSPG_RavandeForoosh" >
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="SaleHistoryModel.f_rpSPG_RavandeForoosh">
+                <ScalarProperty Name="KalaDs" ColumnName="KalaDS" />
+                <ScalarProperty Name="TaminKonandeSN" ColumnName="TaminKonandeSN" />
+                <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+                <ScalarProperty Name="MojudiEmrooz" ColumnName="MojudiEmrooz" />
+                <ScalarProperty Name="MojudiEmrooz_Kol" ColumnName="MojudiEmrooz_Kol" />
+                <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+                <ScalarProperty Name="SodoorDate" ColumnName="SodoorDate" />
+                <ScalarProperty Name="ForushKhaleseRuz" ColumnName="ForushKhaleseRuz" />
+                <ScalarProperty Name="TedadeKhaleseRuz" ColumnName="TedadeKhaleseRuz" />
+                <ScalarProperty Name="ForoshVazni" ColumnName="ForoshVazni" />
+                <ScalarProperty Name="KartoneKhaleseRuz" ColumnName="KartoneKhaleseRuz" />
+                <ScalarProperty Name="JayezeFactorRial" ColumnName="JayezeFactorRial" />
+                <ScalarProperty Name="JayezeFactorTedad" ColumnName="JayezeFactorTedad" />
+                <ScalarProperty Name="MojudiEmroozKarton" ColumnName="MojudiEmroozKarton" />
+                <ScalarProperty Name="MojodiVazni" ColumnName="MojodiVazni" />
+                <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+                <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <FunctionImportMapping FunctionImportName="f_rpSPG_RavandeForooshByDateDarkhast" FunctionName="SaleHistoryModel.Store.f_rpSPG_RavandeForooshByDateDarkhast" >
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="SaleHistoryModel.f_rpSPG_RavandeForoosh">
+                <ScalarProperty Name="KalaDs" ColumnName="KalaDS" />
+                <ScalarProperty Name="TaminKonandeSN" ColumnName="TaminKonandeSN" />
+                <ScalarProperty Name="TaminKonandeDS" ColumnName="TaminKonandeDS" />
+                <ScalarProperty Name="MojudiEmrooz" ColumnName="MojudiEmrooz" />
+                <ScalarProperty Name="MojudiEmrooz_Kol" ColumnName="MojudiEmrooz_Kol" />
+                <ScalarProperty Name="KalaSN" ColumnName="KalaSN" />
+                <ScalarProperty Name="SodoorDate" ColumnName="SodoorDate" />
+                <ScalarProperty Name="ForushKhaleseRuz" ColumnName="ForushKhaleseRuz" />
+                <ScalarProperty Name="TedadeKhaleseRuz" ColumnName="TedadeKhaleseRuz" />
+                <ScalarProperty Name="ForoshVazni" ColumnName="ForoshVazni" />
+                <ScalarProperty Name="KartoneKhaleseRuz" ColumnName="KartoneKhaleseRuz" />
+                <ScalarProperty Name="JayezeFactorRial" ColumnName="JayezeFactorRial" />
+                <ScalarProperty Name="JayezeFactorTedad" ColumnName="JayezeFactorTedad" />
+                <ScalarProperty Name="MojudiEmroozKarton" ColumnName="MojudiEmroozKarton" />
+                <ScalarProperty Name="MojodiVazni" ColumnName="MojodiVazni" />
+                <ScalarProperty Name="VahedeTejariDs" ColumnName="VahedeTejariDs" />
+                <ScalarProperty Name="KalaNo" ColumnName="KalaNo" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="True" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

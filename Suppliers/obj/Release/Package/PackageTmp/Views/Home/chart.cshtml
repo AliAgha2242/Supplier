@@ -1,0 +1,53 @@
+﻿
+<div class="title text-center">
+    @ViewBag.taminKonandeDs
+</div>
+<div class="col-md-9" id="dvChart"></div>
+@*<div class="col-md-3" id="dvLegend"></div>*@
+
+@*<script src="//cdn.jsdelivr.net/excanvas/r3/excanvas.js" type="text/javascript"></script>
+<script src="//cdn.jsdelivr.net/chart.js/0.2/Chart.js" type="text/javascript"></script>*@
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.js"></script>
+<script>
+
+    $(function () {
+        $("#dvChart").html("");
+        //$("#dvLegend").html("");
+        var data;
+        $.ajax({
+            url: '/Home/chart'
+            , method: 'GET'
+            , contentType: "application/json; charset=utf-8"
+            , dataType: "text"
+            , success: function (response) {
+                data = eval(response);
+
+                //console.log(data);
+                //$("#dvChart")[0].appendChild(el);
+                
+
+                //var ctx = el.getContext('2d');
+
+                //var userStrengthsChart;
+                //userStrengthsChart = new Chart(ctx).Doughnut(data);
+                //userStrengthsChart = new Chart(ctx).Bar(data);
+                //consol.log(userStrengthsChart);
+                //for (var i = 0; i < data.length; i++) {
+                //    var div = $("<div />");
+                //    div.css("margin-bottom", "10px");
+                //    div.html("<span style = 'display:inline-block;height:10px;width:10px;background-color:" + data[i].color + "'></span> " + data[i].text);
+                //    $("#dvLegend").append(div);
+                //}
+            }
+
+            , error: function (err) {
+
+            }
+        });
+        $.each(data, function (i, row) {
+            console.log(row.text);
+        });
+        //var ctx = document.getElementById('dvChart');
+    });
+</script>

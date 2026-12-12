@@ -1,0 +1,98 @@
+﻿
+@{
+    ViewBag.Title = "DetailAccess";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    IEnumerable<Suppliers.Models.GetTaminKonandeh_Result> Taminkonandeh = (IEnumerable<Suppliers.Models.GetTaminKonandeh_Result>)ViewBag.TaminKonandeh;
+}
+
+@using (Html.BeginForm("DetailAccess", "Account", FormMethod.Post, new { enctype = "multipart/form-data" }))
+{
+    @Html.AntiForgeryToken()
+<div class="container">
+    <div class="col-md-4 pull-right">
+
+        @*<select class="form-control" id="Taminkonandeh" name="Taminkonandeh" placeholder="تامین کننده را انتخاب کنید ...">
+            <option value=""></option>
+            @foreach (var tamin in Taminkonandeh)
+            {
+                <option value="@tamin.TaminKonandehSN">@tamin.TaminKonandehDs</option>
+            }
+        </select>*@
+
+        <div class="demo-section k-content">
+            @(Html.Kendo().DropDownList()
+            .Name("TaminKonandeh")
+            .DataTextField("TaminKonandehDs")
+            .DataValueField("TaminKonandehSN")
+            .Filter(FilterType.Contains)
+            
+            .BindTo(Taminkonandeh)
+            .Events(e =>
+            {
+                e.Select("onSelect");
+            })
+            .HtmlAttributes(new { style = "width: 100%" })
+            )
+            
+        </div>
+        &nbsp;&nbsp;
+    </div>
+    <div class="row">
+        <div class="form-group">
+            <label class="control-label col-md-11 col-sm-11 col-xs-12" for="MetaDescription"> گروه های دسترسی:</label>
+            <div id="AccessContent" class="col-md-11 col-sm-11 col-xs-12" style="border-style: solid; border-width: 1px; border-radius: 15px; border-color: #367FA9;min-height:80px;padding:10px;">
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-12">
+            <input type="submit" value="ثبت" class="btn btn-primary" />
+        </div>
+    </div>
+</div>
+
+}
+
+
+<script>
+   
+    function onSelect(e) {
+        var dataItem = this.dataItem(e.item);
+        var TaminKonandehSN = dataItem.TaminKonandehSN;
+        $.ajax({
+            type: "GET",
+            url: '/Account/GetTaminKonandehAccess',
+            data: { TaminKonandehSN: TaminKonandehSN },
+            beforeSend: function (data) {
+                $("#AccessContent").html("");
+            },
+            success: function (result) {
+                $("#AccessContent").html(result);
+            },
+            context: document.body,
+            dataType: "html"
+        });
+    };
+    
+</script>
+
+@*<script>
+    $("#Taminkonandeh").change(function () {
+        var TaminKonandehSN = $("#Taminkonandeh").val();
+
+        $.ajax({
+            type: "GET",
+            url: '/Account/GetTaminKonandehAccess',
+            data: { TaminKonandehSN: TaminKonandehSN },
+            beforeSend: function (data) {
+                $("#AccessContent").html("");
+            },
+            success: function (result) {
+                $("#AccessContent").html(result);
+            },
+            context: document.body,
+            dataType: "html"
+        });
+    });
+</script>*@

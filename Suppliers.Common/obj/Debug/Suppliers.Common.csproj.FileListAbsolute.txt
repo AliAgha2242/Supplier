@@ -1,0 +1,24 @@
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers.Common\bin\Debug\Suppliers.Common.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers.Common\bin\Debug\Suppliers.Common.pdb
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers.Common\obj\Debug\Suppliers.Common.csproj.AssemblyReference.cache
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers.Common\obj\Debug\Suppliers.Common.csproj.CoreCompileInputs.cache
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers.Common\obj\Debug\Suppliers.Common.dll
+D:\MyWork.tfs\14030517_تامین کنندگان\Suppliers.Common\obj\Debug\Suppliers.Common.pdb
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers.Common\bin\Debug\Suppliers.Common.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers.Common\bin\Debug\Suppliers.Common.pdb
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers.Common\obj\Debug\Suppliers.Common.csproj.AssemblyReference.cache
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers.Common\obj\Debug\Suppliers.Common.csproj.CoreCompileInputs.cache
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers.Common\obj\Debug\Suppliers.Common.dll
+D:\MyWork.tfs\38. Minoo Web Site\Suppliers14030520\Suppliers.Common\obj\Debug\Suppliers.Common.pdb
+D:\Suppliers_Source\Suppliers14040201\Suppliers.Common\bin\Debug\Suppliers.Common.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers.Common\bin\Debug\Suppliers.Common.pdb
+D:\Suppliers_Source\Suppliers14040201\Suppliers.Common\obj\Debug\Suppliers.Common.csproj.CoreCompileInputs.cache
+D:\Suppliers_Source\Suppliers14040201\Suppliers.Common\obj\Debug\Suppliers.Common.dll
+D:\Suppliers_Source\Suppliers14040201\Suppliers.Common\obj\Debug\Suppliers.Common.pdb
+D:\Suppliers_Source\Suppliers14040201\Suppliers.Common\obj\Debug\Suppliers.Common.csproj.AssemblyReference.cache
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers.Common\bin\Debug\Suppliers.Common.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers.Common\bin\Debug\Suppliers.Common.pdb
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers.Common\obj\Debug\Suppliers.Common.csproj.AssemblyReference.cache
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers.Common\obj\Debug\Suppliers.Common.csproj.CoreCompileInputs.cache
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers.Common\obj\Debug\Suppliers.Common.dll
+\\10.0.0.49\Anbar Team\Suppliers14040218\Suppliers.Common\obj\Debug\Suppliers.Common.pdb
