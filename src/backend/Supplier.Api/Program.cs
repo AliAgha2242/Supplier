@@ -20,4 +20,4 @@ app.MapGet("/", () => Results.Ok(new { name = "Supplier API", version = "1.0.0",
     .WithTags("System");
 app.Run();
 
-public partial class Program;
+public partial class Program { }
